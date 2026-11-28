@@ -1080,7 +1080,7 @@
       "mountains": "M 490 248 l 12 -20 l 12 20 M 512 252 l 10 -16 l 10 16 M 525 258 l 9 -14 l 9 14"
     },
     "battle": {
-      "note": "North channel bank, 150 ft from the pooled green-gold haze (monster spawn site). Two low-iron thorny-tongue frogs inside it have spotted the party; Humphrey says hold and let them come out of the haze.",
+      "note": "North channel by the haze dip. All three thorny-tongue frogs are dead and looted (Nate looted his two, Jason his one). The haze dip is refilling slowly from the north.",
       "title": "Holloway's field drainage cut: sluice pool",
       "width": 600,
       "allies": [
@@ -1188,9 +1188,9 @@
           "name": "Thorny-tongue frog (marked, low iron)",
           "rank": "Iron (low)",
           "size": "About as big as a large barrel",
-          "tone": "hostile",
+          "tone": "dead",
           "type": "Thorny-tongue frog, barrel-sized, warty brown-green hide, harpoon tongue with thorns.",
-          "status": "Alive; Star Mark on it; in the haze ~150 ft ahead, facing the party."
+          "status": "DEAD; killed by Nate (Invictus smash after Arc Step); looted by Nate."
         },
         {
           "r": 12,
@@ -1200,9 +1200,21 @@
           "name": "Thorny-tongue frog (newly formed, low iron)",
           "rank": "Iron (low)",
           "size": "A little smaller than the marked frog",
-          "tone": "hostile",
+          "tone": "dead",
           "type": "Thorny-tongue frog, barrel-sized, warty brown-green hide, harpoon tongue with thorns.",
-          "status": "Alive; newly formed in the haze, just left of the marked frog; facing the party."
+          "status": "DEAD; killed by Jason; looted by Jason."
+        },
+        {
+          "r": 18,
+          "x": 300,
+          "y": 60,
+          "id": "dip_spawn",
+          "name": "Thorny-tongue frog (high iron)",
+          "rank": "Iron (high)",
+          "size": "Bigger than the two frogs",
+          "tone": "dead",
+          "type": "Thorny-tongue frog, bigger than the other two.",
+          "status": "DEAD; killed by Nate (Starfall Feast on 4 Comet Burn); looted by Nate."
         }
       ],
       "fogOverlay": 0.3
@@ -3680,7 +3692,7 @@
       }
     ]
   },
-  "rev": "2026-11-23-aether-629",
+  "rev": "2026-11-23-aether-639",
   "gear": {
     "doll": [
       [
@@ -3798,9 +3810,9 @@
         "slot": ""
       },
       {
-        "qty": 9,
+        "qty": 10,
         "name": "Earth Quintessence",
-        "note": "Iron rank, common. 4 prior + 1 from Something in the Cellar reward + 1 looted from the 7-foot Rat Gorger (midday day 107). +1 from Something in the Reeds bonus (mid-afternoon day 109). +1 Drum in the Tall Grass reward (day 109). +1 Bigger Fish bonus (mid-afternoon day 109).",
+        "note": "Iron rank, common. 4 prior + 1 from Something in the Cellar reward + 1 looted from the 7-foot Rat Gorger (midday day 107). +1 from Something in the Reeds bonus (mid-afternoon day 109). +1 Drum in the Tall Grass reward (day 109). +1 Bigger Fish bonus (mid-afternoon day 109). +1 looted from the high-iron thorny-tongue frog, north channel (afternoon day 109).",
         "slot": ""
       },
       {
@@ -3810,9 +3822,9 @@
         "slot": ""
       },
       {
-        "qty": 15,
+        "qty": 17,
         "name": "Water Quintessence",
-        "note": "Iron rank, common. Crafting material; also recharges the Desert-Walker's Cooling Band. 1 Odile's (day 94), 1 Cooling Band (day 105), 4 looted on day 106 (Bull Marsh Snatcher, 2 Whip-Fin Eels, Alpha Mangrove Snatcher), 1 from Mud and Teeth bonus (day 106). +1 from Under the Overhangs reward (mid-morning day 108). +1 from Something in the Reeds reward (mid-afternoon day 109). +1 looted from the thorny-tongue frog (mid-afternoon day 109). +1 Drum in the Tall Grass bonus (day 109). +2 Bigger Fish reward (mid-afternoon day 109). +2 looted from the huge thorny-tongue frog (day 109).",
+        "note": "Iron rank, common. Crafting material; also recharges the Desert-Walker's Cooling Band. 1 Odile's (day 94), 1 Cooling Band (day 105), 4 looted on day 106 (Bull Marsh Snatcher, 2 Whip-Fin Eels, Alpha Mangrove Snatcher), 1 from Mud and Teeth bonus (day 106). +1 from Under the Overhangs reward (mid-morning day 108). +1 from Something in the Reeds reward (mid-afternoon day 109). +1 looted from the thorny-tongue frog (mid-afternoon day 109). +1 Drum in the Tall Grass bonus (day 109). +2 Bigger Fish reward (mid-afternoon day 109). +2 looted from the huge thorny-tongue frog (day 109). +1 each looted from the Star-Marked low-iron and high-iron thorny-tongue frogs, north channel (afternoon day 109).",
         "slot": ""
       },
       {
@@ -3887,21 +3899,27 @@
         "note": "Slim folder, sealed cream paper. Interview request from O. Vellacourt, Senior Cartographer, Office of Survey and Records, to the field witness on the delta flow survey: present it at the Magic Society campus records wing any day this week, second to fifth bell. P.S. Mr Standish need not attend. Given by Arella, day 109."
       },
       {
-        "qty": 2,
+        "qty": 4,
         "name": "Monster Core (Iron)",
-        "note": "From the thorny-tongue frog in the sluice pool past Holloway's field, looted mid-afternoon day 109 (Something in the Reeds). +1 looted from the huge thorny-tongue frog (mid-afternoon day 109).",
+        "note": "From the thorny-tongue frog in the sluice pool past Holloway's field, looted mid-afternoon day 109 (Something in the Reeds). +1 looted from the huge thorny-tongue frog (mid-afternoon day 109). +2 looted from the Star-Marked low-iron and the high-iron thorny-tongue frogs up the north channel (afternoon day 109).",
         "slot": ""
       },
       {
-        "qty": 17,
+        "qty": 31,
         "name": "Barbed Tongue Thorns",
-        "note": "Black barbed thorns from the thorny-tongue frog's tongue, looted mid-afternoon day 109. Crafting or alchemy material. +12 looted from the huge thorny-tongue frog (day 109).",
+        "note": "Black barbed thorns from the thorny-tongue frog's tongue, looted mid-afternoon day 109. Crafting or alchemy material. +12 looted from the huge thorny-tongue frog (day 109). +5 from the Star-Marked low-iron frog and +9 from the high-iron frog, north channel (afternoon day 109).",
         "slot": ""
       },
       {
         "qty": 1,
         "name": "Drumming throat sac",
         "note": "Iron rank (high), uncommon crafting material. The huge thorny-tongue frog's resonant throat sac, wider than a barrel when inflated; carries its drumming. Useful to alchemists or for sound-related crafting. Looted on the bank below Osric Fenn's hut after Clive examined the carcass, mid-afternoon day 109.",
+        "slot": ""
+      },
+      {
+        "qty": 1,
+        "name": "Thorny-tongue frog hide (high iron)",
+        "note": "Iron rank (high), uncommon crafting material. A folded slab of thick warty brown-green hide that shrugged off thrown hammers; good for armour patches or boots. Looted from the high-iron frog spawned in the haze dip, north channel, afternoon day 109.",
         "slot": ""
       }
     ],
@@ -4529,23 +4547,24 @@
       "Grinding the Stone",
       "North road hedgehogs",
       "Something in the Reeds",
-      "Up the Cut"
+      "Up the Cut",
+      "Hunter's Road III"
     ]
   },
   "vitals": [
     {
       "pct": 100,
-      "note": "Fully mended by the Constellation well.",
+      "note": "",
       "tone": "health",
       "label": "HEALTH",
       "value": 100
     },
     {
-      "pct": 59,
-      "note": "Star Mark (2%) on a low-iron thorny-tongue frog up the north channel; recovering via Second Wind with Stormveil worn. Momentum ~2. Well on cooldown, motes re-forming.",
+      "pct": 89,
+      "note": "Fourth mote well (party inside). Momentum 2, may fade. Stormveil worn; well on 3-min cooldown.",
       "tone": "mana",
       "label": "MANA",
-      "value": 59
+      "value": 89
     },
     {
       "pct": 100,
@@ -4652,7 +4671,7 @@
     "kicker": "AETHER SYSTEM · OUTWORLDER",
     "essenceLine": "4 of 4 essences"
   },
-  "location": "On the north channel's bank about 650 ft up from the hollow, 150 ft short of a pooled green-gold haze in a shallow dip where the marked frog sits still, late afternoon of day 109.",
+  "location": "About 650 ft up the north channel, roughly 150 ft short of the haze dip, standing over three dead thorny-tongue frogs with the party, mid-afternoon of day 109.",
   "missions": [
     {
       "kind": "SYSTEM",
@@ -4737,6 +4756,12 @@
       "name": "Broken Fences",
       "detail": "Landed day 78 evening (Jason's contract, eastern farms). Objectives: find whatever is chewing through the fences 1/1 (a mangrove snatcher, iron rank, one-star, six-legged croc, 12 ft plus); deal with it 1/1 (killed day 79 mid-morning in the mangroves past Dorran's farm). Bonus: combined attack with Jason 1/1 (on-three skull slam with his throat strike). Paid on completion: 100 iron spirit coins, 1 Earth Quintessence, bonus 1 Wind Quintessence, plus 25 iron unlisted.",
       "status": "COMPLETE"
+    },
+    {
+      "kind": "SYSTEM",
+      "name": "Hunter's Road III",
+      "detail": "Landed day 109 afternoon at the haze dip up the north channel. Objective: slay one-star monsters 2/50 (1: Star-Marked low-iron thorny-tongue frog, Invictus smash after Arc Step; 2: high-iron thorny-tongue frog, Starfall Feast on 4 Comet Burn). Rewards on completion: 500 iron spirit coins, 1 Lightning Quintessence, 1 Water Quintessence, 1 Earth Quintessence, 1 Awakening Stone, and an iron-rank equipment item.",
+      "status": "ACTIVE"
     },
     {
       "kind": "SYSTEM",
