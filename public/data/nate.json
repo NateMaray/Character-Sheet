@@ -3692,7 +3692,7 @@
       }
     ]
   },
-  "rev": "2026-11-23-aether-645",
+  "rev": "2026-11-23-aether-653",
   "gear": {
     "doll": [
       [
@@ -3921,6 +3921,12 @@
         "name": "Thorny-tongue frog hide (high iron)",
         "note": "Iron rank (high), uncommon crafting material. A folded slab of thick warty brown-green hide that shrugged off thrown hammers; good for armour patches or boots. Looted from the high-iron frog spawned in the haze dip, north channel, afternoon day 109.",
         "slot": ""
+      },
+      {
+        "qty": 1,
+        "name": "Invictus",
+        "note": "Stowed from main hand at Sailor's Watch, night day 109.",
+        "slot": ""
       }
     ],
     "outfits": [
@@ -4030,10 +4036,10 @@
       },
       {
         "qty": "",
-        "name": "Invictus",
-        "note": "Back in main hand from Pocket Space for the Comet Strike and Gatling Hammer throws at the huge frog on the bank below Osric Fenn's hut, mid-afternoon day 109.",
+        "name": "",
+        "note": "",
         "slot": "Main hand",
-        "empty": ""
+        "empty": "empty"
       },
       {
         "qty": "",
@@ -4475,9 +4481,9 @@
       }
     ]
   },
-  "next": "Report the built dam and the haze dip to the Adventure Society in Greenstone tonight (Humphrey: come back with more people). Magic Society interview (letter folder in Pocket Space): present it to O. Vellacourt at the records wing, any day this week, second to fifth bell (Arella: go tomorrow, day 110, rested; say less than you know); Arella says go, and the Old City and the reason for the quiet cap stay secret (refer sewer, cistern, or seal questions to her). Something in the Reeds (party: Humphrey, Stash, Clive, Jason; at Osric's stilt hut in daylight; Osric is missing, door open, his coat and boots left in the hut, cracked sickle at the water's edge; tracks inspected; thorny-tongue frog killed and looted; Osric safe with an injured leg; its trail runs one way, down from upstream (Clive); Osric needs a healer; report to Arella still open); Big frog killed and looted (Bigger Fish complete); Clive suspects something up the cut is making the frogs; Humphrey's shoulder healed with the well; Humphrey wants a word about steps; Osric Fenn's drainage cuts past Holloway's field (east gate, levee road, past second culvert); Osric pays 11 iron; Arella wants anything seen at the eastern farms reported to her personally (Humphrey found 11 farm reports in 6 days: flattened crops, 3 missing dogs (the third taken from its kennel), 3 naming the drainage cuts). Old City archway: stay away until Arella sends for Nate. Show Hollis the Turning Millstone; decide on Lightning Essence auction or buyout. Marit keeps a 2-iron tab to repay with interest on a future sale.",
+  "next": "Dam and haze dip reported to Arella (evening day 109); she's sending higher-rank people quietly and posting a warden at the east farms by midnight; party reports to her at first bell on day 111, after the Magic Society. Magic Society interview (letter folder in Pocket Space): present it to O. Vellacourt at the records wing, any day this week, second to fifth bell (Arella: go tomorrow, day 110, rested; say less than you know); Arella says go, and the Old City and the reason for the quiet cap stay secret (refer sewer, cistern, or seal questions to her). Something in the Reeds (party: Humphrey, Stash, Clive, Jason; at Osric's stilt hut in daylight; Osric is missing, door open, his coat and boots left in the hut, cracked sickle at the water's edge; tracks inspected; thorny-tongue frog killed and looted; Osric safe with an injured leg; its trail runs one way, down from upstream (Clive); Osric needs a healer; report to Arella still open); Big frog killed and looted (Bigger Fish complete); Clive suspects something up the cut is making the frogs; Humphrey's shoulder healed with the well; Humphrey wants a word about steps; Osric Fenn's drainage cuts past Holloway's field (east gate, levee road, past second culvert); Osric pays 11 iron; Arella wants anything seen at the eastern farms reported to her personally (Humphrey found 11 farm reports in 6 days: flattened crops, 3 missing dogs (the third taken from its kennel), 3 naming the drainage cuts). Old City archway: stay away until Arella sends for Nate. Show Hollis the Turning Millstone; decide on Lightning Essence auction or buyout. Marit keeps a 2-iron tab to repay with interest on a future sale.",
   "about": "Nate Maray's campaign sheet. Edit this file after each scene and set rev to a new string. Equip, loadouts, and pinned tabs stay on the phone. See DATA_SCHEMA.md.",
-  "coins": "1 silver · 2553 iron · 330 lesser",
+  "coins": "1 silver · 2573 iron · 330 lesser",
   "racial": [
     {
       "name": "Momentum Affinity",
@@ -4566,11 +4572,11 @@
       "value": 100
     },
     {
-      "pct": 89,
-      "note": "Fourth mote well (party inside). Momentum 2, may fade. Stormveil worn; well on 3-min cooldown.",
+      "pct": 100,
+      "note": "Recovered in Arella's office. Stormveil worn.",
       "tone": "mana",
       "label": "MANA",
-      "value": 89
+      "value": 100
     },
     {
       "pct": 100,
@@ -4649,7 +4655,7 @@
     }
   ],
   "identity": {
-    "asOf": "Dusk, day 109 in this world, Greenstone eastern gate",
+    "asOf": "Evening, day 109 in this world, Director Arella's office, Adventure Society, Greenstone",
     "name": "Nate Maray",
     "rank": "Iron rank",
     "slots": [
@@ -4677,7 +4683,7 @@
     "kicker": "AETHER SYSTEM · OUTWORLDER",
     "essenceLine": "4 of 4 essences"
   },
-  "location": "Just inside Greenstone's eastern gate at dusk on day 109, heading with Humphrey, Clive and Jason to report to the Adventure Society.",
+  "location": "At a corner table in the Sailor's Watch common room on the night of day 109 with Jason, Farrah, Gary and Rufus; Gary has ordered food.",
   "missions": [
     {
       "kind": "SYSTEM",
@@ -4969,8 +4975,8 @@
     {
       "kind": "SYSTEM",
       "name": "Something in the Reeds",
-      "detail": "Landed morning day 109 at Corve's Materials when Nate agreed to look into reed-cutter Osric Fenn's report (private favour; Marit pointed him at Nate). Site: east gate, levee road, past the second culvert; Osric's stilt hut at the far end by the cut. Track nearly 4 ft wide, two nights running, closer to the levee each time; dog won't go near; extra mud-snail shells cracked from outside. Osric offers 11 iron (his savings) plus a dry place to wait for dark (paid by Osric, separate from Aether rewards). Objectives: inspect the flattened reed tracks along the drainage cuts past Holloway's field 1/1 (done mid-afternoon day 109: slime-slick belly-drag trough nearly 4 ft wide, big webbed prints, barbed black thorns in the reeds); find out what is making them 1/1 (an iron-rank thorny-tongue frog, surfaced mid-afternoon day 109; Jason recognised the thorns). Bonus: deal with it before it reaches the levee 1/1 (Nate killed it in the sluice pool with Jason's help, mid-afternoon day 109). Optional (added late morning day 109, Director Arella's request): report what you find to Arella in person 0/1. Rewards: 80 iron spirit coins, 1 Water Quintessence. Bonus: 1 Earth Quintessence. Optional: 20 iron spirit coins. Party: Nate, Humphrey (with Stash), Clive Standish, Jason. MAIN OBJECTIVES + BONUS COMPLETE mid-afternoon day 109: 80 iron + 25 iron unlisted, 1 Water Quintessence, bonus 1 Earth Quintessence auto-deposited. Optional (report to Arella in person) still OPEN (20 iron). Frog looted mid-afternoon day 109 (iron core, 1 Water Quintessence, 5 barbed tongue thorns, 6 iron coins). Osric safe on the bank (injured leg); his 11 iron is separate.",
-      "status": "ACTIVE"
+      "detail": "Landed morning day 109 at Corve's Materials when Nate agreed to look into reed-cutter Osric Fenn's report (private favour; Marit pointed him at Nate). Site: east gate, levee road, past the second culvert; Osric's stilt hut at the far end by the cut. Track nearly 4 ft wide, two nights running, closer to the levee each time; dog won't go near; extra mud-snail shells cracked from outside. Osric offers 11 iron (his savings) plus a dry place to wait for dark (paid by Osric, separate from Aether rewards). Objectives: inspect the flattened reed tracks along the drainage cuts past Holloway's field 1/1 (done mid-afternoon day 109: slime-slick belly-drag trough nearly 4 ft wide, big webbed prints, barbed black thorns in the reeds); find out what is making them 1/1 (an iron-rank thorny-tongue frog, surfaced mid-afternoon day 109; Jason recognised the thorns). Bonus: deal with it before it reaches the levee 1/1 (Nate killed it in the sluice pool with Jason's help, mid-afternoon day 109). Optional (added late morning day 109, Director Arella's request): report what you find to Arella in person 1/1. Rewards: 80 iron spirit coins, 1 Water Quintessence. Bonus: 1 Earth Quintessence. Optional: 20 iron spirit coins. Party: Nate, Humphrey (with Stash), Clive Standish, Jason. MAIN OBJECTIVES + BONUS COMPLETE mid-afternoon day 109: 80 iron + 25 iron unlisted, 1 Water Quintessence, bonus 1 Earth Quintessence auto-deposited. Optional MET evening day 109 in Arella's office (Humphrey spoke for the party): 20 iron auto-deposited. Arella posted no contract and ordered the matter kept secret. Frog looted mid-afternoon day 109 (iron core, 1 Water Quintessence, 5 barbed tongue thorns, 6 iron coins). Osric safe on the bank (injured leg); his 11 iron is separate.",
+      "status": "COMPLETE"
     },
     {
       "kind": "SYSTEM",
@@ -5176,8 +5182,8 @@
   ],
   "worldTime": {
     "day": 109,
-    "time": "Dusk",
-    "detail": "Dusk, just through Greenstone's eastern gate, heading to the Adventure Society.",
+    "time": "Night",
+    "detail": "Evening, Director Arella's office, Adventure Society top floor.",
     "dayLabel": "109 days in this world"
   },
   "abilityMeta": {
