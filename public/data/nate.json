@@ -3949,7 +3949,7 @@
       }
     ]
   },
-  "rev": "2026-11-23-aether-748",
+  "rev": "2026-11-23-aether-751",
   "gear": {
     "doll": [
       [
@@ -4073,15 +4073,15 @@
         "slot": ""
       },
       {
-        "qty": 3,
+        "qty": 4,
         "name": "Lightning Quintessence",
-        "note": "Iron rank, common. 2 prior + 1 from Something in the Cellar reward (midday day 107).",
+        "note": "Iron rank, common. 2 prior + 1 from Something in the Cellar reward (midday day 107). +1 Sixteen Signatures reward (day 143).",
         "slot": ""
       },
       {
-        "qty": 20,
+        "qty": 21,
         "name": "Water Quintessence",
-        "note": "Iron rank, common. Crafting material; also recharges the Desert-Walker's Cooling Band. 1 Odile's (day 94), 1 Cooling Band (day 105), 4 looted on day 106 (Bull Marsh Snatcher, 2 Whip-Fin Eels, Alpha Mangrove Snatcher), 1 from Mud and Teeth bonus (day 106). +1 from Under the Overhangs reward (mid-morning day 108). +1 from Something in the Reeds reward (mid-afternoon day 109). +1 looted from the thorny-tongue frog (mid-afternoon day 109). +1 Drum in the Tall Grass bonus (day 109). +2 Bigger Fish reward (mid-afternoon day 109). +2 looted from the huge thorny-tongue frog (day 109). +1 each looted from the Star-Marked low-iron and high-iron thorny-tongue frogs, north channel (afternoon day 109). +2 Up the Cut reward (sunset day 109). +1 What the Marsh Kept reward (early afternoon day 114).",
+        "note": "Iron rank, common. Crafting material; also recharges the Desert-Walker's Cooling Band. 1 Odile's (day 94), 1 Cooling Band (day 105), 4 looted on day 106 (Bull Marsh Snatcher, 2 Whip-Fin Eels, Alpha Mangrove Snatcher), 1 from Mud and Teeth bonus (day 106). +1 from Under the Overhangs reward (mid-morning day 108). +1 from Something in the Reeds reward (mid-afternoon day 109). +1 looted from the thorny-tongue frog (mid-afternoon day 109). +1 Drum in the Tall Grass bonus (day 109). +2 Bigger Fish reward (mid-afternoon day 109). +2 looted from the huge thorny-tongue frog (day 109). +1 each looted from the Star-Marked low-iron and high-iron thorny-tongue frogs, north channel (afternoon day 109). +2 Up the Cut reward (sunset day 109). +1 What the Marsh Kept reward (early afternoon day 114). +1 Sixteen Signatures reward (day 143).",
         "slot": ""
       },
       {
@@ -4757,9 +4757,9 @@
       }
     ]
   },
-  "next": "Society to process the hydra contract today. Aether's voice cut off mid-test by an outside presence; Clive filing a vague ward report and keeping Nate's name out of it. Rufus wants a private talk. Vance in about 3 weeks (keep up aura-holding; return his book). Tobin and the watchers. Show Hollis the Turning Millstone; decide on Lightning Essence auction or buyout. Repay Marit's 2-iron tab. Old City: wait for Arella. Rufus: don't fill awakening-stone slots yet; an opportunity (a 'thing') comes in about a month.",
+  "next": "Go with Jason to Thalia Mercer today with the recording. Log any ability change in Jason's shared notebook. Hunter's Road III at 43/50. Rufus wants a private talk. Vance's book still to return (keep up aura-holding). Tobin and the watchers. Show Hollis the Turning Millstone; decide on Lightning Essence auction or buyout. Repay Marit's 2-iron tab. Old City: wait for Arella. Rufus: don't fill awakening-stone slots yet; Farrah about to explain the opportunity.",
   "about": "Nate Maray's campaign sheet. Edit this file after each scene and set rev to a new string. Equip, loadouts, and pinned tabs stay on the phone. See DATA_SCHEMA.md.",
-  "coins": "1 silver · 2878 iron · 330 lesser",
+  "coins": "1 silver · 3493 iron · 330 lesser",
   "racial": [
     {
       "name": "Relentless Momentum",
@@ -4843,21 +4843,21 @@
   "vitals": [
     {
       "pct": 100,
-      "note": "Full after a night's sleep at Sailor's Watch, day 115.",
+      "note": "Full, midday day 144.",
       "tone": "health",
       "label": "HEALTH",
       "value": 100
     },
     {
       "pct": 100,
-      "note": "Full after a night's sleep at Sailor's Watch, day 115. Momentum 0.",
+      "note": "Full, midday day 144. Momentum 0.",
       "tone": "mana",
       "label": "MANA",
       "value": 100
     },
     {
       "pct": 100,
-      "note": "Full after a night's sleep at Sailor's Watch, day 115.",
+      "note": "Full, midday day 144.",
       "tone": "stamina",
       "label": "STAMINA",
       "value": 100
@@ -4932,7 +4932,7 @@
     }
   ],
   "identity": {
-    "asOf": "Dusk, day 115 in this world, the Island's park district",
+    "asOf": "Early afternoon, day 144 in this world, the Mercer residence on the Island",
     "name": "Nate Maray",
     "rank": "Iron rank",
     "slots": [
@@ -4960,8 +4960,20 @@
     "kicker": "AETHER SYSTEM · OUTWORLDER",
     "essenceLine": "4 of 4 essences"
   },
-  "location": "Back at the picnic in the Island's park district at dusk on day 115 as everyone packs up, with Clive asking whether Nate is heading to Sailor's Watch.",
+  "location": "In the park by the pond at the Mercer residence on the Island, the ring of five towers with glass walkways, with Jason, talking to Thalia Mercer early on the afternoon of day 144.",
   "missions": [
+    {
+      "kind": "SYSTEM",
+      "name": "A Quiet House",
+      "detail": "Landed midday day 144 on Rufus's balcony at Sailor's Watch when Nate agreed to stand with Jason Asano before Thalia Mercer. Main: accompany Jason to Lady Mercer 1/1 (Mercer residence, early afternoon day 144); see the recording crystal placed in her hands 0/1. Optional: keep the matter out of Adventure Society channels until she has seen it 0/1. Bonus: Jason walks out of the Mercer estate unharmed and uncharged 0/1. Rewards: 200 iron spirit coins, 1 Lightning Quintessence, 1 iron-rank equipment piece (main); 1 Wind Quintessence (optional); 1 Awakening Stone, common (bonus).",
+      "status": "ACTIVE"
+    },
+    {
+      "kind": "SYSTEM",
+      "name": "Sixteen Signatures",
+      "detail": "Landed day 116 when Nate began working Adventure Society one-star contracts back to back. Objective: complete iron contracts 16/16 (delta villages, river villages, desert edge, days 116–143). MISSION COMPLETE, rewards auto-deposited: 150 iron spirit coins, 1 Lightning Quintessence, 1 Water Quintessence, plus 25 iron unlisted.",
+      "status": "COMPLETE"
+    },
     {
       "kind": "SYSTEM",
       "name": "What the Marsh Kept",
@@ -4971,8 +4983,8 @@
     {
       "kind": "CONTRACT",
       "name": "Marsh wyrm two-star contract",
-      "detail": "Jason Asano's Adventure Society two-star contract (minimum team of three), joined midday day 113 with Humphrey and Clive. Find the dead solo adventurer's body and kill what did it, or bring back his badge. Casket and badge handed to the Adventure Society front desk, dusk day 114.",
-      "status": "ACTIVE"
+      "detail": "Jason Asano's Adventure Society two-star contract (minimum team of three), joined midday day 113 with Humphrey and Clive. Find the dead solo adventurer's body and kill what did it, or bring back his badge. Casket and badge handed to the Adventure Society front desk, dusk day 114. Society processed the hydra contract; Nate's share paid 120 iron. CONTRACT COMPLETE.",
+      "status": "COMPLETE"
     },
     {
       "kind": "SYSTEM",
@@ -5061,7 +5073,7 @@
     {
       "kind": "SYSTEM",
       "name": "Hunter's Road III",
-      "detail": "Landed day 109 afternoon at the haze dip up the north channel. Objective: slay one-star monsters 2/50 (1: Star-Marked low-iron thorny-tongue frog, Invictus smash after Arc Step; 2: high-iron thorny-tongue frog, Starfall Feast on 4 Comet Burn). Rewards on completion: 500 iron spirit coins, 1 Lightning Quintessence, 1 Water Quintessence, 1 Earth Quintessence, 1 Awakening Stone, and an iron-rank equipment item.",
+      "detail": "Landed day 109 afternoon at the haze dip up the north channel. Objective: slay one-star monsters 43/50 (3–43: one-star kills across 16 iron contracts in the delta villages, river villages and desert edge, days 116–143; 1: Star-Marked low-iron thorny-tongue frog, Invictus smash after Arc Step; 2: high-iron thorny-tongue frog, Starfall Feast on 4 Comet Burn). Rewards on completion: 500 iron spirit coins, 1 Lightning Quintessence, 1 Water Quintessence, 1 Earth Quintessence, 1 Awakening Stone, and an iron-rank equipment item.",
       "status": "ACTIVE"
     },
     {
@@ -5290,13 +5302,13 @@
     {
       "tag": "Lightning · Special ability (movement, teleport, lightning)",
       "name": "Arc Step",
-      "rank": "Iron 0",
+      "rank": "Iron 1",
       "ranks": {
         "Bronze": "Can carry one willing ally in physical contact. (Magic Society record, nearest match; not guaranteed, revealed at rank-up.)"
       },
       "detail": "Dissolve into lightning and reappear at a point in line of sight up to about 60 ft away. Enemies in the path take lightning damage and gain [Static Charge]. Each use grants an instance of [Momentum]. Cannot carry passengers. Cost: Low mana [4%]. Cooldown: None.",
       "essence": "Lightning",
-      "progress": 25
+      "progress": 2
     },
     {
       "tag": "Star · Special ability (star, mark, tracking)",
@@ -5307,7 +5319,7 @@
       },
       "detail": "Mark a creature or object you can see with [Starlit]. You always sense its direction and distance through obstacles, out to about 3,300 ft. One mark at a time. Weapons you throw at it curve toward it, and each thrown hit inflicts [Starweight]. Cost: Very low mana [2%]. Cooldown: None.",
       "essence": "Star",
-      "progress": 13
+      "progress": 30
     },
     {
       "tag": "Wind · Conjuration (wind, storm, lightning, movement)",
@@ -5319,7 +5331,7 @@
       },
       "detail": "Conjure a scarf of storm cloud threaded with lightning. Worn, it deflects projectiles and blunts blows, more for each [Momentum] you hold, and lets you fall slowly and glide down safely. Shed it and the lightning crawls over your body, sharply raising your speed until it reweaves. Cost: Low mana [5%] to conjure, then very low mana [1%] per minute; Shed costs low mana per second. Cooldown: None; 10 seconds to reweave after a Shed.",
       "essence": "Wind",
-      "progress": 14
+      "progress": 29
     },
     {
       "tag": "Comet · Special attack (melee, thrown, fire, light)",
@@ -5330,7 +5342,7 @@
       },
       "detail": "Your weapon, fist or thrown weapon ignites with a comet trail. The strike consumes all your [Momentum], dealing extra damage for each, and inflicts [Comet Burn]. Cost: Low mana [6%] and low stamina [5%]. Cooldown: 6 seconds.",
       "essence": "Comet",
-      "progress": 15
+      "progress": 36
     },
     {
       "tag": "Star · Conjuration (star, light, healing)",
@@ -5341,7 +5353,7 @@
       },
       "detail": "Conjure three motes of starlight that orbit you and give off light. Fling a mote at a target within about 60 ft for star damage and [Starweight], or ground all three to form a 10-ft pool of starlit water for 1 minute in which allies slowly recover health and stamina. Cost: Moderate mana [10%]; spent motes re-form after 20 seconds for very low mana [1%]. Cooldown: None; the pool once every 3 minutes.",
       "essence": "Star",
-      "progress": 12
+      "progress": 26
     },
     {
       "tag": "Wind · Conjuration (wind, storm, sky, area)",
@@ -5353,7 +5365,7 @@
       },
       "detail": "Call down a low ceiling of storm sky about 30 ft across over a point within about 60 ft; you can move it at walking pace with focus. Beneath it you gain [Momentum] from movement twice as fast, and enemies fight gusts and driving rain that spoil their footing and ranged attacks. Cost: Moderate mana [10%], then very low mana [1%] every 10 seconds. Cooldown: 30 seconds after it ends.",
       "essence": "Wind",
-      "progress": 8
+      "progress": 22
     },
     {
       "tag": "Wind · Special attack (wind, area)",
@@ -5364,7 +5376,7 @@
       },
       "detail": "A blast of storm wind in a cone out to about 15 ft shoves everything back and off balance, knocking down lighter targets and deflecting projectiles. Fire it behind you to launch yourself up or forward and gain [Momentum]. Cost: Low mana [5%]. Cooldown: 6 seconds.",
       "essence": "Wind",
-      "progress": 6
+      "progress": 19
     },
     {
       "tag": "Comet · Aura (omen)",
@@ -5375,7 +5387,7 @@
       },
       "detail": "Aura (about 30 ft). Allies in it move faster. Enemies in it have weakened defences against attackers who are moving, more for each [Momentum] you hold. Cost: None. Cooldown: None.",
       "essence": "Comet",
-      "progress": 0
+      "progress": 10
     },
     {
       "tag": "Star · Special ability (perception, star)",
@@ -5386,18 +5398,18 @@
       },
       "detail": "See fine detail at great distances; line of sight only. Focusing on a creature for a moment inflicts [Exposed]: your next hit on it partially ignores armour and deals increased damage, consuming it. One target at a time. Attacks you make from above deal increased damage, more for each instance of [Starweight] on the target. Cost: None. Cooldown: None.",
       "essence": "Star",
-      "progress": 1
+      "progress": 11
     },
     {
-      "tag": "Lightning · Spell (lightning, area)",
+      "tag": "Lightning · Spell (lightning, area, conjuration)",
       "name": "Thunderhead",
       "rank": "Iron 0",
       "ranks": {
         "Bronze": "Lightning arcs between enemies caught in the burst and jumps a short way to nearby enemies outside it. (Magic Society record, nearest match; not guaranteed, revealed at rank-up.)"
       },
-      "detail": "A burst of storm-lightning rips out about 10 ft from you, staggering enemies and inflicting 2 [Static Charge]. Enemies already carrying [Static Charge] are stunned for a moment instead. Cost: Moderate mana [12%]. Cooldown: 20 seconds.",
+      "detail": "Call a churning storm-cloud over a point within 30 ft for 6 seconds. Every 2 seconds it strikes the enemy beneath it carrying the most [Static Charge], inflicting 1 [Static Charge]. It never strikes allies. You can move freely while it rages. Cost: Moderate mana [14%]. Cooldown: 30 seconds.",
       "essence": "Lightning",
-      "progress": 6
+      "progress": 21
     },
     {
       "tag": "Wind · Special ability (recovery)",
@@ -5408,7 +5420,7 @@
       },
       "detail": "Consuming [Momentum] restores 2% mana and 2% stamina per instance. While you're moving, your natural mana and stamina recovery is as fast as at rest. Cost: None. Cooldown: None.",
       "essence": "Wind",
-      "progress": 7
+      "progress": 20
     },
     {
       "tag": "Comet · Special ability (movement, hunt)",
@@ -5419,7 +5431,7 @@
       },
       "detail": "You move faster while moving toward your [Starlit] target, and your [Momentum] doesn't fade while you do. Each thrown weapon that hits your [Starlit] target grants [Momentum]. Cost: None. Cooldown: None.",
       "essence": "Comet",
-      "progress": 8
+      "progress": 20
     },
     {
       "tag": "Comet · Spell (fire, light, execute)",
@@ -5433,7 +5445,7 @@
       },
       "detail": "Speak the incantation to ignite every [Comet Burn] on a target within about 30 ft in one flare, consuming them all. Deals radiant fire damage that scales with the instances consumed and restores health, stamina and mana for each. Cost: Low mana [5%]. Cooldown: 15 seconds.",
       "essence": "Comet",
-      "progress": 4
+      "progress": 16
     },
     {
       "tag": "Star · Conjuration (star, gravity, darkness)",
@@ -5447,7 +5459,7 @@
       },
       "detail": "Conjure a tiny, dense dark star at a point you can see within about 60 ft. Enemies within about 15 ft are dragged toward it, slowed, crushed, and gain [Starweight] every 2 seconds. Collapse it to strike everything in the pull, with extra damage per [Starweight], consuming them. Cost: Moderate mana [10%], then about 1% mana every 2 seconds. Cooldown: 20 seconds after it ends.",
       "essence": "Star",
-      "progress": 3
+      "progress": 14
     },
     {
       "tag": "Lightning · Spell (lightning, area, duration)",
@@ -5455,7 +5467,7 @@
       "rank": "Iron 0",
       "detail": "Call down a rain of charged droplets over a 20-ft radius around you for 10 seconds. Enemies in it take minor lightning damage and gain [Static Charge] every 3 seconds. Cost: Low mana [6%]. Cooldown: 15 seconds.",
       "essence": "Lightning",
-      "progress": 5
+      "progress": 17
     },
     {
       "tag": "Lightning · Special ability (speed, lightning, stance)",
@@ -5466,14 +5478,14 @@
       },
       "detail": "Channel lightning through your body for as long as you sustain it: sharply faster movement, reflexes and attacks, and extra lightning damage on your strikes. Cost: Low mana [5%] to start, then low mana [3%] and very low stamina [2%] every 10 seconds. Cooldown: 30 seconds after it ends.",
       "essence": "Lightning",
-      "progress": 4
+      "progress": 15
     }
   ],
   "worldTime": {
-    "day": 115,
-    "time": "Dusk",
-    "detail": "Early morning, breakfast time at Sailor's Watch after a full night's sleep.",
-    "dayLabel": "115 days in this world"
+    "day": 144,
+    "time": "Early afternoon",
+    "detail": "At the Mercer residence on the Island, talking with Thalia Mercer by the pond.",
+    "dayLabel": "144 days in this world"
   },
   "abilityMeta": {
     "slotsLabel": "LIGHTNING 4/5 · STAR 4/5 · WIND 4/5 · COMET 4/5 AWAKENED",
