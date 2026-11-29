@@ -178,6 +178,18 @@
         {
           "x": 126,
           "y": 108
+        },
+        {
+          "x": 235,
+          "y": 214
+        },
+        {
+          "x": 235,
+          "y": 184
+        },
+        {
+          "x": 134,
+          "y": 252
         }
       ],
       "blocks": [
@@ -1180,7 +1192,7 @@
           "y": 378,
           "dx": -10,
           "dy": -8,
-          "name": "Greenstone: the Island (Sailor's Watch)",
+          "name": "Greenstone: the Island (Magic Society)",
           "anchor": "end",
           "current": true
         }
@@ -1354,10 +1366,10 @@
         "seen": "Sailor's Watch (room 32, kitchen, roof garden, Rufus's suite) and the transit station.",
         "place": "The Island",
         "region": "Greenstone",
-        "current": true
+        "current": false
       },
       {
-        "seen": "Administration lobby with the contract board, intake waiting room, intake room, and the front desk (Dannic Holt's badge returned, dusk day 114).",
+        "seen": "Administration lobby with the contract board, intake waiting room, intake room, and the front desk (Dannic Holt's badge returned, dusk day 114). Campus steps, mid-morning day 115.",
         "place": "Adventure Society campus",
         "region": "Greenstone",
         "current": false
@@ -1477,10 +1489,10 @@
         "current": false
       },
       {
-        "seen": "Campus grounds and Clive's cluttered study, evening day 114.",
+        "seen": "Campus grounds and Clive's cluttered study, evening day 114. Clive's warded workroom, late morning day 115.",
         "place": "Magic Society",
         "region": "Greenstone",
-        "current": false
+        "current": true
       },
       {
         "seen": "Farmhouse, wrecked coop, back yard where the sand shab died.",
@@ -3920,7 +3932,7 @@
       }
     ]
   },
-  "rev": "2026-11-23-aether-732",
+  "rev": "2026-11-23-aether-739",
   "gear": {
     "doll": [
       [
@@ -4728,7 +4740,7 @@
       }
     ]
   },
-  "next": "Hydra report at the Adventure Society mid-morning day 115 (Humphrey fetching Nate and Jason). Clive to search the Magic Society archives on Nate's interface; Humphrey may ask his mother if Clive finds nothing. Rufus wants a private talk. Vance in about 3 weeks (keep up aura-holding; return his book). Tobin and the watchers. Show Hollis the Turning Millstone; decide on Lightning Essence auction or buyout. Repay Marit's 2-iron tab. Old City: wait for Arella.",
+  "next": "Society to process the hydra contract today. Clive to run private tests on Nate's interface (no archive record of talking interfaces; racial gifts can change). Rufus wants a private talk. Vance in about 3 weeks (keep up aura-holding; return his book). Tobin and the watchers. Show Hollis the Turning Millstone; decide on Lightning Essence auction or buyout. Repay Marit's 2-iron tab. Old City: wait for Arella.",
   "about": "Nate Maray's campaign sheet. Edit this file after each scene and set rev to a new string. Equip, loadouts, and pinned tabs stay on the phone. See DATA_SCHEMA.md.",
   "coins": "1 silver · 2878 iron · 330 lesser",
   "racial": [
@@ -4903,7 +4915,7 @@
     }
   ],
   "identity": {
-    "asOf": "Morning, day 115 in this world, Sailor's Watch",
+    "asOf": "Late morning, day 115 in this world, Magic Society",
     "name": "Nate Maray",
     "rank": "Iron rank",
     "slots": [
@@ -4931,7 +4943,7 @@
     "kicker": "AETHER SYSTEM · OUTWORLDER",
     "essenceLine": "4 of 4 essences"
   },
-  "location": "In the dining room at Sailor's Watch at breakfast on the early morning of day 115, sitting down with Gary at his corner table, waiting for Humphrey to fetch him and Jason mid-morning.",
+  "location": "Seated in a chalk circle in Clive's warded workroom at the Magic Society late on the morning of day 115, with Clive, Humphrey, and Stash, for Clive's interface tests.",
   "missions": [
     {
       "kind": "SYSTEM",
@@ -5442,7 +5454,7 @@
   ],
   "worldTime": {
     "day": 115,
-    "time": "Morning",
+    "time": "Late morning",
     "detail": "Early morning, breakfast time at Sailor's Watch after a full night's sleep.",
     "dayLabel": "115 days in this world"
   },
