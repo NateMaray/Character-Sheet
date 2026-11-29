@@ -3692,7 +3692,7 @@
       }
     ]
   },
-  "rev": "2026-11-23-aether-664",
+  "rev": "2026-11-23-aether-675",
   "gear": {
     "doll": [
       [
@@ -3894,11 +3894,6 @@
         "slot": ""
       },
       {
-        "qty": "",
-        "name": "Magic Society letter folder",
-        "note": "Slim folder, sealed cream paper. Interview request from O. Vellacourt, Senior Cartographer, Office of Survey and Records, to the field witness on the delta flow survey: present it at the Magic Society campus records wing any day this week, second to fifth bell. P.S. Mr Standish need not attend. Given by Arella, day 109."
-      },
-      {
         "qty": 4,
         "name": "Monster Core (Iron)",
         "note": "From the thorny-tongue frog in the sluice pool past Holloway's field, looted mid-afternoon day 109 (Something in the Reeds). +1 looted from the huge thorny-tongue frog (mid-afternoon day 109). +2 looted from the Star-Marked low-iron and the high-iron thorny-tongue frogs up the north channel (afternoon day 109).",
@@ -3989,7 +3984,8 @@
       }
     ],
     "borrowed": [
-      "Foreman's lamp"
+      "Foreman's lamp",
+      "On Unsolicited Accords"
     ],
     "equipped": [
       {
@@ -4042,9 +4038,9 @@
         "empty": "empty"
       },
       {
-        "qty": "",
-        "name": "",
-        "note": "",
+        "qty": 1,
+        "name": "On Unsolicited Accords",
+        "note": "By Magister Corin. Borrowed from Magister Halen Vance, Room Four, East Annex, day 110. A loan; must be returned.",
         "slot": "Off hand",
         "empty": "empty"
       },
@@ -4333,9 +4329,9 @@
         "Off hand",
         "Main hand"
       ],
-      "Magic Society letter folder": [
-        "Main hand",
-        "Off hand"
+      "On Unsolicited Accords": [
+        "Off hand",
+        "Main hand"
       ]
     },
     "appliedActions": [
@@ -4481,7 +4477,7 @@
       }
     ]
   },
-  "next": "An astral being pruned all 16 abilities (night day 109): 'Too much for an iron ranker... Earn the rest.' Rufus wants a private talk. Soul tremor (night day 109) fired an involuntary Arc Step out of Sailor's Watch; a hooded watcher with an eye-over-open-book satchel badge took notes and left toward the harbour; Rufus wants Vance tomorrow. Dam and haze dip reported to Arella (evening day 109); she's sending higher-rank people quietly and posting a warden at the east farms by midnight; party reports to her at first bell on day 111, after the Magic Society. Magic Society interview (letter folder in Pocket Space): present it to O. Vellacourt at the records wing, any day this week, second to fifth bell (Arella: go tomorrow, day 110, rested; say less than you know); Arella says go, and the Old City and the reason for the quiet cap stay secret (refer sewer, cistern, or seal questions to her). Something in the Reeds (party: Humphrey, Stash, Clive, Jason; at Osric's stilt hut in daylight; Osric is missing, door open, his coat and boots left in the hut, cracked sickle at the water's edge; tracks inspected; thorny-tongue frog killed and looted; Osric safe with an injured leg; its trail runs one way, down from upstream (Clive); Osric needs a healer; report to Arella still open); Big frog killed and looted (Bigger Fish complete); Clive suspects something up the cut is making the frogs; Humphrey's shoulder healed with the well; Humphrey wants a word about steps; Osric Fenn's drainage cuts past Holloway's field (east gate, levee road, past second culvert); Osric pays 11 iron; Arella wants anything seen at the eastern farms reported to her personally (Humphrey found 11 farm reports in 6 days: flattened crops, 3 missing dogs (the third taken from its kennel), 3 naming the drainage cuts). Old City archway: stay away until Arella sends for Nate. Show Hollis the Turning Millstone; decide on Lightning Essence auction or buyout. Marit keeps a 2-iron tab to repay with interest on a future sale.",
+  "next": "An astral being pruned all 16 abilities (night day 109): 'Too much for an iron ranker... Earn the rest.' Rufus wants a private talk. Soul tremor (night day 109) fired an involuntary Arc Step out of Sailor's Watch; a hooded watcher with an eye-over-open-book satchel badge took notes and left toward the harbour; seen again leaving the records wing toward the campus gates (afternoon day 110); Vance (day 110): his tuned fork rang and cracked near midnight; seam well over halfway shut, about 3 more weeks to latch; the mark is quiet and not reaching, but he can't tell if it listens. Vance: ten minutes of inward aura-holding morning and night; come back in three weeks or sooner if anything rings; return his book; the fork stays tuned (Nate gave permission). Dam and haze dip reported to Arella (evening day 109); she's sending higher-rank people quietly and posting a warden at the east farms by midnight; party reports to her at first bell on day 111, after the Magic Society. Magic Society interview with O. Vellacourt done (late morning day 110; Nate signed a standard field-witness confirmation, follow-up-survey clause struck; letter stays with her); Arella: and the Old City and the reason for the quiet cap stay secret (refer sewer, cistern, or seal questions to her). Something in the Reeds (party: Humphrey, Stash, Clive, Jason; at Osric's stilt hut in daylight; Osric is missing, door open, his coat and boots left in the hut, cracked sickle at the water's edge; tracks inspected; thorny-tongue frog killed and looted; Osric safe with an injured leg; its trail runs one way, down from upstream (Clive); Osric needs a healer; report to Arella still open); Big frog killed and looted (Bigger Fish complete); Clive suspects something up the cut is making the frogs; Humphrey's shoulder healed with the well; Humphrey wants a word about steps; Osric Fenn's drainage cuts past Holloway's field (east gate, levee road, past second culvert); Osric pays 11 iron; Arella wants anything seen at the eastern farms reported to her personally (Humphrey found 11 farm reports in 6 days: flattened crops, 3 missing dogs (the third taken from its kennel), 3 naming the drainage cuts). Old City archway: stay away until Arella sends for Nate. Show Hollis the Turning Millstone; decide on Lightning Essence auction or buyout. Marit keeps a 2-iron tab to repay with interest on a future sale.",
   "about": "Nate Maray's campaign sheet. Edit this file after each scene and set rev to a new string. Equip, loadouts, and pinned tabs stay on the phone. See DATA_SCHEMA.md.",
   "coins": "1 silver · 2573 iron · 330 lesser",
   "racial": [
@@ -4655,7 +4651,7 @@
     }
   ],
   "identity": {
-    "asOf": "Evening, day 109 in this world, Director Arella's office, Adventure Society, Greenstone",
+    "asOf": "Afternoon, day 110 in this world, Magic Society campus gates, Greenstone",
     "name": "Nate Maray",
     "rank": "Iron rank",
     "slots": [
@@ -4683,7 +4679,7 @@
     "kicker": "AETHER SYSTEM · OUTWORLDER",
     "essenceLine": "4 of 4 essences"
   },
-  "location": "At the half-open door of Room Four in the Magic Society East Annex with Rufus and Gary, early morning of day 110, as Magister Halen Vance waits beside the damping circle holding a cracked glass case.",
+  "location": "On the gravel path just inside the Magic Society campus gates in the early afternoon of day 110, face to face with the eye-and-book watcher, who knows Nate's name.",
   "missions": [
     {
       "kind": "SYSTEM",
@@ -5182,8 +5178,8 @@
   ],
   "worldTime": {
     "day": 110,
-    "time": "Early morning",
-    "detail": "Early morning, Room Four, Magic Society East Annex.",
+    "time": "Afternoon",
+    "detail": "Early afternoon, near the Magic Society campus gates.",
     "dayLabel": "110 days in this world"
   },
   "abilityMeta": {
