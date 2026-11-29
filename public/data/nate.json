@@ -3692,7 +3692,7 @@
       }
     ]
   },
-  "rev": "2026-11-23-aether-685",
+  "rev": "2026-11-23-aether-695",
   "gear": {
     "doll": [
       [
@@ -4020,7 +4020,7 @@
             "slot": "Shoes"
           },
           {
-            "name": "Midnight-blue river-lizard hide boots",
+            "name": "Fenwalker Boots",
             "slot": "Shoes"
           },
           {
@@ -4269,7 +4269,7 @@
       },
       {
         "name": "Midnight-blue river-lizard hide boots",
-        "note": "Iron rank, from Filbert's Fine Leather Emporium (trade hall arcade, day 104, 95 iron spirit coins with Jason's two-pair discount). Dyed midnight-blue hide with muted silver trim and buckles; waterproof, mud-shedding, self-cleaning, feather-light, silent grip on slick wood and wet moss. Worn, swapped on instantly at the black pool on the east side of the rise, mid-morning day 114.",
+        "note": "Iron rank, from Filbert's Fine Leather Emporium (trade hall arcade, day 104, 95 iron spirit coins with Jason's two-pair discount). Dyed midnight-blue hide with muted silver trim and buckles; waterproof, mud-shedding, self-cleaning, feather-light, silent grip on slick wood and wet moss. In the wardrobe.",
         "slot": "Shoes"
       },
       {
@@ -4280,7 +4280,7 @@
       {
         "qty": "",
         "name": "Fenwalker Boots",
-        "note": "Iron rank. The wearer doesn't sink in mud or marsh and moves through reeds without snagging. Up the Cut reward (sunset day 109). Back in the wardrobe, swapped off at the black pool on the east side of the rise, mid-morning day 114.",
+        "note": "Iron rank. The wearer doesn't sink in mud or marsh and moves through reeds without snagging. Up the Cut reward (sunset day 109). Worn, swapped on instantly on the flooded lowest level beneath the delta rise, midday day 114.",
         "slot": "Shoes"
       }
     ],
@@ -4658,7 +4658,7 @@
     }
   ],
   "identity": {
-    "asOf": "Mid-morning, day 114 in this world, delta marshes",
+    "asOf": "Noon, day 114 in this world, lowest level beneath the delta rise",
     "name": "Nate Maray",
     "rank": "Iron rank",
     "slots": [
@@ -4686,7 +4686,7 @@
     "kicker": "AETHER SYSTEM · OUTWORLDER",
     "essenceLine": "4 of 4 essences"
   },
-  "location": "At the edge of the big black pool on the east side of a rise in the delta marshes at mid-morning of day 114, Stormveil on, with Jason, Humphrey and Clive, where an underwater current draws into the rise toward Dannic Holt's badge.",
+  "location": "Knee-deep in water inside a vast, rotted training hall on the flooded lowest level beneath the delta rise around midday of day 114, Stormveil on, with Jason, Humphrey (dragon-scale armour, wing-blade drawn) and Clive, facing 28 dormant iron-rank stone training constructs.",
   "missions": [
     {
       "kind": "SYSTEM",
@@ -5197,8 +5197,8 @@
   ],
   "worldTime": {
     "day": 114,
-    "time": "Mid-morning",
-    "detail": "Mid-morning, a rise of higher ground in the delta marshes.",
+    "time": "Noon",
+    "detail": "Midday, the flooded lowest level of the complex beneath the delta rise.",
     "dayLabel": "114 days in this world"
   },
   "abilityMeta": {
