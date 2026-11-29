@@ -3949,7 +3949,7 @@
       }
     ]
   },
-  "rev": "2026-11-23-aether-751",
+  "rev": "2026-11-23-aether-756",
   "gear": {
     "doll": [
       [
@@ -4073,9 +4073,9 @@
         "slot": ""
       },
       {
-        "qty": 4,
+        "qty": 5,
         "name": "Lightning Quintessence",
-        "note": "Iron rank, common. 2 prior + 1 from Something in the Cellar reward (midday day 107). +1 Sixteen Signatures reward (day 143).",
+        "note": "Iron rank, common. 2 prior + 1 from Something in the Cellar reward (midday day 107). +1 Sixteen Signatures reward (day 143). +1 A Quiet House main (day 144).",
         "slot": ""
       },
       {
@@ -4097,9 +4097,9 @@
         "slot": ""
       },
       {
-        "qty": 1,
+        "qty": 2,
         "name": "Wind Quintessence",
-        "note": "Iron rank, common. Crafting material: magic condensed into the essence of wind; a component for ritual magic, alchemy, and forging. Reward from Rearranged Furniture, morning day 104.",
+        "note": "Iron rank, common. Crafting material: magic condensed into the essence of wind; a component for ritual magic, alchemy, and forging. Reward from Rearranged Furniture, morning day 104. +1 A Quiet House optional (day 144).",
         "slot": ""
       },
       {
@@ -4190,6 +4190,12 @@
         "qty": 1,
         "name": "Awakening Stone of the Shallows",
         "note": "Unranked, common. An awakening stone containing the power of the shallows. Walnut-sized, cloudy grey, inner light like sun through shallow water, heavier than it looks. Requirements: unawakened essence ability. Effect: awakens an essence ability. What the Marsh Kept optional reward, day 114; held unused.",
+        "slot": ""
+      },
+      {
+        "qty": 1,
+        "name": "Awakening Stone (common)",
+        "note": "Unranked, common. A Quiet House bonus, mid-afternoon day 144.",
         "slot": ""
       }
     ],
@@ -4294,6 +4300,11 @@
             "name": "Mirehide Wraps",
             "note": "Iron rank, uncommon equipment (hands). Hand wraps of dark, oiled marsh leather. Effect: reduces the damage the wearer's hands take from their own unarmed strikes. Effect: unarmed strikes inflict [Marsh Venom] (poison damage over time; stacks). What the Marsh Kept reward, early afternoon day 114. Worn from evening day 114.",
             "slot": "Hands"
+          },
+          {
+            "name": "Hushweave Scarf",
+            "note": "Iron rank, uncommon. Reward from A Quiet House (main), day 144. Soft charcoal-grey scarf with a faint silver thread. Worn, it dampens the edges of your aura, making it easier to pull in and hold small, and briefly smooths the shakes after heavy aura pressure. Not invisibility; trained senses still find you. Worn from early afternoon day 144.",
+            "slot": "Neck"
           }
         ]
       },
@@ -4556,6 +4567,11 @@
         "name": "Mirehide Wraps",
         "note": "Iron rank, uncommon equipment (hands). Hand wraps of dark, oiled marsh leather. Effect: reduces the damage the wearer's hands take from their own unarmed strikes. Effect: unarmed strikes inflict [Marsh Venom] (poison damage over time; stacks). What the Marsh Kept reward, early afternoon day 114. Worn from evening day 114.",
         "slot": "Hands"
+      },
+      {
+        "name": "Hushweave Scarf",
+        "note": "Iron rank, uncommon. Reward from A Quiet House (main), day 144. Soft charcoal-grey scarf with a faint silver thread. Worn, it dampens the edges of your aura, making it easier to pull in and hold small, and briefly smooths the shakes after heavy aura pressure. Not invisibility; trained senses still find you.",
+        "slot": "Neck"
       }
     ],
     "emptyLabels": {
@@ -4757,9 +4773,9 @@
       }
     ]
   },
-  "next": "Go with Jason to Thalia Mercer today with the recording. Log any ability change in Jason's shared notebook. Hunter's Road III at 43/50. Rufus wants a private talk. Vance's book still to return (keep up aura-holding). Tobin and the watchers. Show Hollis the Turning Millstone; decide on Lightning Essence auction or buyout. Repay Marit's 2-iron tab. Old City: wait for Arella. Rufus: don't fill awakening-stone slots yet; Farrah about to explain the opportunity.",
+  "next": "Log any ability change in Jason's shared notebook. Hunter's Road III at 43/50. Rufus wants a private talk. Vance's book still to return (keep up aura-holding). Tobin and the watchers. Show Hollis the Turning Millstone; decide on Lightning Essence auction or buyout. Repay Marit's 2-iron tab. Old City: wait for Arella. Rufus: don't fill awakening-stone slots yet; Farrah about to explain the opportunity.",
   "about": "Nate Maray's campaign sheet. Edit this file after each scene and set rev to a new string. Equip, loadouts, and pinned tabs stay on the phone. See DATA_SCHEMA.md.",
-  "coins": "1 silver · 3493 iron · 330 lesser",
+  "coins": "1 silver · 3723 iron · 330 lesser",
   "racial": [
     {
       "name": "Relentless Momentum",
@@ -4857,7 +4873,7 @@
     },
     {
       "pct": 100,
-      "note": "Full, midday day 144.",
+      "note": "Full; the shakes from Thalia Mercer's aura pressure passed once the Hushweave Scarf went on, day 144.",
       "tone": "stamina",
       "label": "STAMINA",
       "value": 100
@@ -4932,7 +4948,7 @@
     }
   ],
   "identity": {
-    "asOf": "Early afternoon, day 144 in this world, the Mercer residence on the Island",
+    "asOf": "Late afternoon, day 144 in this world, on the Island streets near Sailor's Watch",
     "name": "Nate Maray",
     "rank": "Iron rank",
     "slots": [
@@ -4960,13 +4976,13 @@
     "kicker": "AETHER SYSTEM · OUTWORLDER",
     "essenceLine": "4 of 4 essences"
   },
-  "location": "In the park by the pond at the Mercer residence on the Island, the ring of five towers with glass walkways, with Jason, talking to Thalia Mercer early on the afternoon of day 144.",
+  "location": "Walking the Island streets back toward Sailor's Watch with Jason, late afternoon on day 144.",
   "missions": [
     {
       "kind": "SYSTEM",
       "name": "A Quiet House",
-      "detail": "Landed midday day 144 on Rufus's balcony at Sailor's Watch when Nate agreed to stand with Jason Asano before Thalia Mercer. Main: accompany Jason to Lady Mercer 1/1 (Mercer residence, early afternoon day 144); see the recording crystal placed in her hands 0/1. Optional: keep the matter out of Adventure Society channels until she has seen it 0/1. Bonus: Jason walks out of the Mercer estate unharmed and uncharged 0/1. Rewards: 200 iron spirit coins, 1 Lightning Quintessence, 1 iron-rank equipment piece (main); 1 Wind Quintessence (optional); 1 Awakening Stone, common (bonus).",
-      "status": "ACTIVE"
+      "detail": "Landed midday day 144 on Rufus's balcony at Sailor's Watch when Nate agreed to stand with Jason Asano before Thalia Mercer. Main: accompany Jason to Lady Mercer 1/1 (Mercer residence, early afternoon day 144); see the recording crystal placed in her hands 1/1 (Jason left it on her desk, early afternoon day 144; MAIN COMPLETE, rewards auto-deposited: 200 + 30 unlisted iron, 1 Lightning Quintessence, Hushweave Scarf). Optional: keep the matter out of Adventure Society channels until she has seen it 1/1 (she viewed the recording in her study, early afternoon day 144; OPTIONAL COMPLETE, 1 Wind Quintessence auto-deposited). Bonus: Jason walks out of the Mercer estate unharmed and uncharged 1/1 (mid-afternoon day 144; BONUS COMPLETE, 1 common Awakening Stone auto-deposited). MISSION COMPLETE. Rewards: 200 iron spirit coins, 1 Lightning Quintessence, 1 iron-rank equipment piece (main); 1 Wind Quintessence (optional); 1 Awakening Stone, common (bonus).",
+      "status": "COMPLETE"
     },
     {
       "kind": "SYSTEM",
@@ -5483,8 +5499,8 @@
   ],
   "worldTime": {
     "day": 144,
-    "time": "Early afternoon",
-    "detail": "At the Mercer residence on the Island, talking with Thalia Mercer by the pond.",
+    "time": "Late afternoon",
+    "detail": "Walking the Island streets back toward Sailor's Watch with Jason.",
     "dayLabel": "144 days in this world"
   },
   "abilityMeta": {
