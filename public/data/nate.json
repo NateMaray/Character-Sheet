@@ -3949,7 +3949,7 @@
       }
     ]
   },
-  "rev": "2026-11-23-aether-743",
+  "rev": "2026-11-23-aether-748",
   "gear": {
     "doll": [
       [
@@ -4757,7 +4757,7 @@
       }
     ]
   },
-  "next": "Society to process the hydra contract today. Aether's voice cut off mid-test by an outside presence; Clive filing a vague ward report and keeping Nate's name out of it. Rufus wants a private talk. Vance in about 3 weeks (keep up aura-holding; return his book). Tobin and the watchers. Show Hollis the Turning Millstone; decide on Lightning Essence auction or buyout. Repay Marit's 2-iron tab. Old City: wait for Arella.",
+  "next": "Society to process the hydra contract today. Aether's voice cut off mid-test by an outside presence; Clive filing a vague ward report and keeping Nate's name out of it. Rufus wants a private talk. Vance in about 3 weeks (keep up aura-holding; return his book). Tobin and the watchers. Show Hollis the Turning Millstone; decide on Lightning Essence auction or buyout. Repay Marit's 2-iron tab. Old City: wait for Arella. Rufus: don't fill awakening-stone slots yet; an opportunity (a 'thing') comes in about a month.",
   "about": "Nate Maray's campaign sheet. Edit this file after each scene and set rev to a new string. Equip, loadouts, and pinned tabs stay on the phone. See DATA_SCHEMA.md.",
   "coins": "1 silver · 2878 iron · 330 lesser",
   "racial": [
@@ -4932,7 +4932,7 @@
     }
   ],
   "identity": {
-    "asOf": "Noon, day 115 in this world, the Island's park district",
+    "asOf": "Dusk, day 115 in this world, the Island's park district",
     "name": "Nate Maray",
     "rank": "Iron rank",
     "slots": [
@@ -4960,7 +4960,7 @@
     "kicker": "AETHER SYSTEM · OUTWORLDER",
     "essenceLine": "4 of 4 essences"
   },
-  "location": "At a picnic in the Island's park district around midday on day 115, having walked over from the Magic Society with Clive.",
+  "location": "Back at the picnic in the Island's park district at dusk on day 115 as everyone packs up, with Clive asking whether Nate is heading to Sailor's Watch.",
   "missions": [
     {
       "kind": "SYSTEM",
@@ -5471,7 +5471,7 @@
   ],
   "worldTime": {
     "day": 115,
-    "time": "Noon",
+    "time": "Dusk",
     "detail": "Early morning, breakfast time at Sailor's Watch after a full night's sleep.",
     "dayLabel": "115 days in this world"
   },
