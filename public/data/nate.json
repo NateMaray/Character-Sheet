@@ -3949,7 +3949,7 @@
       }
     ]
   },
-  "rev": "2026-11-23-aether-778",
+  "rev": "2026-11-23-aether-789",
   "gear": {
     "doll": [
       [
@@ -4151,24 +4151,6 @@
         "slot": ""
       },
       {
-        "qty": 4,
-        "name": "Monster Core (Iron)",
-        "note": "From the thorny-tongue frog in the sluice pool past Holloway's field, looted mid-afternoon day 109 (Something in the Reeds). +1 looted from the huge thorny-tongue frog (mid-afternoon day 109). +2 looted from the Star-Marked low-iron and the high-iron thorny-tongue frogs up the north channel (afternoon day 109).",
-        "slot": ""
-      },
-      {
-        "qty": 31,
-        "name": "Barbed Tongue Thorns",
-        "note": "Black barbed thorns from the thorny-tongue frog's tongue, looted mid-afternoon day 109. Crafting or alchemy material. +12 looted from the huge thorny-tongue frog (day 109). +5 from the Star-Marked low-iron frog and +9 from the high-iron frog, north channel (afternoon day 109).",
-        "slot": ""
-      },
-      {
-        "qty": 1,
-        "name": "Drumming throat sac",
-        "note": "Iron rank (high), uncommon crafting material. The huge thorny-tongue frog's resonant throat sac, wider than a barrel when inflated; carries its drumming. Useful to alchemists or for sound-related crafting. Looted on the bank below Osric Fenn's hut after Clive examined the carcass, mid-afternoon day 109.",
-        "slot": ""
-      },
-      {
         "qty": 1,
         "name": "Thorny-tongue frog hide (high iron)",
         "note": "Iron rank (high), uncommon crafting material. A folded slab of thick warty brown-green hide that shrugged off thrown hammers; good for armour patches or boots. Looted from the high-iron frog spawned in the haze dip, north channel, afternoon day 109.",
@@ -4287,13 +4269,8 @@
           },
           {
             "name": "Mirehide Wraps",
-            "note": "Iron rank, uncommon equipment (hands). Hand wraps of dark, oiled marsh leather. Effect: reduces the damage the wearer's hands take from their own unarmed strikes. Effect: unarmed strikes inflict [Marsh Venom] (poison damage over time; stacks). What the Marsh Kept reward, early afternoon day 114. Worn from evening day 114.",
+            "note": "Iron rank, uncommon equipment (hands). Hand wraps of dark, oiled marsh leather. Effect: reduces the damage the wearer's hands take from their own unarmed strikes. Effect: unarmed strikes inflict [Marsh Venom] (poison damage over time; stacks). What the Marsh Kept reward, early afternoon day 114. Worn from evening day 114. Wrapped tight over the fists, dawn day 146.",
             "slot": "Hands"
-          },
-          {
-            "name": "Hushweave Scarf",
-            "note": "Iron rank, uncommon. Reward from A Quiet House (main), day 144. Soft charcoal-grey scarf with a faint silver thread. Worn, it dampens the edges of your aura, making it easier to pull in and hold small, and briefly smooths the shakes after heavy aura pressure. Not invisibility; trained senses still find you. Worn from early afternoon day 144.",
-            "slot": "Neck"
           }
         ]
       },
@@ -4762,9 +4739,9 @@
       }
     ]
   },
-  "next": "Return to the Heron tonight for Seven. Dry Wells: on Team Kessler (half green rich-family iron-rankers); expedition leaves first light day 146; report the delta tunnel to Danielle Geller. Gave both awakening stones to Pell; Varrow house ritualist absorbs them fourth bell today, Varrow townhouse, Linden Row. Log any ability change in Jason's shared notebook. Hunter's Road III at 43/50. Rufus wants a private talk. Vance's book still to return (keep up aura-holding). Tobin and the watchers. Show Hollis the Turning Millstone; decide on Lightning Essence auction or buyout. Repay Marit's 2-iron tab. Old City: wait for Arella. Rufus: don't fill awakening-stone slots yet; Farrah about to explain the opportunity.",
+  "next": "Seven knows Nate is an outworlder. Promise: come back, tell her about Earth over a dinner on her account, and she'll tell him her real name. Dry Wells: on Team Kessler (half green rich-family iron-rankers); assembly at first light today outside the Adventure Society administration building; report the delta tunnel to Danielle Geller. Gave both awakening stones to Pell; Varrow house ritualist absorbs them fourth bell today, Varrow townhouse, Linden Row. Log any ability change in Jason's shared notebook. Hunter's Road III at 43/50. Rufus wants a private talk. Vance's book still to return (keep up aura-holding). Tobin and the watchers. Show Hollis the Turning Millstone; decide on Lightning Essence auction or buyout. Old City: wait for Arella. Rufus: don't fill awakening-stone slots yet; Farrah about to explain the opportunity.",
   "about": "Nate Maray's campaign sheet. Edit this file after each scene and set rev to a new string. Equip, loadouts, and pinned tabs stay on the phone. See DATA_SCHEMA.md.",
-  "coins": "1 silver · 3723 iron · 330 lesser",
+  "coins": "1 silver · 3745 iron · 330 lesser",
   "racial": [
     {
       "name": "Relentless Momentum",
@@ -4937,7 +4914,7 @@
     }
   ],
   "identity": {
-    "asOf": "Afternoon, day 145 in this world, the Gilded Heron",
+    "asOf": "Dawn, day 146 in this world, the Adventure Society campus",
     "name": "Nate Maray",
     "rank": "Iron rank",
     "slots": [
@@ -4965,7 +4942,7 @@
     "kicker": "AETHER SYSTEM · OUTWORLDER",
     "essenceLine": "4 of 4 essences"
   },
-  "location": "On the Gilded Heron's front step in the afternoon of day 145, after leaving word with Aurel that he'll return this evening for Seven.",
+  "location": "At the Adventure Society campus gates with Jason at dawn on day 146, heading for the expedition assembly.",
   "missions": [
     {
       "kind": "SYSTEM",
@@ -5493,10 +5470,10 @@
     }
   ],
   "worldTime": {
-    "day": 145,
-    "time": "Afternoon",
-    "detail": "Outside the Gilded Heron; Aurel is carrying word to Seven, urgent, that Nate returns tonight.",
-    "dayLabel": "145 days in this world"
+    "day": 146,
+    "time": "Dawn",
+    "detail": "At the Adventure Society campus gates with Jason; the assembly is in front of the administration building.",
+    "dayLabel": "146 days in this world"
   },
   "abilityMeta": {
     "slotsLabel": "LIGHTNING 4/5 · STAR 4/5 · WIND 4/5 · COMET 4/5 AWAKENED",
