@@ -32,7 +32,7 @@ describe("wardrobe", () => {
 
   it("rejects a bad slot, a missing name, a qty that is not text or a number, and a bad outfit list", () => {
     const copy = structuredClone(sheet) as unknown as SheetData;
-    copy.gear = { ...gear, wardrobe: [{ name: "Gloves", slot: "Hands" as "Head" }] };
+    copy.gear = { ...gear, wardrobe: [{ name: "Gloves", slot: "Palm" as "Head" }] };
     expect(validateSheet(copy)).toMatch(/wardrobe/);
     copy.gear = { ...gear, wardrobe: [{ name: "", slot: "Head" }] };
     expect(validateSheet(copy)).toMatch(/wardrobe/);
@@ -48,6 +48,64 @@ describe("wardrobe", () => {
     expect(validateSheet(copy)).toMatch(/outfits/);
     copy.gear = { ...gear, outfits: { name: "Town" } as unknown as GearSource["outfits"] };
     expect(validateSheet(copy)).toMatch(/outfits/);
+  });
+
+  it("accepts Hands after Wrist and wears those clothes on Body", () => {
+    expect(WARDROBE_SLOTS).toEqual(["Outfit", "Head", "Face", "Neck", "Torso", "Wrist", "Hands", "Waist", "Legs", "Shoes"]);
+    const wraps = { name: "Hand wraps", slot: "Hands" as const, note: "Gloves and gauntlets." };
+    const cuff = { name: "Cooling band", slot: "Wrist" as const };
+    const sash = { name: "Red sash", slot: "Waist" as const };
+    const rows = [sash, wraps, cuff];
+    expect(wardrobeShapeOk(rows)).toBe(true);
+
+    const copy = structuredClone(sheet) as unknown as SheetData;
+    copy.gear = {
+      ...gear,
+      wardrobe: rows,
+      equipped: gear.equipped.map((slot) =>
+        slot.slot === "Body" ? { ...slot, clothes: [{ name: "Hand wraps", slot: "Hands" }] } : slot,
+      ),
+    };
+    expect(validateSheet(copy)).toBeNull();
+
+    const items = readWardrobe({ wardrobe: rows });
+    expect(wardrobeGroups(items, "All").map((group) => group.slot)).toEqual(["Wrist", "Hands", "Waist"]);
+    expect(wardrobeGroups(items, "Hands")).toEqual([{ slot: "Hands", items: [{ name: "Hand wraps", slot: "Hands", note: "Gloves and gauntlets." }] }]);
+
+    const source = withWardrobe({
+      wardrobe: rows,
+      equipped: gear.equipped.map((slot) =>
+        slot.slot === "Body" ? { ...slot, clothes: [{ name: "Hand wraps", slot: "Hands" }] } : slot,
+      ),
+    });
+    const state = resolveGear(sheet.rev, source, emptyStore, null).state;
+    expect(state.equipped.find((slot) => slot.slot === "Body")?.clothes).toEqual([{ name: "Hand wraps", slot: "Hands" }]);
+    expect(state.pocket.some((item) => item.name === wraps.name || item.name === cuff.name || item.name === sash.name)).toBe(false);
+
+    const withSash = wearWardrobeItem(state, { name: sash.name, slot: "Waist" });
+    const dressed = wearWardrobeItem(withSash as GearState, { name: cuff.name, slot: "Wrist" }) as GearState;
+    expect(dressed.equipped.find((slot) => slot.slot === "Body")?.clothes).toEqual([
+      { name: "Cooling band", slot: "Wrist" },
+      { name: "Hand wraps", slot: "Hands" },
+      { name: "Red sash", slot: "Waist" },
+    ]);
+    expect(dressed.pocket.map((item) => item.name)).toEqual(state.pocket.map((item) => item.name));
+
+    const off = unwearWardrobeItem(dressed, wraps.name) as GearState;
+    expect(off.equipped.find((slot) => slot.slot === "Body")?.clothes).toEqual([
+      { name: "Cooling band", slot: "Wrist" },
+      { name: "Red sash", slot: "Waist" },
+    ]);
+    expect(off.pocket.some((item) => item.name === wraps.name)).toBe(false);
+    expect(gearChangeActions(dressed, off).map((action) => `${action.kind}:${action.item}:${action.slot}`)).toEqual(["unequip:Hand wraps:Body"]);
+
+    const again = wearWardrobeItem(off, { name: wraps.name, slot: "Hands" }) as GearState;
+    expect(again.equipped.find((slot) => slot.slot === "Body")?.clothes).toEqual([
+      { name: "Cooling band", slot: "Wrist" },
+      { name: "Hand wraps", slot: "Hands" },
+      { name: "Red sash", slot: "Waist" },
+    ]);
+    expect(gearChangeActions(off, again).map((action) => `${action.kind}:${action.item}:${action.slot}`)).toEqual(["equip:Hand wraps:Body"]);
   });
 
   it("lists clothes head to toe and does not spend pocket slots", () => {

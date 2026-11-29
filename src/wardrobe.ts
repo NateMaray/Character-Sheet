@@ -1,7 +1,7 @@
 import type { GearSource, LookPiece, WardrobeItem, WardrobeOutfit, WardrobeSlot } from "./types";
 
 /** Outfit first, then head to toe. The wardrobe view and its filter buttons use this order. */
-export const WARDROBE_SLOTS = ["Outfit", "Head", "Face", "Neck", "Torso", "Wrist", "Waist", "Legs", "Shoes"] as const satisfies readonly WardrobeSlot[];
+export const WARDROBE_SLOTS = ["Outfit", "Head", "Face", "Neck", "Torso", "Wrist", "Hands", "Waist", "Legs", "Shoes"] as const satisfies readonly WardrobeSlot[];
 
 export type WardrobeFilter = "All" | WardrobeSlot;
 

@@ -66,7 +66,7 @@ export type EquipSlot = {
 };
 
 /** Clothes slots. Outfit is a full set and comes first. The rest run head to toe. */
-export type WardrobeSlot = "Outfit" | "Head" | "Face" | "Neck" | "Torso" | "Wrist" | "Waist" | "Legs" | "Shoes";
+export type WardrobeSlot = "Outfit" | "Head" | "Face" | "Neck" | "Torso" | "Wrist" | "Hands" | "Waist" | "Legs" | "Shoes";
 
 /** A clothes piece stored in the wardrobe. It does not use a pocket slot. */
 export type WardrobeItem = {
