@@ -3692,7 +3692,7 @@
       }
     ]
   },
-  "rev": "2026-11-23-aether-701",
+  "rev": "2026-11-23-aether-704",
   "gear": {
     "doll": [
       [
@@ -4568,25 +4568,25 @@
   },
   "vitals": [
     {
-      "pct": 84,
-      "note": "Constellation healing pool closed the brow cut; knuckles still split (minor).",
+      "pct": 88,
+      "note": "Recovering; knuckles split (minor). Jason cleansed possible corpse-fungus spores.",
       "tone": "health",
       "label": "HEALTH",
-      "value": 84
+      "value": 88
     },
     {
-      "pct": 70,
-      "note": "Motes grounded into the healing pool (pool once every 3 minutes). Momentum 0. Stormveil worn as cowl and mask.",
+      "pct": 68,
+      "note": "Star Mark on the marsh hydra (2%); Constellation cast, all three motes spent (10%). Momentum 0. Stormveil worn as cowl and mask.",
       "tone": "mana",
       "label": "MANA",
-      "value": 70
+      "value": 68
     },
     {
-      "pct": 96,
-      "note": "Recovered in the healing pool.",
+      "pct": 93,
+      "note": "Pushing aura against a bronze-rank aura.",
       "tone": "stamina",
       "label": "STAMINA",
-      "value": 96
+      "value": 93
     }
   ],
   "profile": [
@@ -4658,7 +4658,7 @@
     }
   ],
   "identity": {
-    "asOf": "Noon, day 114 in this world, lowest level beneath the delta rise",
+    "asOf": "Afternoon, day 114 in this world, lowest level beneath the delta rise",
     "name": "Nate Maray",
     "rank": "Iron rank",
     "slots": [
@@ -4686,12 +4686,12 @@
     "kicker": "AETHER SYSTEM · OUTWORLDER",
     "essenceLine": "4 of 4 essences"
   },
-  "location": "Leaving the rotted training hall's hidden book room on the flooded lowest level beneath the delta rise around midday of day 114, heading back into the dark tunnels with Jason, Humphrey and Clive to find Dannic Holt.",
+  "location": "In the monster's larder hall deep beneath the delta rise in the early afternoon of day 114, fighting a bronze-rank marsh hydra that blocks the exit tunnel, with Jason, Humphrey and Clive; the hydra is Star-Marked.",
   "missions": [
     {
       "kind": "SYSTEM",
       "name": "What the Marsh Kept",
-      "detail": "Landed midday day 113 at a small Old City restaurant when Nate joined Jason Asano's two-star contract (minimum team of three: Jason, Humphrey, Clive, Nate). Dannic Holt (iron, about 4 years in, solo after his team split; worked cheap delta one-stars) took a one-star marsh wyrm contract; his badge recorded his death mid-afternoon day 111. Main: find the fallen adventurer or his badge 0/1; kill whatever killed him 0/1. Optional: bring Jason, Humphrey and Clive home alive 0/3. Bonus: return the adventurer's badge to the Adventure Society 0/1. Rewards (fixed): 250 iron spirit coins, 1 Water Quintessence, 1 iron-rank equipment piece suited to the marsh (main); 1 Awakening Stone, common (optional); 40 iron (bonus).",
+      "detail": "Landed midday day 113 at a small Old City restaurant when Nate joined Jason Asano's two-star contract (minimum team of three: Jason, Humphrey, Clive, Nate). Dannic Holt (iron, about 4 years in, solo after his team split; worked cheap delta one-stars) took a one-star marsh wyrm contract; his badge recorded his death mid-afternoon day 111. Main: find the fallen adventurer or his badge 1/1 (Dannic Holt's remains and badge found in the monster's larder hall, afternoon day 114; Jason carries them in his Adventure Society casket); kill whatever killed him 0/1. Optional: bring Jason, Humphrey and Clive home alive 0/3. Bonus: return the adventurer's badge to the Adventure Society 0/1. Rewards (fixed): 250 iron spirit coins, 1 Water Quintessence, 1 iron-rank equipment piece suited to the marsh (main); 1 Awakening Stone, common (optional); 40 iron (bonus).",
       "status": "ACTIVE"
     },
     {
@@ -5197,8 +5197,8 @@
   ],
   "worldTime": {
     "day": 114,
-    "time": "Noon",
-    "detail": "Midday, the flooded lowest level of the complex beneath the delta rise.",
+    "time": "Afternoon",
+    "detail": "Early afternoon, the flooded tunnels of the lowest level beneath the delta rise.",
     "dayLabel": "114 days in this world"
   },
   "abilityMeta": {
