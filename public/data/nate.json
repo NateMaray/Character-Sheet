@@ -146,6 +146,26 @@
         {
           "x": 950,
           "y": 300
+        },
+        {
+          "x": 640,
+          "y": 400
+        },
+        {
+          "x": 600,
+          "y": 330
+        },
+        {
+          "x": 520,
+          "y": 268
+        },
+        {
+          "x": 264,
+          "y": 260
+        },
+        {
+          "x": 134,
+          "y": 252
         }
       ],
       "blocks": [
@@ -425,6 +445,14 @@
           "dy": 0,
           "name": "East gate → levee road",
           "anchor": "end"
+        },
+        {
+          "x": 134,
+          "y": 236,
+          "dx": 0,
+          "dy": -10,
+          "name": "Magic Society",
+          "anchor": "middle"
         }
       ],
       "reveal": [
@@ -517,6 +545,11 @@
           "r": 50,
           "x": 90,
           "y": 360
+        },
+        {
+          "r": 55,
+          "x": 134,
+          "y": 252
         }
       ],
       "bridges": [
@@ -634,6 +667,13 @@
           "x": 84,
           "y": 146,
           "name": "Gilded Heron"
+        },
+        {
+          "h": 32,
+          "w": 48,
+          "x": 110,
+          "y": 236,
+          "name": "Magic Society"
         }
       ],
       "districts": [
@@ -792,6 +832,22 @@
         {
           "x": 412,
           "y": 376
+        },
+        {
+          "x": 396,
+          "y": 384
+        },
+        {
+          "x": 470,
+          "y": 362
+        },
+        {
+          "x": 432,
+          "y": 373
+        },
+        {
+          "x": 402,
+          "y": 388
         }
       ],
       "labels": [
@@ -1067,6 +1123,33 @@
           "dy": 12,
           "name": "Osric Fenn's stilt hut (drainage cut)",
           "anchor": "start",
+          "current": false
+        },
+        {
+          "x": 470,
+          "y": 362,
+          "dx": 10,
+          "dy": -6,
+          "name": "Eastern delta rise (hydra lair)",
+          "anchor": "start",
+          "current": false
+        },
+        {
+          "x": 402,
+          "y": 388,
+          "dx": 10,
+          "dy": 12,
+          "name": "Greenstone docks (delta jetty)",
+          "anchor": "start",
+          "current": false
+        },
+        {
+          "x": 372,
+          "y": 378,
+          "dx": -10,
+          "dy": -8,
+          "name": "Greenstone: the Island (Magic Society)",
+          "anchor": "end",
           "current": true
         }
       ],
@@ -1080,42 +1163,35 @@
       "mountains": "M 490 248 l 12 -20 l 12 20 M 512 252 l 10 -16 l 10 16 M 525 258 l 9 -14 l 9 14"
     },
     "battle": {
-      "note": "North channel by the haze dip. All three thorny-tongue frogs are dead and looted (Nate looted his two, Jason his one). The haze dip is refilling slowly from the north.",
-      "title": "Holloway's field drainage cut: sluice pool",
+      "note": "Lowest level beneath the delta rise. The bronze marsh hydra is dead and looted by Jason (living five-tailed whip). Dannic Holt's remains are in Jason's casket. The party rested, healed in the starlit pool, and climbed back to the surface.",
+      "title": "Delta rise: the monster's larder hall",
       "width": 600,
       "allies": [
         {
-          "x": 260,
+          "x": 175,
           "y": 320,
-          "name": "Humphrey (with Stash)"
+          "id": "jason",
+          "name": "Jason Asano"
         },
         {
-          "x": 330,
-          "y": 380,
-          "name": "Jason"
+          "x": 130,
+          "y": 305,
+          "id": "humphrey",
+          "name": "Humphrey Geller (with Stash)"
         },
         {
-          "x": 560,
-          "y": 400,
-          "name": "Clive (back with the cart, a Church of Healing healer and two guardsmen; holding the severed tongue)"
-        },
-        {
-          "x": 290,
-          "y": 400,
-          "name": "Colin"
-        },
-        {
-          "x": 320,
-          "y": 405,
-          "name": "Osric Fenn and Bramble (in the hut)"
+          "x": 110,
+          "y": 345,
+          "id": "clive",
+          "name": "Clive Standish (with Onslow)"
         }
       ],
       "extras": [
         {
           "x": 330,
-          "y": 150,
-          "rx": 140,
-          "ry": 70,
+          "y": 200,
+          "rx": 180,
+          "ry": 110,
           "fill": "water",
           "type": "ellipse"
         }
@@ -1123,98 +1199,60 @@
       "height": 420,
       "labels": [
         {
-          "x": 300,
-          "y": 390,
-          "size": 11,
-          "text": "Drainage cut",
-          "tone": "muted"
-        },
-        {
           "x": 330,
-          "y": 120,
+          "y": 200,
           "size": 11,
-          "text": "Sluice pool",
+          "text": "Black water",
           "tone": "muted"
         },
         {
-          "x": 420,
-          "y": 150,
+          "x": 140,
+          "y": 350,
           "size": 10,
-          "text": "Sluice post",
+          "text": "Dry ledge (rest, starlit pool)",
           "tone": "muted"
         },
         {
-          "x": 150,
-          "y": 150,
+          "x": 480,
+          "y": 60,
           "size": 10,
-          "text": "Reeds",
-          "tone": "muted"
-        },
-        {
-          "x": 300,
-          "y": 330,
-          "size": 10,
-          "text": "Bank (to Osric's hut, ~150 ft)",
+          "text": "Flooded tunnels (to surface)",
           "tone": "muted"
         }
       ],
       "player": {
-        "x": 280,
-        "y": 320,
+        "x": 150,
+        "y": 330,
         "label": "You"
       },
       "reveal": [
         {
           "x": 300,
           "y": 210,
-          "rx": 260,
-          "ry": 170,
+          "rx": 270,
+          "ry": 180,
           "type": "ellipse"
         }
       ],
       "chamber": {
         "x": 300,
         "y": 210,
-        "rx": 260,
-        "ry": 170
+        "rx": 270,
+        "ry": 180
       },
       "compass": "N ↑",
       "enemies": [
         {
-          "r": 12,
-          "x": 300,
-          "y": 120,
-          "id": "frog_marked",
-          "name": "Thorny-tongue frog (marked, low iron)",
-          "rank": "Iron (low)",
-          "size": "About as big as a large barrel",
+          "r": 22,
+          "x": 340,
+          "y": 200,
+          "id": "marsh_hydra",
+          "name": "Marsh hydra (bronze)",
+          "rank": "Bronze",
+          "size": "Huge; five heads on long necks",
           "tone": "dead",
-          "type": "Thorny-tongue frog, barrel-sized, warty brown-green hide, harpoon tongue with thorns.",
-          "status": "DEAD; killed by Nate (Invictus smash after Arc Step); looted by Nate."
-        },
-        {
-          "r": 12,
-          "x": 270,
-          "y": 130,
-          "id": "frog_new",
-          "name": "Thorny-tongue frog (newly formed, low iron)",
-          "rank": "Iron (low)",
-          "size": "A little smaller than the marked frog",
-          "tone": "dead",
-          "type": "Thorny-tongue frog, barrel-sized, warty brown-green hide, harpoon tongue with thorns.",
-          "status": "DEAD; killed by Jason; looted by Jason."
-        },
-        {
-          "r": 18,
-          "x": 300,
-          "y": 60,
-          "id": "dip_spawn",
-          "name": "Thorny-tongue frog (high iron)",
-          "rank": "Iron (high)",
-          "size": "Bigger than the two frogs",
-          "tone": "dead",
-          "type": "Thorny-tongue frog, bigger than the other two.",
-          "status": "DEAD; killed by Nate (Starfall Feast on 4 Comet Burn); looted by Nate."
+          "type": "Five-headed marsh hydra, venomous bites, heavy tail.",
+          "status": "DEAD; killed by the party (Jason finished it); looted by Jason."
         }
       ],
       "fogOverlay": 0.3
@@ -1407,10 +1445,10 @@
         "current": false
       },
       {
-        "seen": true,
+        "seen": "Campus grounds and Clive's cluttered study, evening day 114.",
         "place": "Magic Society",
         "region": "Greenstone",
-        "current": false
+        "current": true
       },
       {
         "seen": "Farmhouse, wrecked coop, back yard where the sand shab died.",
@@ -1446,7 +1484,19 @@
         "seen": "Levee road past the second culvert to Osric's stilt hut at the end of Holloway's field, beside the drainage cut, mid-afternoon day 109. Osric missing, hut door open, fresh flattened-reed swathe in the cut.",
         "place": "Osric Fenn's stilt hut, Holloway's field",
         "region": "Greenstone outskirts",
-        "current": true
+        "current": false
+      },
+      {
+        "seen": "Airboat to the rise of higher ground in the eastern delta; flooded green-brick tunnels down to the monster's larder hall, where Dannic Holt's remains were found and the bronze marsh hydra was killed (early afternoon day 114). Back on the surface with the airboat, afternoon day 114. Left by airboat for Greenstone, afternoon day 114.",
+        "place": "The delta rise and the drowned tunnels beneath it",
+        "region": "Eastern delta",
+        "current": false
+      },
+      {
+        "seen": "Sun-bleached jetty at the Greenstone docks; the airboat docked here from the eastern delta, late afternoon day 114.",
+        "place": "The docks (delta jetty)",
+        "region": "Greenstone",
+        "current": false
       }
     ],
     "battleArchive": [
@@ -3689,10 +3739,150 @@
           }
         ],
         "fogOverlay": 0.3
+      },
+      {
+        "note": "North channel by the haze dip. All three thorny-tongue frogs are dead and looted (Nate looted his two, Jason his one). The haze dip is refilling slowly from the north.",
+        "title": "Holloway's field drainage cut: sluice pool",
+        "width": 600,
+        "allies": [
+          {
+            "x": 260,
+            "y": 320,
+            "name": "Humphrey (with Stash)"
+          },
+          {
+            "x": 330,
+            "y": 380,
+            "name": "Jason"
+          },
+          {
+            "x": 560,
+            "y": 400,
+            "name": "Clive (back with the cart, a Church of Healing healer and two guardsmen; holding the severed tongue)"
+          },
+          {
+            "x": 290,
+            "y": 400,
+            "name": "Colin"
+          },
+          {
+            "x": 320,
+            "y": 405,
+            "name": "Osric Fenn and Bramble (in the hut)"
+          }
+        ],
+        "extras": [
+          {
+            "x": 330,
+            "y": 150,
+            "rx": 140,
+            "ry": 70,
+            "fill": "water",
+            "type": "ellipse"
+          }
+        ],
+        "height": 420,
+        "labels": [
+          {
+            "x": 300,
+            "y": 390,
+            "size": 11,
+            "text": "Drainage cut",
+            "tone": "muted"
+          },
+          {
+            "x": 330,
+            "y": 120,
+            "size": 11,
+            "text": "Sluice pool",
+            "tone": "muted"
+          },
+          {
+            "x": 420,
+            "y": 150,
+            "size": 10,
+            "text": "Sluice post",
+            "tone": "muted"
+          },
+          {
+            "x": 150,
+            "y": 150,
+            "size": 10,
+            "text": "Reeds",
+            "tone": "muted"
+          },
+          {
+            "x": 300,
+            "y": 330,
+            "size": 10,
+            "text": "Bank (to Osric's hut, ~150 ft)",
+            "tone": "muted"
+          }
+        ],
+        "player": {
+          "x": 280,
+          "y": 320,
+          "label": "You"
+        },
+        "reveal": [
+          {
+            "x": 300,
+            "y": 210,
+            "rx": 260,
+            "ry": 170,
+            "type": "ellipse"
+          }
+        ],
+        "chamber": {
+          "x": 300,
+          "y": 210,
+          "rx": 260,
+          "ry": 170
+        },
+        "compass": "N ↑",
+        "enemies": [
+          {
+            "r": 12,
+            "x": 300,
+            "y": 120,
+            "id": "frog_marked",
+            "name": "Thorny-tongue frog (marked, low iron)",
+            "rank": "Iron (low)",
+            "size": "About as big as a large barrel",
+            "tone": "dead",
+            "type": "Thorny-tongue frog, barrel-sized, warty brown-green hide, harpoon tongue with thorns.",
+            "status": "DEAD; killed by Nate (Invictus smash after Arc Step); looted by Nate."
+          },
+          {
+            "r": 12,
+            "x": 270,
+            "y": 130,
+            "id": "frog_new",
+            "name": "Thorny-tongue frog (newly formed, low iron)",
+            "rank": "Iron (low)",
+            "size": "A little smaller than the marked frog",
+            "tone": "dead",
+            "type": "Thorny-tongue frog, barrel-sized, warty brown-green hide, harpoon tongue with thorns.",
+            "status": "DEAD; killed by Jason; looted by Jason."
+          },
+          {
+            "r": 18,
+            "x": 300,
+            "y": 60,
+            "id": "dip_spawn",
+            "name": "Thorny-tongue frog (high iron)",
+            "rank": "Iron (high)",
+            "size": "Bigger than the two frogs",
+            "tone": "dead",
+            "type": "Thorny-tongue frog, bigger than the other two.",
+            "status": "DEAD; killed by Nate (Starfall Feast on 4 Comet Burn); looted by Nate."
+          }
+        ],
+        "fogOverlay": 0.3
       }
     ]
   },
-  "rev": "2026-11-23-aether-714",
+  "rev": "2026-11-23-aether-721",
   "gear": {
     "doll": [
       [
@@ -3933,6 +4123,12 @@
         "qty": 1,
         "name": "Mirehide Wraps",
         "note": "Iron rank, uncommon equipment (hands). Hand wraps of dark, oiled marsh leather. Effect: reduces the damage the wearer's hands take from their own unarmed strikes. Effect: unarmed strikes inflict [Marsh Venom] (poison damage over time; stacks). What the Marsh Kept reward, early afternoon day 114.",
+        "slot": ""
+      },
+      {
+        "qty": 1,
+        "name": "Awakening Stone of the Shallows",
+        "note": "Unranked, common. An awakening stone containing the power of the shallows. Walnut-sized, cloudy grey, inner light like sun through shallow water, heavier than it looks. Requirements: unawakened essence ability. Effect: awakens an essence ability. What the Marsh Kept optional reward, day 114; held unused.",
         "slot": ""
       }
     ],
@@ -4489,7 +4685,7 @@
       }
     ]
   },
-  "next": "What the Marsh Kept (Jason's two-star contract: find the dead adventurer or badge, kill what did it). An astral being pruned all 16 abilities (night day 109): 'Too much for an iron ranker... Earn the rest.' Rufus wants a private talk. Soul tremor (night day 109) fired an involuntary Arc Step out of Sailor's Watch; a hooded watcher with an eye-over-open-book satchel badge took notes and left toward the harbour; named himself Tobin at the campus gates (afternoon day 110): works for people who like to know things first, 'not your enemy, not yet', warns others with notebooks may not stop; Vance (day 110): his tuned fork rang and cracked near midnight; seam well over halfway shut, about 3 more weeks to latch; the mark is quiet and not reaching, but he can't tell if it listens. Vance: ten minutes of inward aura-holding morning and night (kept up days 111-112); come back in three weeks or sooner if anything rings; return his book; the fork stays tuned (Nate gave permission). Dam and haze dip reported to Arella (evening day 109); she's sending higher-rank people quietly and posting a warden at the east farms by midnight; party reported to her at first bell day 111; she keeps the dam in her own hands, no contract posted yet. Magic Society interview with O. Vellacourt done (late morning day 110; Nate signed a standard field-witness confirmation, follow-up-survey clause struck; letter stays with her); Arella: and the Old City and the reason for the quiet cap stay secret (refer sewer, cistern, or seal questions to her). Something in the Reeds (party: Humphrey, Stash, Clive, Jason; at Osric's stilt hut in daylight; Osric is missing, door open, his coat and boots left in the hut, cracked sickle at the water's edge; tracks inspected; thorny-tongue frog killed and looted; Osric safe with an injured leg; its trail runs one way, down from upstream (Clive); Osric needs a healer; report to Arella still open); Big frog killed and looted (Bigger Fish complete); Clive suspects something up the cut is making the frogs; Humphrey's shoulder healed with the well; Humphrey wants a word about steps; Osric Fenn's drainage cuts past Holloway's field (east gate, levee road, past second culvert); Osric pays 11 iron; Arella wants anything seen at the eastern farms reported to her personally (Humphrey found 11 farm reports in 6 days: flattened crops, 3 missing dogs (the third taken from its kennel), 3 naming the drainage cuts). Old City archway: stay away until Arella sends for Nate. Show Hollis the Turning Millstone; decide on Lightning Essence auction or buyout. Marit keeps a 2-iron tab to repay with interest on a future sale.",
+  "next": "What the Marsh Kept bonus: return Dannic Holt's badge to the Adventure Society (badge in Jason's casket). Report the hydra and Holt to the Society. Rufus wants a private talk. Vance in about 3 weeks (keep up aura-holding; return his book). Tobin and the watchers. Show Hollis the Turning Millstone; decide on Lightning Essence auction or buyout. Repay Marit's 2-iron tab. Old City: wait for Arella.",
   "about": "Nate Maray's campaign sheet. Edit this file after each scene and set rev to a new string. Equip, loadouts, and pinned tabs stay on the phone. See DATA_SCHEMA.md.",
   "coins": "1 silver · 2858 iron · 330 lesser",
   "racial": [
@@ -4574,25 +4770,25 @@
   },
   "vitals": [
     {
-      "pct": 64,
-      "note": "INJURIES: left knuckles damaged (possible fracture); right knuckles torn open; cracked ribs, now a dull ache; bite gash on left upper arm; tail bruise on the hip.",
+      "pct": 78,
+      "note": "INJURIES (eased by the starlit pool): left knuckles not fully mended; right knuckles healing; cracked ribs eased; bite gash on left upper arm closing; hip bruise.",
       "tone": "health",
       "label": "HEALTH",
-      "value": 64
+      "value": 78
     },
     {
-      "pct": 35,
-      "note": "Recovering naturally after an hour's rest. Momentum 0 (reset at rest).",
+      "pct": 70,
+      "note": "Recovering naturally through the evening at the Magic Society. Momentum 0.",
       "tone": "mana",
       "label": "MANA",
-      "value": 35
+      "value": 70
     },
     {
-      "pct": 90,
-      "note": "Mostly recovered after an hour's rest on a dry ledge.",
+      "pct": 100,
+      "note": "Fully restored in the starlit pool.",
       "tone": "stamina",
       "label": "STAMINA",
-      "value": 90
+      "value": 100
     }
   ],
   "profile": [
@@ -4664,7 +4860,7 @@
     }
   ],
   "identity": {
-    "asOf": "Afternoon, day 114 in this world, larder hall beneath the delta rise",
+    "asOf": "Evening, day 114 in this world, Magic Society campus",
     "name": "Nate Maray",
     "rank": "Iron rank",
     "slots": [
@@ -4692,12 +4888,12 @@
     "kicker": "AETHER SYSTEM · OUTWORLDER",
     "essenceLine": "4 of 4 essences"
   },
-  "location": "Resting on a dry ledge in the monster's larder hall beneath the delta rise in the afternoon of day 114, beside the dead marsh hydra with Jason, Humphrey and Clive.",
+  "location": "In the Magic Society ritual room on the evening of day 114, with Jason, Humphrey and Clive.",
   "missions": [
     {
       "kind": "SYSTEM",
       "name": "What the Marsh Kept",
-      "detail": "Landed midday day 113 at a small Old City restaurant when Nate joined Jason Asano's two-star contract (minimum team of three: Jason, Humphrey, Clive, Nate). Dannic Holt (iron, about 4 years in, solo after his team split; worked cheap delta one-stars) took a one-star marsh wyrm contract; his badge recorded his death mid-afternoon day 111. Main: find the fallen adventurer or his badge 1/1 (Dannic Holt's remains and badge found in the monster's larder hall, afternoon day 114; Jason carries them in his Adventure Society casket); kill whatever killed him 1/1 (marsh hydra, bronze, killed by the party in the larder hall, early afternoon day 114; MAIN COMPLETE, rewards auto-deposited: 250 + 35 unlisted iron, 1 Water Quintessence, Mirehide Wraps). Optional: bring Jason, Humphrey and Clive home alive 0/3 (all alive; counts on reaching the surface). Bonus: return the adventurer's badge to the Adventure Society 0/1. Rewards (fixed): 250 iron spirit coins, 1 Water Quintessence, 1 iron-rank equipment piece suited to the marsh (main); 1 Awakening Stone, common (optional); 40 iron (bonus).",
+      "detail": "Landed midday day 113 at a small Old City restaurant when Nate joined Jason Asano's two-star contract (minimum team of three: Jason, Humphrey, Clive, Nate). Dannic Holt (iron, about 4 years in, solo after his team split; worked cheap delta one-stars) took a one-star marsh wyrm contract; his badge recorded his death mid-afternoon day 111. Main: find the fallen adventurer or his badge 1/1 (Dannic Holt's remains and badge found in the monster's larder hall, afternoon day 114; Jason carries them in his Adventure Society casket); kill whatever killed him 1/1 (marsh hydra, bronze, killed by the party in the larder hall, early afternoon day 114; MAIN COMPLETE, rewards auto-deposited: 250 + 35 unlisted iron, 1 Water Quintessence, Mirehide Wraps). Optional: bring Jason, Humphrey and Clive home alive 3/3 (all reached the surface alive, afternoon day 114; OPTIONAL COMPLETE, reward auto-deposited: 1 common Awakening Stone). Bonus: return the adventurer's badge to the Adventure Society 0/1. Rewards (fixed): 250 iron spirit coins, 1 Water Quintessence, 1 iron-rank equipment piece suited to the marsh (main); 1 Awakening Stone, common (optional); 40 iron (bonus).",
       "status": "ACTIVE"
     },
     {
@@ -5203,8 +5399,8 @@
   ],
   "worldTime": {
     "day": 114,
-    "time": "Afternoon",
-    "detail": "Afternoon, resting in the larder hall on the lowest level beneath the delta rise.",
+    "time": "Evening",
+    "detail": "Evening, in Clive's study at the Magic Society after walking up from the docks.",
     "dayLabel": "114 days in this world"
   },
   "abilityMeta": {
