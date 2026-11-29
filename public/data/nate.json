@@ -3692,7 +3692,7 @@
       }
     ]
   },
-  "rev": "2026-11-23-aether-675",
+  "rev": "2026-11-23-aether-685",
   "gear": {
     "doll": [
       [
@@ -3922,6 +3922,12 @@
         "name": "Invictus",
         "note": "Stowed from main hand at Sailor's Watch, night day 109.",
         "slot": ""
+      },
+      {
+        "qty": 1,
+        "name": "Tobin's card",
+        "note": "Stiff cream paper printed only with an eye over an open book; no name or address. Show it to any Old City bookseller and ask for Tobin; bring something to trade. Given by Tobin at the Magic Society campus gates, afternoon day 110.",
+        "slot": ""
       }
     ],
     "outfits": [
@@ -4014,7 +4020,7 @@
             "slot": "Shoes"
           },
           {
-            "name": "Fenwalker Boots",
+            "name": "Midnight-blue river-lizard hide boots",
             "slot": "Shoes"
           },
           {
@@ -4263,7 +4269,7 @@
       },
       {
         "name": "Midnight-blue river-lizard hide boots",
-        "note": "Iron rank, from Filbert's Fine Leather Emporium (trade hall arcade, day 104, 95 iron spirit coins with Jason's two-pair discount). Dyed midnight-blue hide with muted silver trim and buckles; waterproof, mud-shedding, self-cleaning, feather-light, silent grip on slick wood and wet moss.",
+        "note": "Iron rank, from Filbert's Fine Leather Emporium (trade hall arcade, day 104, 95 iron spirit coins with Jason's two-pair discount). Dyed midnight-blue hide with muted silver trim and buckles; waterproof, mud-shedding, self-cleaning, feather-light, silent grip on slick wood and wet moss. Worn, swapped on instantly at the black pool on the east side of the rise, mid-morning day 114.",
         "slot": "Shoes"
       },
       {
@@ -4274,7 +4280,7 @@
       {
         "qty": "",
         "name": "Fenwalker Boots",
-        "note": "Iron rank. The wearer doesn't sink in mud or marsh and moves through reeds without snagging. Up the Cut reward (sunset day 109). Swapped on instantly through the interface on the levee road.",
+        "note": "Iron rank. The wearer doesn't sink in mud or marsh and moves through reeds without snagging. Up the Cut reward (sunset day 109). Back in the wardrobe, swapped off at the black pool on the east side of the rise, mid-morning day 114.",
         "slot": "Shoes"
       }
     ],
@@ -4477,7 +4483,7 @@
       }
     ]
   },
-  "next": "An astral being pruned all 16 abilities (night day 109): 'Too much for an iron ranker... Earn the rest.' Rufus wants a private talk. Soul tremor (night day 109) fired an involuntary Arc Step out of Sailor's Watch; a hooded watcher with an eye-over-open-book satchel badge took notes and left toward the harbour; seen again leaving the records wing toward the campus gates (afternoon day 110); Vance (day 110): his tuned fork rang and cracked near midnight; seam well over halfway shut, about 3 more weeks to latch; the mark is quiet and not reaching, but he can't tell if it listens. Vance: ten minutes of inward aura-holding morning and night; come back in three weeks or sooner if anything rings; return his book; the fork stays tuned (Nate gave permission). Dam and haze dip reported to Arella (evening day 109); she's sending higher-rank people quietly and posting a warden at the east farms by midnight; party reports to her at first bell on day 111, after the Magic Society. Magic Society interview with O. Vellacourt done (late morning day 110; Nate signed a standard field-witness confirmation, follow-up-survey clause struck; letter stays with her); Arella: and the Old City and the reason for the quiet cap stay secret (refer sewer, cistern, or seal questions to her). Something in the Reeds (party: Humphrey, Stash, Clive, Jason; at Osric's stilt hut in daylight; Osric is missing, door open, his coat and boots left in the hut, cracked sickle at the water's edge; tracks inspected; thorny-tongue frog killed and looted; Osric safe with an injured leg; its trail runs one way, down from upstream (Clive); Osric needs a healer; report to Arella still open); Big frog killed and looted (Bigger Fish complete); Clive suspects something up the cut is making the frogs; Humphrey's shoulder healed with the well; Humphrey wants a word about steps; Osric Fenn's drainage cuts past Holloway's field (east gate, levee road, past second culvert); Osric pays 11 iron; Arella wants anything seen at the eastern farms reported to her personally (Humphrey found 11 farm reports in 6 days: flattened crops, 3 missing dogs (the third taken from its kennel), 3 naming the drainage cuts). Old City archway: stay away until Arella sends for Nate. Show Hollis the Turning Millstone; decide on Lightning Essence auction or buyout. Marit keeps a 2-iron tab to repay with interest on a future sale.",
+  "next": "What the Marsh Kept (Jason's two-star contract: find the dead adventurer or badge, kill what did it). An astral being pruned all 16 abilities (night day 109): 'Too much for an iron ranker... Earn the rest.' Rufus wants a private talk. Soul tremor (night day 109) fired an involuntary Arc Step out of Sailor's Watch; a hooded watcher with an eye-over-open-book satchel badge took notes and left toward the harbour; named himself Tobin at the campus gates (afternoon day 110): works for people who like to know things first, 'not your enemy, not yet', warns others with notebooks may not stop; Vance (day 110): his tuned fork rang and cracked near midnight; seam well over halfway shut, about 3 more weeks to latch; the mark is quiet and not reaching, but he can't tell if it listens. Vance: ten minutes of inward aura-holding morning and night (kept up days 111-112); come back in three weeks or sooner if anything rings; return his book; the fork stays tuned (Nate gave permission). Dam and haze dip reported to Arella (evening day 109); she's sending higher-rank people quietly and posting a warden at the east farms by midnight; party reported to her at first bell day 111; she keeps the dam in her own hands, no contract posted yet. Magic Society interview with O. Vellacourt done (late morning day 110; Nate signed a standard field-witness confirmation, follow-up-survey clause struck; letter stays with her); Arella: and the Old City and the reason for the quiet cap stay secret (refer sewer, cistern, or seal questions to her). Something in the Reeds (party: Humphrey, Stash, Clive, Jason; at Osric's stilt hut in daylight; Osric is missing, door open, his coat and boots left in the hut, cracked sickle at the water's edge; tracks inspected; thorny-tongue frog killed and looted; Osric safe with an injured leg; its trail runs one way, down from upstream (Clive); Osric needs a healer; report to Arella still open); Big frog killed and looted (Bigger Fish complete); Clive suspects something up the cut is making the frogs; Humphrey's shoulder healed with the well; Humphrey wants a word about steps; Osric Fenn's drainage cuts past Holloway's field (east gate, levee road, past second culvert); Osric pays 11 iron; Arella wants anything seen at the eastern farms reported to her personally (Humphrey found 11 farm reports in 6 days: flattened crops, 3 missing dogs (the third taken from its kennel), 3 naming the drainage cuts). Old City archway: stay away until Arella sends for Nate. Show Hollis the Turning Millstone; decide on Lightning Essence auction or buyout. Marit keeps a 2-iron tab to repay with interest on a future sale.",
   "about": "Nate Maray's campaign sheet. Edit this file after each scene and set rev to a new string. Equip, loadouts, and pinned tabs stay on the phone. See DATA_SCHEMA.md.",
   "coins": "1 silver · 2573 iron · 330 lesser",
   "racial": [
@@ -4550,6 +4556,7 @@
       }
     ],
     "missionNames": [
+      "What the Marsh Kept",
       "The Drowned Lamps",
       "Putting a Lid on It",
       "Grinding the Stone",
@@ -4569,7 +4576,7 @@
     },
     {
       "pct": 100,
-      "note": "Full after sleep. Momentum 0. Stormveil worn.",
+      "note": "Momentum 0. Stormveil worn as cowl and mask.",
       "tone": "mana",
       "label": "MANA",
       "value": 100
@@ -4651,7 +4658,7 @@
     }
   ],
   "identity": {
-    "asOf": "Afternoon, day 110 in this world, Magic Society campus gates, Greenstone",
+    "asOf": "Mid-morning, day 114 in this world, delta marshes",
     "name": "Nate Maray",
     "rank": "Iron rank",
     "slots": [
@@ -4679,8 +4686,20 @@
     "kicker": "AETHER SYSTEM · OUTWORLDER",
     "essenceLine": "4 of 4 essences"
   },
-  "location": "On the gravel path just inside the Magic Society campus gates in the early afternoon of day 110, face to face with the eye-and-book watcher, who knows Nate's name.",
+  "location": "At the edge of the big black pool on the east side of a rise in the delta marshes at mid-morning of day 114, Stormveil on, with Jason, Humphrey and Clive, where an underwater current draws into the rise toward Dannic Holt's badge.",
   "missions": [
+    {
+      "kind": "SYSTEM",
+      "name": "What the Marsh Kept",
+      "detail": "Landed midday day 113 at a small Old City restaurant when Nate joined Jason Asano's two-star contract (minimum team of three: Jason, Humphrey, Clive, Nate). Dannic Holt (iron, about 4 years in, solo after his team split; worked cheap delta one-stars) took a one-star marsh wyrm contract; his badge recorded his death mid-afternoon day 111. Main: find the fallen adventurer or his badge 0/1; kill whatever killed him 0/1. Optional: bring Jason, Humphrey and Clive home alive 0/3. Bonus: return the adventurer's badge to the Adventure Society 0/1. Rewards (fixed): 250 iron spirit coins, 1 Water Quintessence, 1 iron-rank equipment piece suited to the marsh (main); 1 Awakening Stone, common (optional); 40 iron (bonus).",
+      "status": "ACTIVE"
+    },
+    {
+      "kind": "CONTRACT",
+      "name": "Marsh wyrm two-star contract",
+      "detail": "Jason Asano's Adventure Society two-star contract (minimum team of three), joined midday day 113 with Humphrey and Clive. Find the dead solo adventurer's body and kill what did it, or bring back his badge.",
+      "status": "ACTIVE"
+    },
     {
       "kind": "SYSTEM",
       "name": "Under the Overhangs",
@@ -5003,7 +5022,7 @@
       },
       "detail": "Dissolve into lightning and reappear at a point in line of sight up to about 60 ft away. Enemies in the path take lightning damage and gain [Static Charge]. Each use grants an instance of [Momentum]. Cannot carry passengers. Cost: Low mana [4%]. Cooldown: None.",
       "essence": "Lightning",
-      "progress": 21
+      "progress": 25
     },
     {
       "tag": "Star · Special ability (star, mark, tracking)",
@@ -5014,7 +5033,7 @@
       },
       "detail": "Mark a creature or object you can see with [Starlit]. You always sense its direction and distance through obstacles, out to about 3,300 ft. One mark at a time. Weapons you throw at it curve toward it, and each thrown hit inflicts [Starweight]. Cost: Very low mana [2%]. Cooldown: None.",
       "essence": "Star",
-      "progress": 11
+      "progress": 13
     },
     {
       "tag": "Wind · Conjuration (wind, storm, lightning, movement)",
@@ -5026,7 +5045,7 @@
       },
       "detail": "Conjure a scarf of storm cloud threaded with lightning. Worn, it deflects projectiles and blunts blows, more for each [Momentum] you hold, and lets you fall slowly and glide down safely. Shed it and the lightning crawls over your body, sharply raising your speed until it reweaves. Cost: Low mana [5%] to conjure, then very low mana [1%] per minute; Shed costs low mana per second. Cooldown: None; 10 seconds to reweave after a Shed.",
       "essence": "Wind",
-      "progress": 11
+      "progress": 14
     },
     {
       "tag": "Comet · Special attack (melee, thrown, fire, light)",
@@ -5037,7 +5056,7 @@
       },
       "detail": "Your weapon, fist or thrown weapon ignites with a comet trail. The strike consumes all your [Momentum], dealing extra damage for each, and inflicts [Comet Burn]. Cost: Low mana [6%] and low stamina [5%]. Cooldown: 6 seconds.",
       "essence": "Comet",
-      "progress": 13
+      "progress": 15
     },
     {
       "tag": "Star · Conjuration (star, light, healing)",
@@ -5048,7 +5067,7 @@
       },
       "detail": "Conjure three motes of starlight that orbit you and give off light. Fling a mote at a target within about 60 ft for star damage and [Starweight], or ground all three to form a 10-ft pool of starlit water for 1 minute in which allies slowly recover health and stamina. Cost: Moderate mana [10%]; spent motes re-form after 20 seconds for very low mana [1%]. Cooldown: None; the pool once every 3 minutes.",
       "essence": "Star",
-      "progress": 8
+      "progress": 12
     },
     {
       "tag": "Wind · Conjuration (wind, storm, sky, area)",
@@ -5115,7 +5134,7 @@
       },
       "detail": "Consuming [Momentum] restores 2% mana and 2% stamina per instance. While you're moving, your natural mana and stamina recovery is as fast as at rest. Cost: None. Cooldown: None.",
       "essence": "Wind",
-      "progress": 6
+      "progress": 7
     },
     {
       "tag": "Comet · Special ability (movement, hunt)",
@@ -5140,7 +5159,7 @@
       },
       "detail": "Speak the incantation to ignite every [Comet Burn] on a target within about 30 ft in one flare, consuming them all. Deals radiant fire damage that scales with the instances consumed and restores health, stamina and mana for each. Cost: Low mana [5%]. Cooldown: 15 seconds.",
       "essence": "Comet",
-      "progress": 0
+      "progress": 4
     },
     {
       "tag": "Star · Conjuration (star, gravity, darkness)",
@@ -5154,7 +5173,7 @@
       },
       "detail": "Conjure a tiny, dense dark star at a point you can see within about 60 ft. Enemies within about 15 ft are dragged toward it, slowed, crushed, and gain [Starweight] every 2 seconds. Collapse it to strike everything in the pull, with extra damage per [Starweight], consuming them. Cost: Moderate mana [10%], then about 1% mana every 2 seconds. Cooldown: 20 seconds after it ends.",
       "essence": "Star",
-      "progress": 0
+      "progress": 3
     },
     {
       "tag": "Lightning · Spell (lightning, area, duration)",
@@ -5162,7 +5181,7 @@
       "rank": "Iron 0",
       "detail": "Call down a rain of charged droplets over a 20-ft radius around you for 10 seconds. Enemies in it take minor lightning damage and gain [Static Charge] every 3 seconds. Cost: Low mana [6%]. Cooldown: 15 seconds.",
       "essence": "Lightning",
-      "progress": 4
+      "progress": 5
     },
     {
       "tag": "Lightning · Special ability (speed, lightning, stance)",
@@ -5173,14 +5192,14 @@
       },
       "detail": "Channel lightning through your body for as long as you sustain it: sharply faster movement, reflexes and attacks, and extra lightning damage on your strikes. Cost: Low mana [5%] to start, then low mana [3%] and very low stamina [2%] every 10 seconds. Cooldown: 30 seconds after it ends.",
       "essence": "Lightning",
-      "progress": 0
+      "progress": 4
     }
   ],
   "worldTime": {
-    "day": 110,
-    "time": "Afternoon",
-    "detail": "Early afternoon, near the Magic Society campus gates.",
-    "dayLabel": "110 days in this world"
+    "day": 114,
+    "time": "Mid-morning",
+    "detail": "Mid-morning, a rise of higher ground in the delta marshes.",
+    "dayLabel": "114 days in this world"
   },
   "abilityMeta": {
     "slotsLabel": "LIGHTNING 4/5 · STAR 4/5 · WIND 4/5 · COMET 4/5 AWAKENED",
