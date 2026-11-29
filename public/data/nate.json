@@ -166,6 +166,18 @@
         {
           "x": 134,
           "y": 252
+        },
+        {
+          "x": 235,
+          "y": 184
+        },
+        {
+          "x": 310,
+          "y": 228
+        },
+        {
+          "x": 126,
+          "y": 108
         }
       ],
       "blocks": [
@@ -453,6 +465,14 @@
           "dy": -10,
           "name": "Magic Society",
           "anchor": "middle"
+        },
+        {
+          "x": 310,
+          "y": 228,
+          "dx": 24,
+          "dy": 4,
+          "name": "Feast hall",
+          "anchor": "start"
         }
       ],
       "reveal": [
@@ -550,6 +570,11 @@
           "r": 55,
           "x": 134,
           "y": 252
+        },
+        {
+          "r": 60,
+          "x": 300,
+          "y": 220
         }
       ],
       "bridges": [
@@ -674,6 +699,13 @@
           "x": 110,
           "y": 236,
           "name": "Magic Society"
+        },
+        {
+          "h": 26,
+          "w": 40,
+          "x": 290,
+          "y": 215,
+          "name": "Riverside feast hall"
         }
       ],
       "districts": [
@@ -1148,7 +1180,7 @@
           "y": 378,
           "dx": -10,
           "dy": -8,
-          "name": "Greenstone: the Island (Magic Society)",
+          "name": "Greenstone: the Island (Sailor's Watch)",
           "anchor": "end",
           "current": true
         }
@@ -1322,10 +1354,10 @@
         "seen": "Sailor's Watch (room 32, kitchen, roof garden, Rufus's suite) and the transit station.",
         "place": "The Island",
         "region": "Greenstone",
-        "current": false
+        "current": true
       },
       {
-        "seen": "Administration lobby with the contract board, intake waiting room, and intake room.",
+        "seen": "Administration lobby with the contract board, intake waiting room, intake room, and the front desk (Dannic Holt's badge returned, dusk day 114).",
         "place": "Adventure Society campus",
         "region": "Greenstone",
         "current": false
@@ -1448,7 +1480,7 @@
         "seen": "Campus grounds and Clive's cluttered study, evening day 114.",
         "place": "Magic Society",
         "region": "Greenstone",
-        "current": true
+        "current": false
       },
       {
         "seen": "Farmhouse, wrecked coop, back yard where the sand shab died.",
@@ -1495,6 +1527,12 @@
       {
         "seen": "Sun-bleached jetty at the Greenstone docks; the airboat docked here from the eastern delta, late afternoon day 114.",
         "place": "The docks (delta jetty)",
+        "region": "Greenstone",
+        "current": false
+      },
+      {
+        "seen": "Buffet hall with trestle tables, three streets toward the river from the Adventure Society; dinner with table service, night day 114.",
+        "place": "Riverside feast hall",
         "region": "Greenstone",
         "current": false
       }
@@ -3882,7 +3920,7 @@
       }
     ]
   },
-  "rev": "2026-11-23-aether-721",
+  "rev": "2026-11-23-aether-732",
   "gear": {
     "doll": [
       [
@@ -3959,9 +3997,9 @@
         "slot": ""
       },
       {
-        "qty": 9,
+        "qty": 8,
         "name": "Healing potion (everyday, iron rank)",
-        "note": "From Jory Tillman, 5 iron each. Space them out; no mana potion while coin magic is still in you. +1 from Cellar Dwellers reward, night day 92.",
+        "note": "From Jory Tillman, 5 iron each. Space them out; no mana potion while coin magic is still in you. +1 from Cellar Dwellers reward, night day 92. 1 drunk at the Magic Society, evening day 114.",
         "slot": ""
       },
       {
@@ -4121,12 +4159,6 @@
       },
       {
         "qty": 1,
-        "name": "Mirehide Wraps",
-        "note": "Iron rank, uncommon equipment (hands). Hand wraps of dark, oiled marsh leather. Effect: reduces the damage the wearer's hands take from their own unarmed strikes. Effect: unarmed strikes inflict [Marsh Venom] (poison damage over time; stacks). What the Marsh Kept reward, early afternoon day 114.",
-        "slot": ""
-      },
-      {
-        "qty": 1,
         "name": "Awakening Stone of the Shallows",
         "note": "Unranked, common. An awakening stone containing the power of the shallows. Walnut-sized, cloudy grey, inner light like sun through shallow water, heavier than it looks. Requirements: unawakened essence ability. Effect: awakens an essence ability. What the Marsh Kept optional reward, day 114; held unused.",
         "slot": ""
@@ -4228,6 +4260,11 @@
           {
             "name": "Desert-Walker's Cooling Band",
             "slot": "Wrist"
+          },
+          {
+            "name": "Mirehide Wraps",
+            "note": "Iron rank, uncommon equipment (hands). Hand wraps of dark, oiled marsh leather. Effect: reduces the damage the wearer's hands take from their own unarmed strikes. Effect: unarmed strikes inflict [Marsh Venom] (poison damage over time; stacks). What the Marsh Kept reward, early afternoon day 114. Worn from evening day 114.",
+            "slot": "Hands"
           }
         ]
       },
@@ -4484,6 +4521,12 @@
         "name": "Fenwalker Boots",
         "note": "Iron rank. The wearer doesn't sink in mud or marsh and moves through reeds without snagging. Up the Cut reward (sunset day 109). Worn, swapped on instantly on the flooded lowest level beneath the delta rise, midday day 114.",
         "slot": "Shoes"
+      },
+      {
+        "qty": "",
+        "name": "Mirehide Wraps",
+        "note": "Iron rank, uncommon equipment (hands). Hand wraps of dark, oiled marsh leather. Effect: reduces the damage the wearer's hands take from their own unarmed strikes. Effect: unarmed strikes inflict [Marsh Venom] (poison damage over time; stacks). What the Marsh Kept reward, early afternoon day 114. Worn from evening day 114.",
+        "slot": "Hands"
       }
     ],
     "emptyLabels": {
@@ -4685,9 +4728,9 @@
       }
     ]
   },
-  "next": "What the Marsh Kept bonus: return Dannic Holt's badge to the Adventure Society (badge in Jason's casket). Report the hydra and Holt to the Society. Rufus wants a private talk. Vance in about 3 weeks (keep up aura-holding; return his book). Tobin and the watchers. Show Hollis the Turning Millstone; decide on Lightning Essence auction or buyout. Repay Marit's 2-iron tab. Old City: wait for Arella.",
+  "next": "Hydra report at the Adventure Society mid-morning day 115 (Humphrey fetching Nate and Jason). Clive to search the Magic Society archives on Nate's interface; Humphrey may ask his mother if Clive finds nothing. Rufus wants a private talk. Vance in about 3 weeks (keep up aura-holding; return his book). Tobin and the watchers. Show Hollis the Turning Millstone; decide on Lightning Essence auction or buyout. Repay Marit's 2-iron tab. Old City: wait for Arella.",
   "about": "Nate Maray's campaign sheet. Edit this file after each scene and set rev to a new string. Equip, loadouts, and pinned tabs stay on the phone. See DATA_SCHEMA.md.",
-  "coins": "1 silver · 2858 iron · 330 lesser",
+  "coins": "1 silver · 2878 iron · 330 lesser",
   "racial": [
     {
       "name": "Relentless Momentum",
@@ -4770,22 +4813,22 @@
   },
   "vitals": [
     {
-      "pct": 78,
-      "note": "INJURIES (eased by the starlit pool): left knuckles not fully mended; right knuckles healing; cracked ribs eased; bite gash on left upper arm closing; hip bruise.",
+      "pct": 100,
+      "note": "Full after a night's sleep at Sailor's Watch, day 115.",
       "tone": "health",
       "label": "HEALTH",
-      "value": 78
-    },
-    {
-      "pct": 70,
-      "note": "Recovering naturally through the evening at the Magic Society. Momentum 0.",
-      "tone": "mana",
-      "label": "MANA",
-      "value": 70
+      "value": 100
     },
     {
       "pct": 100,
-      "note": "Fully restored in the starlit pool.",
+      "note": "Full after a night's sleep at Sailor's Watch, day 115. Momentum 0.",
+      "tone": "mana",
+      "label": "MANA",
+      "value": 100
+    },
+    {
+      "pct": 100,
+      "note": "Full after a night's sleep at Sailor's Watch, day 115.",
       "tone": "stamina",
       "label": "STAMINA",
       "value": 100
@@ -4860,7 +4903,7 @@
     }
   ],
   "identity": {
-    "asOf": "Evening, day 114 in this world, Magic Society campus",
+    "asOf": "Morning, day 115 in this world, Sailor's Watch",
     "name": "Nate Maray",
     "rank": "Iron rank",
     "slots": [
@@ -4888,18 +4931,18 @@
     "kicker": "AETHER SYSTEM · OUTWORLDER",
     "essenceLine": "4 of 4 essences"
   },
-  "location": "In the Magic Society ritual room on the evening of day 114, with Jason, Humphrey and Clive.",
+  "location": "In the dining room at Sailor's Watch at breakfast on the early morning of day 115, sitting down with Gary at his corner table, waiting for Humphrey to fetch him and Jason mid-morning.",
   "missions": [
     {
       "kind": "SYSTEM",
       "name": "What the Marsh Kept",
-      "detail": "Landed midday day 113 at a small Old City restaurant when Nate joined Jason Asano's two-star contract (minimum team of three: Jason, Humphrey, Clive, Nate). Dannic Holt (iron, about 4 years in, solo after his team split; worked cheap delta one-stars) took a one-star marsh wyrm contract; his badge recorded his death mid-afternoon day 111. Main: find the fallen adventurer or his badge 1/1 (Dannic Holt's remains and badge found in the monster's larder hall, afternoon day 114; Jason carries them in his Adventure Society casket); kill whatever killed him 1/1 (marsh hydra, bronze, killed by the party in the larder hall, early afternoon day 114; MAIN COMPLETE, rewards auto-deposited: 250 + 35 unlisted iron, 1 Water Quintessence, Mirehide Wraps). Optional: bring Jason, Humphrey and Clive home alive 3/3 (all reached the surface alive, afternoon day 114; OPTIONAL COMPLETE, reward auto-deposited: 1 common Awakening Stone). Bonus: return the adventurer's badge to the Adventure Society 0/1. Rewards (fixed): 250 iron spirit coins, 1 Water Quintessence, 1 iron-rank equipment piece suited to the marsh (main); 1 Awakening Stone, common (optional); 40 iron (bonus).",
-      "status": "ACTIVE"
+      "detail": "Landed midday day 113 at a small Old City restaurant when Nate joined Jason Asano's two-star contract (minimum team of three: Jason, Humphrey, Clive, Nate). Dannic Holt (iron, about 4 years in, solo after his team split; worked cheap delta one-stars) took a one-star marsh wyrm contract; his badge recorded his death mid-afternoon day 111. Main: find the fallen adventurer or his badge 1/1 (Dannic Holt's remains and badge found in the monster's larder hall, afternoon day 114; Jason carries them in his Adventure Society casket); kill whatever killed him 1/1 (marsh hydra, bronze, killed by the party in the larder hall, early afternoon day 114; MAIN COMPLETE, rewards auto-deposited: 250 + 35 unlisted iron, 1 Water Quintessence, Mirehide Wraps). Optional: bring Jason, Humphrey and Clive home alive 3/3 (all reached the surface alive, afternoon day 114; OPTIONAL COMPLETE, reward auto-deposited: 1 common Awakening Stone). Bonus: return the adventurer's badge to the Adventure Society 1/1 (Dannic Holt's casket and badge handed to the front-desk clerk at the Greenstone Adventure Society hall, dusk day 114; BONUS COMPLETE, reward auto-deposited: 40 iron). MISSION COMPLETE. Rewards (fixed): 250 iron spirit coins, 1 Water Quintessence, 1 iron-rank equipment piece suited to the marsh (main); 1 Awakening Stone, common (optional); 40 iron (bonus).",
+      "status": "COMPLETE"
     },
     {
       "kind": "CONTRACT",
       "name": "Marsh wyrm two-star contract",
-      "detail": "Jason Asano's Adventure Society two-star contract (minimum team of three), joined midday day 113 with Humphrey and Clive. Find the dead solo adventurer's body and kill what did it, or bring back his badge.",
+      "detail": "Jason Asano's Adventure Society two-star contract (minimum team of three), joined midday day 113 with Humphrey and Clive. Find the dead solo adventurer's body and kill what did it, or bring back his badge. Casket and badge handed to the Adventure Society front desk, dusk day 114.",
       "status": "ACTIVE"
     },
     {
@@ -5398,10 +5441,10 @@
     }
   ],
   "worldTime": {
-    "day": 114,
-    "time": "Evening",
-    "detail": "Evening, in Clive's study at the Magic Society after walking up from the docks.",
-    "dayLabel": "114 days in this world"
+    "day": 115,
+    "time": "Morning",
+    "detail": "Early morning, breakfast time at Sailor's Watch after a full night's sleep.",
+    "dayLabel": "115 days in this world"
   },
   "abilityMeta": {
     "slotsLabel": "LIGHTNING 4/5 · STAR 4/5 · WIND 4/5 · COMET 4/5 AWAKENED",
