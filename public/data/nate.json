@@ -3949,7 +3949,7 @@
       }
     ]
   },
-  "rev": "2026-11-23-aether-763",
+  "rev": "2026-11-23-aether-778",
   "gear": {
     "doll": [
       [
@@ -4185,18 +4185,6 @@
         "name": "Tobin's card",
         "note": "Stiff cream paper printed only with an eye over an open book; no name or address. Show it to any Old City bookseller and ask for Tobin; bring something to trade. Given by Tobin at the Magic Society campus gates, afternoon day 110.",
         "slot": ""
-      },
-      {
-        "qty": 1,
-        "name": "Awakening Stone of the Shallows",
-        "note": "Unranked, common. An awakening stone containing the power of the shallows. Walnut-sized, cloudy grey, inner light like sun through shallow water, heavier than it looks. Requirements: unawakened essence ability. Effect: awakens an essence ability. What the Marsh Kept optional reward, day 114; held unused.",
-        "slot": ""
-      },
-      {
-        "qty": 1,
-        "name": "Awakening Stone (common)",
-        "note": "Unranked, common. A Quiet House bonus, mid-afternoon day 144.",
-        "slot": ""
       }
     ],
     "outfits": [
@@ -4289,7 +4277,8 @@
             "slot": "Shoes"
           },
           {
-            "name": "Fenwalker Boots",
+            "name": "Midnight-blue river-lizard hide boots",
+            "note": "Worn from midday day 145 (swapped from the Fenwalker Boots at the east tents).",
             "slot": "Shoes"
           },
           {
@@ -4548,7 +4537,7 @@
       },
       {
         "name": "Midnight-blue river-lizard hide boots",
-        "note": "Iron rank, from Filbert's Fine Leather Emporium (trade hall arcade, day 104, 95 iron spirit coins with Jason's two-pair discount). Dyed midnight-blue hide with muted silver trim and buckles; waterproof, mud-shedding, self-cleaning, feather-light, silent grip on slick wood and wet moss. In the wardrobe.",
+        "note": "Iron rank, from Filbert's Fine Leather Emporium (trade hall arcade, day 104, 95 iron spirit coins with Jason's two-pair discount). Dyed midnight-blue hide with muted silver trim and buckles; waterproof, mud-shedding, self-cleaning, feather-light, silent grip on slick wood and wet moss. Worn from midday day 145.",
         "slot": "Shoes"
       },
       {
@@ -4559,7 +4548,7 @@
       {
         "qty": "",
         "name": "Fenwalker Boots",
-        "note": "Iron rank. The wearer doesn't sink in mud or marsh and moves through reeds without snagging. Up the Cut reward (sunset day 109). Worn, swapped on instantly on the flooded lowest level beneath the delta rise, midday day 114.",
+        "note": "Iron rank. The wearer doesn't sink in mud or marsh and moves through reeds without snagging. Up the Cut reward (sunset day 109). Back in the wardrobe, midday day 145.",
         "slot": "Shoes"
       },
       {
@@ -4773,7 +4762,7 @@
       }
     ]
   },
-  "next": "Dry Wells: expedition north with Danielle's roster (report the delta tunnel to her). Log any ability change in Jason's shared notebook. Hunter's Road III at 43/50. Rufus wants a private talk. Vance's book still to return (keep up aura-holding). Tobin and the watchers. Show Hollis the Turning Millstone; decide on Lightning Essence auction or buyout. Repay Marit's 2-iron tab. Old City: wait for Arella. Rufus: don't fill awakening-stone slots yet; Farrah about to explain the opportunity.",
+  "next": "Return to the Heron tonight for Seven. Dry Wells: on Team Kessler (half green rich-family iron-rankers); expedition leaves first light day 146; report the delta tunnel to Danielle Geller. Gave both awakening stones to Pell; Varrow house ritualist absorbs them fourth bell today, Varrow townhouse, Linden Row. Log any ability change in Jason's shared notebook. Hunter's Road III at 43/50. Rufus wants a private talk. Vance's book still to return (keep up aura-holding). Tobin and the watchers. Show Hollis the Turning Millstone; decide on Lightning Essence auction or buyout. Repay Marit's 2-iron tab. Old City: wait for Arella. Rufus: don't fill awakening-stone slots yet; Farrah about to explain the opportunity.",
   "about": "Nate Maray's campaign sheet. Edit this file after each scene and set rev to a new string. Equip, loadouts, and pinned tabs stay on the phone. See DATA_SCHEMA.md.",
   "coins": "1 silver · 3723 iron · 330 lesser",
   "racial": [
@@ -4948,7 +4937,7 @@
     }
   ],
   "identity": {
-    "asOf": "Late night, day 144 in this world, the balcony of the big suite at Sailor's Watch on the Island",
+    "asOf": "Afternoon, day 145 in this world, the Gilded Heron",
     "name": "Nate Maray",
     "rank": "Iron rank",
     "slots": [
@@ -4976,12 +4965,12 @@
     "kicker": "AETHER SYSTEM · OUTWORLDER",
     "essenceLine": "4 of 4 essences"
   },
-  "location": "Alone on the balcony of the big suite at Sailor's Watch late at night on day 144, after the others have gone to bed.",
+  "location": "On the Gilded Heron's front step in the afternoon of day 145, after leaving word with Aurel that he'll return this evening for Seven.",
   "missions": [
     {
       "kind": "SYSTEM",
       "name": "Dry Wells",
-      "detail": "Landed late afternoon day 144 in the big suite at Sailor's Watch when Nate told Rufus he would take his place on Danielle Geller's iron roster. Nate is in the iron contingent; the expedition assembles in front of the Adventure Society administration building, departure date not set. Main: march north with the expedition 0/1; enter the desert astral space 0/1; learn why the desert's water is failing 0/1. Optional: put what Nate saw in the eastern delta tunnel in front of Danielle Geller 0/1. Bonus: come home with every member of Nate's assigned iron team alive 0/1. Hidden: ??? Rewards: 400 iron spirit coins, 2 Water Quintessence, 1 Earth Quintessence, 1 iron-rank equipment piece (main); 1 Wind Quintessence (optional); 1 Awakening Stone (bonus); hidden reward unknown.",
+      "detail": "Landed late afternoon day 144 in the big suite at Sailor's Watch when Nate told Rufus he would take his place on Danielle Geller's iron roster. Nate is in the iron contingent; the expedition assembles in front of the Adventure Society administration building, departs at first light on day 146 (Society notice posts day 145). Main: march north with the expedition 0/1; enter the desert astral space 0/1; learn why the desert's water is failing 0/1. Optional: put what Nate saw in the eastern delta tunnel in front of Danielle Geller 0/1. Bonus: come home with every member of Nate's assigned iron team (Team Kessler) alive 0/1. Hidden: ??? Rewards: 400 iron spirit coins, 2 Water Quintessence, 1 Earth Quintessence, 1 iron-rank equipment piece (main); 1 Wind Quintessence (optional); 1 Awakening Stone (bonus); hidden reward unknown.",
       "status": "ACTIVE"
     },
     {
@@ -5504,10 +5493,10 @@
     }
   ],
   "worldTime": {
-    "day": 144,
-    "time": "Late night",
-    "detail": "Alone on the Sailor's Watch balcony after the others went to bed.",
-    "dayLabel": "144 days in this world"
+    "day": 145,
+    "time": "Afternoon",
+    "detail": "Outside the Gilded Heron; Aurel is carrying word to Seven, urgent, that Nate returns tonight.",
+    "dayLabel": "145 days in this world"
   },
   "abilityMeta": {
     "slotsLabel": "LIGHTNING 4/5 · STAR 4/5 · WIND 4/5 · COMET 4/5 AWAKENED",
