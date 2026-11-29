@@ -3692,7 +3692,7 @@
       }
     ]
   },
-  "rev": "2026-11-23-aether-695",
+  "rev": "2026-11-23-aether-701",
   "gear": {
     "doll": [
       [
@@ -4568,25 +4568,25 @@
   },
   "vitals": [
     {
-      "pct": 100,
-      "note": "Full after sleep.",
+      "pct": 84,
+      "note": "Constellation healing pool closed the brow cut; knuckles still split (minor).",
       "tone": "health",
       "label": "HEALTH",
-      "value": 100
+      "value": 84
     },
     {
-      "pct": 100,
-      "note": "Momentum 0. Stormveil worn as cowl and mask.",
+      "pct": 70,
+      "note": "Motes grounded into the healing pool (pool once every 3 minutes). Momentum 0. Stormveil worn as cowl and mask.",
       "tone": "mana",
       "label": "MANA",
-      "value": 100
+      "value": 70
     },
     {
-      "pct": 100,
-      "note": "Full after sleep.",
+      "pct": 96,
+      "note": "Recovered in the healing pool.",
       "tone": "stamina",
       "label": "STAMINA",
-      "value": 100
+      "value": 96
     }
   ],
   "profile": [
@@ -4686,7 +4686,7 @@
     "kicker": "AETHER SYSTEM · OUTWORLDER",
     "essenceLine": "4 of 4 essences"
   },
-  "location": "Knee-deep in water inside a vast, rotted training hall on the flooded lowest level beneath the delta rise around midday of day 114, Stormveil on, with Jason, Humphrey (dragon-scale armour, wing-blade drawn) and Clive, facing 28 dormant iron-rank stone training constructs.",
+  "location": "Leaving the rotted training hall's hidden book room on the flooded lowest level beneath the delta rise around midday of day 114, heading back into the dark tunnels with Jason, Humphrey and Clive to find Dannic Holt.",
   "missions": [
     {
       "kind": "SYSTEM",
