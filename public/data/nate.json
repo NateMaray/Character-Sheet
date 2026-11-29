@@ -3692,7 +3692,7 @@
       }
     ]
   },
-  "rev": "2026-11-23-aether-704",
+  "rev": "2026-11-23-aether-714",
   "gear": {
     "doll": [
       [
@@ -3775,9 +3775,9 @@
         "slot": ""
       },
       {
-        "qty": 9,
+        "qty": 8,
         "name": "Mana potion (everyday, iron rank)",
-        "note": "From Jory Tillman, 4 iron each. Space them out; no mana potion while coin magic is still in you. 1 drunk at Osric's hut before the big frog fight (afternoon day 109).",
+        "note": "From Jory Tillman, 4 iron each. Space them out; no mana potion while coin magic is still in you. 1 drunk at Osric's hut before the big frog fight (afternoon day 109). 1 drunk mid-fight against the marsh hydra (early afternoon day 114).",
         "slot": ""
       },
       {
@@ -3822,9 +3822,9 @@
         "slot": ""
       },
       {
-        "qty": 19,
+        "qty": 20,
         "name": "Water Quintessence",
-        "note": "Iron rank, common. Crafting material; also recharges the Desert-Walker's Cooling Band. 1 Odile's (day 94), 1 Cooling Band (day 105), 4 looted on day 106 (Bull Marsh Snatcher, 2 Whip-Fin Eels, Alpha Mangrove Snatcher), 1 from Mud and Teeth bonus (day 106). +1 from Under the Overhangs reward (mid-morning day 108). +1 from Something in the Reeds reward (mid-afternoon day 109). +1 looted from the thorny-tongue frog (mid-afternoon day 109). +1 Drum in the Tall Grass bonus (day 109). +2 Bigger Fish reward (mid-afternoon day 109). +2 looted from the huge thorny-tongue frog (day 109). +1 each looted from the Star-Marked low-iron and high-iron thorny-tongue frogs, north channel (afternoon day 109). +2 Up the Cut reward (sunset day 109).",
+        "note": "Iron rank, common. Crafting material; also recharges the Desert-Walker's Cooling Band. 1 Odile's (day 94), 1 Cooling Band (day 105), 4 looted on day 106 (Bull Marsh Snatcher, 2 Whip-Fin Eels, Alpha Mangrove Snatcher), 1 from Mud and Teeth bonus (day 106). +1 from Under the Overhangs reward (mid-morning day 108). +1 from Something in the Reeds reward (mid-afternoon day 109). +1 looted from the thorny-tongue frog (mid-afternoon day 109). +1 Drum in the Tall Grass bonus (day 109). +2 Bigger Fish reward (mid-afternoon day 109). +2 looted from the huge thorny-tongue frog (day 109). +1 each looted from the Star-Marked low-iron and high-iron thorny-tongue frogs, north channel (afternoon day 109). +2 Up the Cut reward (sunset day 109). +1 What the Marsh Kept reward (early afternoon day 114).",
         "slot": ""
       },
       {
@@ -3927,6 +3927,12 @@
         "qty": 1,
         "name": "Tobin's card",
         "note": "Stiff cream paper printed only with an eye over an open book; no name or address. Show it to any Old City bookseller and ask for Tobin; bring something to trade. Given by Tobin at the Magic Society campus gates, afternoon day 110.",
+        "slot": ""
+      },
+      {
+        "qty": 1,
+        "name": "Mirehide Wraps",
+        "note": "Iron rank, uncommon equipment (hands). Hand wraps of dark, oiled marsh leather. Effect: reduces the damage the wearer's hands take from their own unarmed strikes. Effect: unarmed strikes inflict [Marsh Venom] (poison damage over time; stacks). What the Marsh Kept reward, early afternoon day 114.",
         "slot": ""
       }
     ],
@@ -4485,11 +4491,11 @@
   },
   "next": "What the Marsh Kept (Jason's two-star contract: find the dead adventurer or badge, kill what did it). An astral being pruned all 16 abilities (night day 109): 'Too much for an iron ranker... Earn the rest.' Rufus wants a private talk. Soul tremor (night day 109) fired an involuntary Arc Step out of Sailor's Watch; a hooded watcher with an eye-over-open-book satchel badge took notes and left toward the harbour; named himself Tobin at the campus gates (afternoon day 110): works for people who like to know things first, 'not your enemy, not yet', warns others with notebooks may not stop; Vance (day 110): his tuned fork rang and cracked near midnight; seam well over halfway shut, about 3 more weeks to latch; the mark is quiet and not reaching, but he can't tell if it listens. Vance: ten minutes of inward aura-holding morning and night (kept up days 111-112); come back in three weeks or sooner if anything rings; return his book; the fork stays tuned (Nate gave permission). Dam and haze dip reported to Arella (evening day 109); she's sending higher-rank people quietly and posting a warden at the east farms by midnight; party reported to her at first bell day 111; she keeps the dam in her own hands, no contract posted yet. Magic Society interview with O. Vellacourt done (late morning day 110; Nate signed a standard field-witness confirmation, follow-up-survey clause struck; letter stays with her); Arella: and the Old City and the reason for the quiet cap stay secret (refer sewer, cistern, or seal questions to her). Something in the Reeds (party: Humphrey, Stash, Clive, Jason; at Osric's stilt hut in daylight; Osric is missing, door open, his coat and boots left in the hut, cracked sickle at the water's edge; tracks inspected; thorny-tongue frog killed and looted; Osric safe with an injured leg; its trail runs one way, down from upstream (Clive); Osric needs a healer; report to Arella still open); Big frog killed and looted (Bigger Fish complete); Clive suspects something up the cut is making the frogs; Humphrey's shoulder healed with the well; Humphrey wants a word about steps; Osric Fenn's drainage cuts past Holloway's field (east gate, levee road, past second culvert); Osric pays 11 iron; Arella wants anything seen at the eastern farms reported to her personally (Humphrey found 11 farm reports in 6 days: flattened crops, 3 missing dogs (the third taken from its kennel), 3 naming the drainage cuts). Old City archway: stay away until Arella sends for Nate. Show Hollis the Turning Millstone; decide on Lightning Essence auction or buyout. Marit keeps a 2-iron tab to repay with interest on a future sale.",
   "about": "Nate Maray's campaign sheet. Edit this file after each scene and set rev to a new string. Equip, loadouts, and pinned tabs stay on the phone. See DATA_SCHEMA.md.",
-  "coins": "1 silver · 2573 iron · 330 lesser",
+  "coins": "1 silver · 2858 iron · 330 lesser",
   "racial": [
     {
-      "name": "Momentum Affinity",
-      "detail": "Increased resistance to movement-restricting effects. Movement abilities have increased effect. Attacks made while moving deal increased damage. Does not add raw speed."
+      "name": "Relentless Momentum",
+      "detail": "Transfigured from Momentum Affinity. Increased resistance to movement-restricting effects. Movement abilities and attacks made while moving have increased effect. When struck while in motion, part of the impact's force becomes Momentum instead of damage. No benefit while stationary. Does not add raw speed."
     },
     {
       "name": "Unknown Variable",
@@ -4568,25 +4574,25 @@
   },
   "vitals": [
     {
-      "pct": 88,
-      "note": "Recovering; knuckles split (minor). Jason cleansed possible corpse-fungus spores.",
+      "pct": 64,
+      "note": "INJURIES: left knuckles damaged (possible fracture); right knuckles torn open; cracked ribs, now a dull ache; bite gash on left upper arm; tail bruise on the hip.",
       "tone": "health",
       "label": "HEALTH",
-      "value": 88
+      "value": 64
     },
     {
-      "pct": 68,
-      "note": "Star Mark on the marsh hydra (2%); Constellation cast, all three motes spent (10%). Momentum 0. Stormveil worn as cowl and mask.",
+      "pct": 35,
+      "note": "Recovering naturally after an hour's rest. Momentum 0 (reset at rest).",
       "tone": "mana",
       "label": "MANA",
-      "value": 68
+      "value": 35
     },
     {
-      "pct": 93,
-      "note": "Pushing aura against a bronze-rank aura.",
+      "pct": 90,
+      "note": "Mostly recovered after an hour's rest on a dry ledge.",
       "tone": "stamina",
       "label": "STAMINA",
-      "value": 93
+      "value": 90
     }
   ],
   "profile": [
@@ -4658,7 +4664,7 @@
     }
   ],
   "identity": {
-    "asOf": "Afternoon, day 114 in this world, lowest level beneath the delta rise",
+    "asOf": "Afternoon, day 114 in this world, larder hall beneath the delta rise",
     "name": "Nate Maray",
     "rank": "Iron rank",
     "slots": [
@@ -4686,12 +4692,12 @@
     "kicker": "AETHER SYSTEM · OUTWORLDER",
     "essenceLine": "4 of 4 essences"
   },
-  "location": "In the monster's larder hall deep beneath the delta rise in the early afternoon of day 114, fighting a bronze-rank marsh hydra that blocks the exit tunnel, with Jason, Humphrey and Clive; the hydra is Star-Marked.",
+  "location": "Resting on a dry ledge in the monster's larder hall beneath the delta rise in the afternoon of day 114, beside the dead marsh hydra with Jason, Humphrey and Clive.",
   "missions": [
     {
       "kind": "SYSTEM",
       "name": "What the Marsh Kept",
-      "detail": "Landed midday day 113 at a small Old City restaurant when Nate joined Jason Asano's two-star contract (minimum team of three: Jason, Humphrey, Clive, Nate). Dannic Holt (iron, about 4 years in, solo after his team split; worked cheap delta one-stars) took a one-star marsh wyrm contract; his badge recorded his death mid-afternoon day 111. Main: find the fallen adventurer or his badge 1/1 (Dannic Holt's remains and badge found in the monster's larder hall, afternoon day 114; Jason carries them in his Adventure Society casket); kill whatever killed him 0/1. Optional: bring Jason, Humphrey and Clive home alive 0/3. Bonus: return the adventurer's badge to the Adventure Society 0/1. Rewards (fixed): 250 iron spirit coins, 1 Water Quintessence, 1 iron-rank equipment piece suited to the marsh (main); 1 Awakening Stone, common (optional); 40 iron (bonus).",
+      "detail": "Landed midday day 113 at a small Old City restaurant when Nate joined Jason Asano's two-star contract (minimum team of three: Jason, Humphrey, Clive, Nate). Dannic Holt (iron, about 4 years in, solo after his team split; worked cheap delta one-stars) took a one-star marsh wyrm contract; his badge recorded his death mid-afternoon day 111. Main: find the fallen adventurer or his badge 1/1 (Dannic Holt's remains and badge found in the monster's larder hall, afternoon day 114; Jason carries them in his Adventure Society casket); kill whatever killed him 1/1 (marsh hydra, bronze, killed by the party in the larder hall, early afternoon day 114; MAIN COMPLETE, rewards auto-deposited: 250 + 35 unlisted iron, 1 Water Quintessence, Mirehide Wraps). Optional: bring Jason, Humphrey and Clive home alive 0/3 (all alive; counts on reaching the surface). Bonus: return the adventurer's badge to the Adventure Society 0/1. Rewards (fixed): 250 iron spirit coins, 1 Water Quintessence, 1 iron-rank equipment piece suited to the marsh (main); 1 Awakening Stone, common (optional); 40 iron (bonus).",
       "status": "ACTIVE"
     },
     {
@@ -5198,7 +5204,7 @@
   "worldTime": {
     "day": 114,
     "time": "Afternoon",
-    "detail": "Early afternoon, the flooded tunnels of the lowest level beneath the delta rise.",
+    "detail": "Afternoon, resting in the larder hall on the lowest level beneath the delta rise.",
     "dayLabel": "114 days in this world"
   },
   "abilityMeta": {
