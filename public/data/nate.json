@@ -3991,7 +3991,7 @@
       }
     ]
   },
-  "rev": "2026-11-23-aether-852",
+  "rev": "2026-11-23-aether-864",
   "gear": {
     "doll": [
       [
@@ -4068,9 +4068,9 @@
         "slot": ""
       },
       {
-        "qty": 8,
+        "qty": 10,
         "name": "Healing potion (everyday, iron rank)",
-        "note": "From Jory Tillman, 5 iron each. Space them out; no mana potion while coin magic is still in you. +1 from Cellar Dwellers reward, night day 92. 1 drunk at the Magic Society, evening day 114.",
+        "note": "From Jory Tillman, 5 iron each. Space them out; no mana potion while coin magic is still in you. +1 from Cellar Dwellers reward, night day 92. 1 drunk at the Magic Society, evening day 114. +2 Abandon the Lead Barge bonus (late morning day 148).",
         "slot": ""
       },
       {
@@ -4115,9 +4115,9 @@
         "slot": ""
       },
       {
-        "qty": 6,
+        "qty": 7,
         "name": "Lightning Quintessence",
-        "note": "Iron rank, common. 2 prior + 1 from Something in the Cellar reward (midday day 107). +1 Sixteen Signatures reward (day 143). +1 A Quiet House main (day 144). +1 Eyes in the Dark bonus (past midnight day 147).",
+        "note": "Iron rank, common. 2 prior + 1 from Something in the Cellar reward (midday day 107). +1 Sixteen Signatures reward (day 143). +1 A Quiet House main (day 144). +1 Eyes in the Dark bonus (past midnight day 147). +1 Abandon the Lead Barge optional (late morning day 148).",
         "slot": ""
       },
       {
@@ -4594,6 +4594,12 @@
         "name": "Hushweave Scarf",
         "note": "Iron rank, uncommon. Reward from A Quiet House (main), day 144. Soft charcoal-grey scarf with a faint silver thread. Worn, it dampens the edges of your aura, making it easier to pull in and hold small, and briefly smooths the shakes after heavy aura pressure. Not invisibility; trained senses still find you.",
         "slot": "Neck"
+      },
+      {
+        "qty": "",
+        "name": "Lineman's Grips",
+        "note": "Iron-rank gloves: supple sand-coloured leather with ridged palms. Grip on ropes, rails and climbing holds is much surer, and they shrug off rope burn. Abandon the Lead Barge reward (late morning day 148).",
+        "slot": "Hands"
       }
     ],
     "emptyLabels": {
@@ -4797,7 +4803,7 @@
   },
   "next": "Seven knows Nate is an outworlder. Promise: come back, tell her about Earth over a dinner on her account, and she'll tell him her real name. Raid aftermath: prisoners released at dawn with the water and sandals; dead raider and curved blade unlooted. The Reader (robed sand-caster, likely silver+) knows Nate's name and paid the raiders to make him fight and watch. Dry Wells: underway with Team Kessler (Kessler, Tamsin, Pell, Idris Quell, Sabeline Torvo); report the delta tunnel to Danielle Geller. Gave both awakening stones to Pell; Varrow house ritualist absorbs them fourth bell today, Varrow townhouse, Linden Row. Log any ability change in Jason's shared notebook. Hunter's Road III at 44/50. Rufus wants a private talk. Vance's book still to return (keep up aura-holding). Tobin and the watchers. Show Hollis the Turning Millstone; decide on Lightning Essence auction or buyout. Old City: wait for Arella. Rufus: don't fill awakening-stone slots yet; Farrah about to explain the opportunity.\nCall the Gap: keep calling distance until the convoy reaches hardpan (~2 h north); no lightning on the ground today. Ashe's terms: Nate now rides the lead barge with Ashe (still on Kessler's team, sent back when needed); no starlight after dark unless Ashe asks.",
   "about": "Nate Maray's campaign sheet. Edit this file after each scene and set rev to a new string. Equip, loadouts, and pinned tabs stay on the phone. See DATA_SCHEMA.md.",
-  "coins": "1 silver · 3960 iron · 330 lesser",
+  "coins": "1 silver · 4015 iron · 330 lesser",
   "racial": [
     {
       "name": "Relentless Momentum",
@@ -4887,18 +4893,18 @@
       "value": "100%"
     },
     {
-      "pct": 100,
-      "note": "Full after sleep. Momentum 0.",
+      "pct": 65,
+      "note": "Decoy held about 20 s at the second barge's rail: Overcharge and Stormveil Shed still draining. Momentum 0.",
       "tone": "mana",
       "label": "MANA",
-      "value": "100%"
+      "value": "65%"
     },
     {
-      "pct": 100,
-      "note": "Full after sleeping dusk to midnight. Sand barge, midnight day 147.",
+      "pct": 96,
+      "note": "Overcharge drain (2% per 10 s) while holding the decoy.",
       "tone": "stamina",
       "label": "STAMINA",
-      "value": "100%"
+      "value": "96%"
     }
   ],
   "profile": [
@@ -4998,7 +5004,7 @@
     "kicker": "AETHER SYSTEM · OUTWORLDER",
     "essenceLine": "4 of 4 essences"
   },
-  "location": "At the desert convoy's lead-barge bow calling the gap to the barge master, late morning on day 148, the hunter's ridge gone from sight about 1,200 ft back.",
+  "location": "Lit up as a decoy at the second barge's far rail, late morning on day 148, as the hunter's ridge tears toward the hull beneath him with Ashe running its crest.",
   "missions": [
     {
       "kind": "SYSTEM",
@@ -5008,8 +5014,14 @@
     },
     {
       "kind": "SYSTEM",
+      "name": "Abandon the Lead Barge",
+      "detail": "Landed late morning day 148 on the tipping lead barge when Corvan Ashe ordered Nate to get everyone across the lines to the second barge, then light a decoy on its far side on his call. Accepted by Nate. Main: get every person off the lead barge onto the second barge, then cross yourself 1/1. Optional: light the decoy on the second barge's far side on Ashe's call, not before 1/1. Bonus: no one from the lead barge falls to the sand 1/1. Rewards: 40 iron spirit coins, Lineman's Grips (iron-rank gloves, Hands) (main); 1 Lightning Quintessence (optional); 2 Lesser Healing Potions (bonus). Completed late morning day 148: all across the lines (Nate last), no one fell, decoy lit at the second barge's far rail on Ashe's call. Paid: 40 iron + 15 unlisted iron, Lineman's Grips (wardrobe, Hands), 1 Lightning Quintessence, 2 Healing potions.",
+      "status": "COMPLETE"
+    },
+    {
+      "kind": "SYSTEM",
       "name": "Call the Gap",
-      "detail": "Landed morning day 148 at the lead barge's bow when Corvan Ashe left Nate to call the under-sand hunter's distance to the barge master (it was keeping pace about 1,200 ft back and lining up behind the third barge). Accepted by Nate. Main: keep calling the hunter's distance to the barge master until it breaks off or the convoy is clear 0/1. Optional: warn before it closes under 300 ft 0/1. Bonus: no one on the third barge is taken 0/1. Rewards: 50 iron spirit coins, 1 Earth Quintessence (main); 1 Water Quintessence (optional); 1 Wind Quintessence (bonus). Progress (late morning day 148): hunter held about 1,200 ft back for several minutes, then its ridge vanished (under or still); convoy running for hardpan about 2 hours north.",
+      "detail": "Landed morning day 148 at the lead barge's bow when Corvan Ashe left Nate to call the under-sand hunter's distance to the barge master (it was keeping pace about 1,200 ft back and lining up behind the third barge). Accepted by Nate. Main: keep calling the hunter's distance to the barge master until it breaks off or the convoy is clear 0/1. Optional: warn before it closes under 300 ft 1/1 (called at 300 ft). Bonus: no one on the third barge is taken 0/1. Rewards: 50 iron spirit coins, 1 Earth Quintessence (main); 1 Water Quintessence (optional); 1 Wind Quintessence (bonus). Progress (late morning day 148): hunter vanished, resurfaced and surged from 600 ft to 300 ft at the lead barge as the barge master turned hard starboard; Nate called it at 300 ft and closing. Warning went down the line; the hunter then dived and a sand funnel opened 80 ft ahead of the lead barge's bow. Ashe two barges back, coming.",
       "status": "ACTIVE"
     },
     {
