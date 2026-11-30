@@ -3991,7 +3991,7 @@
       }
     ]
   },
-  "rev": "2026-11-23-aether-832",
+  "rev": "2026-11-23-aether-848",
   "gear": {
     "doll": [
       [
@@ -4017,9 +4017,9 @@
         "note": "Transcendent, legendary. Points upstream toward the Mistrun source aperture. Keep hidden."
       },
       {
-        "qty": "x2",
+        "qty": "x1",
         "name": "Waterskins",
-        "note": "Full"
+        "note": "Full. One full waterskin given to Kessler for the prisoners (first light), past midnight day 147."
       },
       {
         "qty": "",
@@ -4115,9 +4115,9 @@
         "slot": ""
       },
       {
-        "qty": 5,
+        "qty": 6,
         "name": "Lightning Quintessence",
-        "note": "Iron rank, common. 2 prior + 1 from Something in the Cellar reward (midday day 107). +1 Sixteen Signatures reward (day 143). +1 A Quiet House main (day 144).",
+        "note": "Iron rank, common. 2 prior + 1 from Something in the Cellar reward (midday day 107). +1 Sixteen Signatures reward (day 143). +1 A Quiet House main (day 144). +1 Eyes in the Dark bonus (past midnight day 147).",
         "slot": ""
       },
       {
@@ -4220,6 +4220,12 @@
         "qty": 1,
         "name": "Fire Quintessence",
         "note": "Iron rank, common. Crafting material: magic condensed into the essence of fire. Looted from the many-legged steam-breathing desert monster, relay station east gap (dusk day 146).",
+        "slot": ""
+      },
+      {
+        "qty": 1,
+        "name": "Dark Quintessence",
+        "note": "Iron rank, common. Crafting material: magic condensed into the essence of darkness. Eyes in the Dark reward (past midnight day 147).",
         "slot": ""
       }
     ],
@@ -4553,11 +4559,6 @@
         "slot": "Shoes"
       },
       {
-        "name": "Wrap-binding travel sandals",
-        "note": "Sturdy, thick layered soles. Arcade sandal-maker, day 62. Free resoling for life.",
-        "slot": "Shoes"
-      },
-      {
         "name": "Dark green leather house slippers",
         "note": "Soft leather. Arcade sandal-maker, day 62. Free resoling for life.",
         "slot": "Shoes"
@@ -4794,9 +4795,9 @@
       }
     ]
   },
-  "next": "Seven knows Nate is an outworlder. Promise: come back, tell her about Earth over a dinner on her account, and she'll tell him her real name. Nomad raid on the barges; Star Mark on the raider skimmer at the lead barge; dead raider by the stern water barrels, unlooted. Dry Wells: underway with Team Kessler (Kessler, Tamsin, Pell, Idris Quell, Sabeline Torvo); report the delta tunnel to Danielle Geller. Gave both awakening stones to Pell; Varrow house ritualist absorbs them fourth bell today, Varrow townhouse, Linden Row. Log any ability change in Jason's shared notebook. Hunter's Road III at 44/50. Rufus wants a private talk. Vance's book still to return (keep up aura-holding). Tobin and the watchers. Show Hollis the Turning Millstone; decide on Lightning Essence auction or buyout. Old City: wait for Arella. Rufus: don't fill awakening-stone slots yet; Farrah about to explain the opportunity.",
+  "next": "Seven knows Nate is an outworlder. Promise: come back, tell her about Earth over a dinner on her account, and she'll tell him her real name. Raid aftermath: prisoners released at dawn with the water and sandals; dead raider and curved blade unlooted. The Reader (robed sand-caster, likely silver+) knows Nate's name and paid the raiders to make him fight and watch. Dry Wells: underway with Team Kessler (Kessler, Tamsin, Pell, Idris Quell, Sabeline Torvo); report the delta tunnel to Danielle Geller. Gave both awakening stones to Pell; Varrow house ritualist absorbs them fourth bell today, Varrow townhouse, Linden Row. Log any ability change in Jason's shared notebook. Hunter's Road III at 44/50. Rufus wants a private talk. Vance's book still to return (keep up aura-holding). Tobin and the watchers. Show Hollis the Turning Millstone; decide on Lightning Essence auction or buyout. Old City: wait for Arella. Rufus: don't fill awakening-stone slots yet; Farrah about to explain the opportunity.\nAshe's terms: Nate now rides the lead barge with Ashe (still on Kessler's team, sent back when needed); no starlight after dark unless Ashe asks.",
   "about": "Nate Maray's campaign sheet. Edit this file after each scene and set rev to a new string. Equip, loadouts, and pinned tabs stay on the phone. See DATA_SCHEMA.md.",
-  "coins": "1 silver · 3895 iron · 330 lesser",
+  "coins": "1 silver · 3960 iron · 330 lesser",
   "racial": [
     {
       "name": "Relentless Momentum",
@@ -4879,18 +4880,18 @@
   },
   "vitals": [
     {
-      "pct": 92,
-      "note": "Shallow curved-blade cut across the left shin from a nomad raider.",
+      "pct": 100,
+      "note": "Unhurt.",
       "tone": "health",
       "label": "HEALTH",
-      "value": "92%"
+      "value": "100%"
     },
     {
-      "pct": 64,
-      "note": "Squall active (1% per 10 s upkeep); Star Mark on the raider skimmer; Constellation motes re-formed. Momentum 2.",
+      "pct": 100,
+      "note": "Full after sleep. Momentum 0.",
       "tone": "mana",
       "label": "MANA",
-      "value": "64%"
+      "value": "100%"
     },
     {
       "pct": 100,
@@ -4969,7 +4970,7 @@
     }
   ],
   "identity": {
-    "asOf": "Past midnight, day 147 in this world, aboard the third Magic Society sand barge",
+    "asOf": "Dawn, day 148 in this world, desert convoy (third barge, reporting to the lead barge).",
     "name": "Nate Maray",
     "rank": "Iron rank",
     "slots": [
@@ -4997,7 +4998,7 @@
     "kicker": "AETHER SYSTEM · OUTWORLDER",
     "essenceLine": "4 of 4 essences"
   },
-  "location": "At the aft rail of the third Magic Society sand barge under Squall, Invictus in hand, raiders climbing the aft rope toward Tamsin, past midnight on day 147.",
+  "location": "On the third Magic Society barge of the desert convoy at dawn on day 148, about to report to Corvan Ashe on the lead barge.",
   "missions": [
     {
       "kind": "SYSTEM",
@@ -5008,8 +5009,8 @@
     {
       "kind": "SYSTEM",
       "name": "Eyes in the Dark",
-      "detail": "Landed past midnight day 147 aboard the third Magic Society sand barge when Kessler gave Nate the job of tracking the Star-Marked nomad scout. Main: call the marked scout's distance for Kessler until the nomad threat to the convoy is resolved 0/1. Bonus: use no lightning abilities unless Kessler orders it 0/1. Rewards: 50 iron spirit coins, 1 Dark Quintessence. Bonus: 1 Lightning Quintessence.",
-      "status": "ACTIVE"
+      "detail": "Landed past midnight day 147 aboard the third Magic Society sand barge when Kessler gave Nate the job of tracking the Star-Marked nomad scout. Main: call the marked scout's distance for Kessler until the nomad threat to the convoy is resolved 1/1 (raid over past midnight day 147; Ashe signalled all clear from the lead barge). Bonus: use no lightning abilities unless Kessler orders it 1/1. MISSION COMPLETE. Paid: 50 iron spirit coins, 1 Dark Quintessence, bonus 1 Lightning Quintessence, plus 15 unlisted iron spirit coins.",
+      "status": "COMPLETE"
     },
     {
       "kind": "SYSTEM",
@@ -5383,16 +5384,15 @@
       "progress": 30
     },
     {
-      "tag": "Wind · Conjuration (wind, storm, lightning, movement)",
-      "name": "Stormveil",
+      "tag": "Wind · Special attack (wind, area)",
+      "name": "Squall",
       "rank": "Iron 0",
       "ranks": {
-        "Bronze": "Deflected projectiles can be turned back along their path, weakened. (Magic Society record, nearest match; not guaranteed, revealed at rank-up.)",
-        "Silver": "The scarf's lightening grows from gliding into true flight (Nate's only flight path). (Magic Society record, nearest match; not guaranteed, revealed at rank-up.)"
+        "Bronze": "Anything shoved into a wall, tree or other solid object takes impact damage and is briefly dazed. (Magic Society record, nearest match; not guaranteed, revealed at rank-up.)"
       },
-      "detail": "Conjure a scarf of storm cloud threaded with lightning. Worn, it deflects projectiles and blunts blows, more for each [Momentum] you hold, and lets you fall slowly and glide down safely. Shed it and the lightning crawls over your body, sharply raising your speed until it reweaves. Cost: Low mana [5%] to conjure, then very low mana [1%] per minute; Shed costs low mana per second. Cooldown: None; 10 seconds to reweave after a Shed.",
+      "detail": "A hard blast of wind in a cone out to about 15 ft shoves everything back and off balance, knocking down lighter targets and deflecting projectiles. Fire it behind you to launch yourself up or forward and gain [Momentum]. Cost: Low mana [5%]. Cooldown: 6 seconds.",
       "essence": "Wind",
-      "progress": 29
+      "progress": 19
     },
     {
       "tag": "Comet · Special attack (melee, thrown, fire, light)",
@@ -5417,27 +5417,28 @@
       "progress": 26
     },
     {
-      "tag": "Wind · Conjuration (wind, storm, sky, area)",
-      "name": "Storm Front",
+      "tag": "Wind · Conjuration (wind, sky, area)",
+      "name": "High Wind",
       "rank": "Iron 0",
       "ranks": {
-        "Bronze": "Allies beneath the storm also gain the wind's favour (faster Momentum-style speed while moving). (Magic Society record, nearest match; not guaranteed, revealed at rank-up.)",
-        "Silver": "The storm can cover a much larger area and follow you. (Magic Society record, nearest match; not guaranteed, revealed at rank-up.)"
+        "Bronze": "Allies within the wind also gain the wind's favour (faster Momentum-style speed while moving). (Magic Society record, nearest match; not guaranteed, revealed at rank-up.)",
+        "Silver": "The wind column can cover a much larger area and follow you. (Magic Society record, nearest match; not guaranteed, revealed at rank-up.)"
       },
-      "detail": "Call down a low ceiling of storm sky about 30 ft across over a point within about 60 ft; you can move it at walking pace with focus. Beneath it you gain [Momentum] from movement twice as fast, and enemies fight gusts and driving rain that spoil their footing and ranged attacks. Cost: Moderate mana [10%], then very low mana [1%] every 10 seconds. Cooldown: 30 seconds after it ends.",
+      "detail": "Pull the thin, fast wind of the open sky down into a roaring column about 30 ft across over a point within about 60 ft; you can move it at walking pace with focus. Within it you gain [Momentum] twice as fast, and enemies fight shearing gusts that spoil their footing and ranged attacks. Clear air, no cloud or rain. Cost: Moderate mana [10%], then very low mana [1%] every 10 seconds. Cooldown: 30 seconds after it ends.",
       "essence": "Wind",
       "progress": 22
     },
     {
-      "tag": "Wind · Special attack (wind, area)",
-      "name": "Squall",
+      "tag": "Wind · Conjuration (wind, storm, lightning, movement)",
+      "name": "Stormveil",
       "rank": "Iron 0",
       "ranks": {
-        "Bronze": "Anything shoved into a wall, tree or other solid object takes impact damage and is briefly dazed. (Magic Society record, nearest match; not guaranteed, revealed at rank-up.)"
+        "Bronze": "Deflected projectiles can be turned back along their path, weakened. (Magic Society record, nearest match; not guaranteed, revealed at rank-up.)",
+        "Silver": "The scarf's lightening grows from gliding into true flight (Nate's only flight path). (Magic Society record, nearest match; not guaranteed, revealed at rank-up.)"
       },
-      "detail": "A blast of storm wind in a cone out to about 15 ft shoves everything back and off balance, knocking down lighter targets and deflecting projectiles. Fire it behind you to launch yourself up or forward and gain [Momentum]. Cost: Low mana [5%]. Cooldown: 6 seconds.",
+      "detail": "Conjure a scarf of storm cloud threaded with lightning. Worn, it deflects projectiles and blunts blows, more for each [Momentum] you hold, and lets you fall slowly and glide down safely. Shed it and the lightning crawls over your body, sharply raising your speed until it reweaves. Cost: Low mana [5%] to conjure, then very low mana [1%] per minute; Shed costs low mana per second. Cooldown: None; 10 seconds to reweave after a Shed.",
       "essence": "Wind",
-      "progress": 19
+      "progress": 29
     },
     {
       "tag": "Comet · Aura (omen)",
@@ -5462,13 +5463,13 @@
       "progress": 11
     },
     {
-      "tag": "Lightning · Spell (lightning, area, conjuration)",
+      "tag": "Lightning · Spell (lightning, chain)",
       "name": "Thunderhead",
       "rank": "Iron 0",
       "ranks": {
-        "Bronze": "Lightning arcs between enemies caught in the burst and jumps a short way to nearby enemies outside it. (Magic Society record, nearest match; not guaranteed, revealed at rank-up.)"
+        "Bronze": "Each jump forks, also striking a second nearby enemy. (Magic Society record, nearest match; not guaranteed, revealed at rank-up.)"
       },
-      "detail": "Call a churning storm-cloud over a point within 30 ft for 6 seconds. Every 2 seconds it strikes the enemy beneath it carrying the most [Static Charge], inflicting 1 [Static Charge]. It never strikes allies. You can move freely while it rages. Cost: Moderate mana [14%]. Cooldown: 30 seconds.",
+      "detail": "Point at an enemy within about 30 ft and a crack of lightning leaps from your hand to it. Every 2 seconds for 6 seconds it jumps to whichever nearby enemy carries the most [Static Charge], inflicting 1 [Static Charge]. It never strikes allies. You can move freely while it jumps. Cost: Moderate mana [14%]. Cooldown: 30 seconds.",
       "essence": "Lightning",
       "progress": 21
     },
@@ -5543,10 +5544,10 @@
     }
   ],
   "worldTime": {
-    "day": 147,
-    "time": "Past midnight",
-    "detail": "Middle watch on the stern deck of the third Magic Society sand barge, heading north over the dead sands.",
-    "dayLabel": "147 days in this world"
+    "day": 148,
+    "time": "Dawn",
+    "detail": "Desert convoy, after the nomad raid night; prisoners released.",
+    "dayLabel": "148 days in this world"
   },
   "abilityMeta": {
     "slotsLabel": "LIGHTNING 4/5 · STAR 4/5 · WIND 4/5 · COMET 4/5 AWAKENED",
