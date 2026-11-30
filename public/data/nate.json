@@ -3991,7 +3991,7 @@
       }
     ]
   },
-  "rev": "2026-11-23-aether-851",
+  "rev": "2026-11-23-aether-852",
   "gear": {
     "doll": [
       [
@@ -4795,7 +4795,7 @@
       }
     ]
   },
-  "next": "Seven knows Nate is an outworlder. Promise: come back, tell her about Earth over a dinner on her account, and she'll tell him her real name. Raid aftermath: prisoners released at dawn with the water and sandals; dead raider and curved blade unlooted. The Reader (robed sand-caster, likely silver+) knows Nate's name and paid the raiders to make him fight and watch. Dry Wells: underway with Team Kessler (Kessler, Tamsin, Pell, Idris Quell, Sabeline Torvo); report the delta tunnel to Danielle Geller. Gave both awakening stones to Pell; Varrow house ritualist absorbs them fourth bell today, Varrow townhouse, Linden Row. Log any ability change in Jason's shared notebook. Hunter's Road III at 44/50. Rufus wants a private talk. Vance's book still to return (keep up aura-holding). Tobin and the watchers. Show Hollis the Turning Millstone; decide on Lightning Essence auction or buyout. Old City: wait for Arella. Rufus: don't fill awakening-stone slots yet; Farrah about to explain the opportunity.\nAshe's terms: Nate now rides the lead barge with Ashe (still on Kessler's team, sent back when needed); no starlight after dark unless Ashe asks.",
+  "next": "Seven knows Nate is an outworlder. Promise: come back, tell her about Earth over a dinner on her account, and she'll tell him her real name. Raid aftermath: prisoners released at dawn with the water and sandals; dead raider and curved blade unlooted. The Reader (robed sand-caster, likely silver+) knows Nate's name and paid the raiders to make him fight and watch. Dry Wells: underway with Team Kessler (Kessler, Tamsin, Pell, Idris Quell, Sabeline Torvo); report the delta tunnel to Danielle Geller. Gave both awakening stones to Pell; Varrow house ritualist absorbs them fourth bell today, Varrow townhouse, Linden Row. Log any ability change in Jason's shared notebook. Hunter's Road III at 44/50. Rufus wants a private talk. Vance's book still to return (keep up aura-holding). Tobin and the watchers. Show Hollis the Turning Millstone; decide on Lightning Essence auction or buyout. Old City: wait for Arella. Rufus: don't fill awakening-stone slots yet; Farrah about to explain the opportunity.\nCall the Gap: keep calling distance until the convoy reaches hardpan (~2 h north); no lightning on the ground today. Ashe's terms: Nate now rides the lead barge with Ashe (still on Kessler's team, sent back when needed); no starlight after dark unless Ashe asks.",
   "about": "Nate Maray's campaign sheet. Edit this file after each scene and set rev to a new string. Equip, loadouts, and pinned tabs stay on the phone. See DATA_SCHEMA.md.",
   "coins": "1 silver · 3960 iron · 330 lesser",
   "racial": [
@@ -4970,7 +4970,7 @@
     }
   ],
   "identity": {
-    "asOf": "Morning, day 148 in this world, desert convoy (lead barge, with Corvan Ashe).",
+    "asOf": "Late morning, day 148 in this world, desert convoy (lead barge bow).",
     "name": "Nate Maray",
     "rank": "Iron rank",
     "slots": [
@@ -4998,7 +4998,7 @@
     "kicker": "AETHER SYSTEM · OUTWORLDER",
     "essenceLine": "4 of 4 essences"
   },
-  "location": "At the bow of the desert convoy's lead barge with Corvan Ashe, early morning on day 148, a fresh ridge in the sand about 400 ft east.",
+  "location": "At the desert convoy's lead-barge bow calling the gap to the barge master, late morning on day 148, the hunter's ridge gone from sight about 1,200 ft back.",
   "missions": [
     {
       "kind": "SYSTEM",
@@ -5009,7 +5009,7 @@
     {
       "kind": "SYSTEM",
       "name": "Call the Gap",
-      "detail": "Landed morning day 148 at the lead barge's bow when Corvan Ashe left Nate to call the under-sand hunter's distance to the barge master (it was keeping pace about 1,200 ft back and lining up behind the third barge). Accepted by Nate. Main: keep calling the hunter's distance to the barge master until it breaks off or the convoy is clear 0/1. Optional: warn before it closes under 300 ft 0/1. Bonus: no one on the third barge is taken 0/1. Rewards: 50 iron spirit coins, 1 Earth Quintessence (main); 1 Water Quintessence (optional); 1 Wind Quintessence (bonus).",
+      "detail": "Landed morning day 148 at the lead barge's bow when Corvan Ashe left Nate to call the under-sand hunter's distance to the barge master (it was keeping pace about 1,200 ft back and lining up behind the third barge). Accepted by Nate. Main: keep calling the hunter's distance to the barge master until it breaks off or the convoy is clear 0/1. Optional: warn before it closes under 300 ft 0/1. Bonus: no one on the third barge is taken 0/1. Rewards: 50 iron spirit coins, 1 Earth Quintessence (main); 1 Water Quintessence (optional); 1 Wind Quintessence (bonus). Progress (late morning day 148): hunter held about 1,200 ft back for several minutes, then its ridge vanished (under or still); convoy running for hardpan about 2 hours north.",
       "status": "ACTIVE"
     },
     {
@@ -5551,8 +5551,8 @@
   ],
   "worldTime": {
     "day": 148,
-    "time": "Morning",
-    "detail": "Desert convoy under way; Nate on the lead barge with Ashe.",
+    "time": "Late morning",
+    "detail": "Convoy running north for hardpan (about 2 hours); Ashe on the third barge stern.",
     "dayLabel": "148 days in this world"
   },
   "abilityMeta": {
