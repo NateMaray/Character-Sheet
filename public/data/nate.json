@@ -3991,7 +3991,7 @@
       }
     ]
   },
-  "rev": "2026-11-23-aether-848",
+  "rev": "2026-11-23-aether-849",
   "gear": {
     "doll": [
       [
@@ -4970,7 +4970,7 @@
     }
   ],
   "identity": {
-    "asOf": "Dawn, day 148 in this world, desert convoy (third barge, reporting to the lead barge).",
+    "asOf": "Morning, day 148 in this world, desert convoy (lead barge, with Corvan Ashe).",
     "name": "Nate Maray",
     "rank": "Iron rank",
     "slots": [
@@ -4998,7 +4998,7 @@
     "kicker": "AETHER SYSTEM · OUTWORLDER",
     "essenceLine": "4 of 4 essences"
   },
-  "location": "On the third Magic Society barge of the desert convoy at dawn on day 148, about to report to Corvan Ashe on the lead barge.",
+  "location": "At the bow of the desert convoy's lead barge with Corvan Ashe, early morning on day 148, a fresh ridge in the sand about 400 ft east.",
   "missions": [
     {
       "kind": "SYSTEM",
@@ -5545,8 +5545,8 @@
   ],
   "worldTime": {
     "day": 148,
-    "time": "Dawn",
-    "detail": "Desert convoy, after the nomad raid night; prisoners released.",
+    "time": "Morning",
+    "detail": "Desert convoy under way; Nate on the lead barge with Ashe.",
     "dayLabel": "148 days in this world"
   },
   "abilityMeta": {
