@@ -3991,7 +3991,7 @@
       }
     ]
   },
-  "rev": "2026-11-23-aether-849",
+  "rev": "2026-11-23-aether-851",
   "gear": {
     "doll": [
       [
@@ -5004,6 +5004,12 @@
       "kind": "SYSTEM",
       "name": "Dry Wells",
       "detail": "Landed late afternoon day 144 in the big suite at Sailor's Watch when Nate told Rufus he would take his place on Danielle Geller's iron roster. Nate is in the iron contingent; the expedition assembles in front of the Adventure Society administration building, departs at first light on day 146 (Society notice posts day 145). Main: march north with the expedition 1/1 (expedition departed at sunrise, day 146); enter the desert astral space 0/1; learn why the desert's water is failing 0/1. Optional: put what Nate saw in the eastern delta tunnel in front of Danielle Geller 0/1. Bonus: come home with every member of Nate's assigned iron team (Team Kessler: Owen Kessler, Tamsin Varrow, Pell Corrin, Idris Quell, Sabeline Torvo) alive 0/1. Hidden: ??? Rewards: 400 iron spirit coins, 2 Water Quintessence, 1 Earth Quintessence, 1 iron-rank equipment piece (main); 1 Wind Quintessence (optional); 1 Awakening Stone (bonus); hidden reward unknown.",
+      "status": "ACTIVE"
+    },
+    {
+      "kind": "SYSTEM",
+      "name": "Call the Gap",
+      "detail": "Landed morning day 148 at the lead barge's bow when Corvan Ashe left Nate to call the under-sand hunter's distance to the barge master (it was keeping pace about 1,200 ft back and lining up behind the third barge). Accepted by Nate. Main: keep calling the hunter's distance to the barge master until it breaks off or the convoy is clear 0/1. Optional: warn before it closes under 300 ft 0/1. Bonus: no one on the third barge is taken 0/1. Rewards: 50 iron spirit coins, 1 Earth Quintessence (main); 1 Water Quintessence (optional); 1 Wind Quintessence (bonus).",
       "status": "ACTIVE"
     },
     {
