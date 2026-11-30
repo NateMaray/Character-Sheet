@@ -903,6 +903,18 @@
         {
           "x": 402,
           "y": 388
+        },
+        {
+          "x": 372,
+          "y": 378
+        },
+        {
+          "x": 360,
+          "y": 300
+        },
+        {
+          "x": 356,
+          "y": 270
         }
       ],
       "labels": [
@@ -1205,11 +1217,29 @@
           "dy": -8,
           "name": "Greenstone: the Island (park district)",
           "anchor": "end",
+          "current": false
+        },
+        {
+          "x": 360,
+          "y": 300,
+          "dx": -10,
+          "dy": 4,
+          "name": "First desert relay station",
+          "anchor": "end",
+          "current": false
+        },
+        {
+          "x": 356,
+          "y": 270,
+          "dx": -10,
+          "dy": -6,
+          "name": "Sand barge, north over the dead sands",
+          "anchor": "end",
           "current": true
         }
       ],
       "region": "M453.7,553.7 L429.3,534.2 L409.8,539.1 L392.7,512.2 L378.0,424.4 L382.9,380.5 L324.4,253.7 L326.8,231.7 L356.1,226.9 L375.6,241.5 L468.3,241.5 L519.5,258.6 L519.5,351.3 L495.1,370.8 L485.4,536.6 L453.7,553.7 Z",
-      "caption": "The coastline and Greenstone region follow the world map of Pallimustus. The dashed line is the route you've travelled. Only places you've been are revealed; everything else is fogged. River stops are a Star Chart sketch, not to scale. Field assessment stops in the delta are a sketch, not to scale.",
+      "caption": "The coastline and Greenstone region follow the world map of Pallimustus. The dashed line is the route you've travelled. Only places you've been are revealed; everything else is fogged. River stops are a Star Chart sketch, not to scale. Field assessment stops in the delta are a sketch, not to scale. The desert march and relay station are a sketch, not to scale.",
       "viewBox": [
         1000,
         1044
@@ -1563,6 +1593,18 @@
         "seen": "Picnic in the Island's park district, around midday day 115, after walking over from the Magic Society with Clive.",
         "place": "The Island's park district",
         "region": "Greenstone",
+        "current": false
+      },
+      {
+        "seen": "Walled stop with stables and a stone bunkhouse; Nate killed the steam-breathing stables monster there, dusk day 146, and slept the night.",
+        "place": "First desert relay station",
+        "region": "The desert",
+        "current": false
+      },
+      {
+        "seen": "Boarded at dawn day 147 with Team Kessler; heading north across the dead sands.",
+        "place": "Third Magic Society sand barge (stern deck)",
+        "region": "The desert",
         "current": true
       }
     ],
@@ -3949,7 +3991,7 @@
       }
     ]
   },
-  "rev": "2026-11-23-aether-809",
+  "rev": "2026-11-23-aether-820",
   "gear": {
     "doll": [
       [
@@ -4067,9 +4109,9 @@
         "slot": ""
       },
       {
-        "qty": 12,
+        "qty": 13,
         "name": "Earth Quintessence",
-        "note": "Iron rank, common. 4 prior + 1 from Something in the Cellar reward + 1 looted from the 7-foot Rat Gorger (midday day 107). +1 from Something in the Reeds bonus (mid-afternoon day 109). +1 Drum in the Tall Grass reward (day 109). +1 Bigger Fish bonus (mid-afternoon day 109). +1 looted from the high-iron thorny-tongue frog, north channel (afternoon day 109). +1 Up the Cut bonus (sunset day 109). +1 Loose in the Stables reward (dusk day 146).",
+        "note": "Iron rank, common. 4 prior + 1 from Something in the Cellar reward + 1 looted from the 7-foot Rat Gorger (midday day 107). +1 from Something in the Reeds bonus (mid-afternoon day 109). +1 Drum in the Tall Grass reward (day 109). +1 Bigger Fish bonus (mid-afternoon day 109). +1 looted from the high-iron thorny-tongue frog, north channel (afternoon day 109). +1 Up the Cut bonus (sunset day 109). +1 Loose in the Stables reward (dusk day 146). +1 Hold the Stern reward (late afternoon day 147).",
         "slot": ""
       },
       {
@@ -4097,9 +4139,9 @@
         "slot": ""
       },
       {
-        "qty": 2,
+        "qty": 3,
         "name": "Wind Quintessence",
-        "note": "Iron rank, common. Crafting material: magic condensed into the essence of wind; a component for ritual magic, alchemy, and forging. Reward from Rearranged Furniture, morning day 104. +1 A Quiet House optional (day 144).",
+        "note": "Iron rank, common. Crafting material: magic condensed into the essence of wind; a component for ritual magic, alchemy, and forging. Reward from Rearranged Furniture, morning day 104. +1 A Quiet House optional (day 144). +1 Hold the Stern bonus (late afternoon day 147).",
         "slot": ""
       },
       {
@@ -4178,12 +4220,6 @@
         "qty": 1,
         "name": "Fire Quintessence",
         "note": "Iron rank, common. Crafting material: magic condensed into the essence of fire. Looted from the many-legged steam-breathing desert monster, relay station east gap (dusk day 146).",
-        "slot": ""
-      },
-      {
-        "qty": 1,
-        "name": "Invictus",
-        "note": "Iron rank, rare war hammer forged with Gary. Charged (extra lightning on hit) and Return (comes back when thrown; free). Comet Strike works through it. Stowed after the stables kill, dusk day 146.",
         "slot": ""
       }
     ],
@@ -4301,11 +4337,11 @@
         "empty": "empty"
       },
       {
-        "qty": "",
-        "name": "",
-        "note": "",
+        "qty": 1,
+        "name": "Invictus",
+        "note": "Drawn from Pocket Space against the stampeding herd on the sand barge, late afternoon day 147.",
         "slot": "Main hand",
-        "empty": "empty"
+        "empty": "none"
       },
       {
         "qty": 1,
@@ -4758,9 +4794,9 @@
       }
     ]
   },
-  "next": "Seven knows Nate is an outworlder. Promise: come back, tell her about Earth over a dinner on her account, and she'll tell him her real name. Dry Wells: underway with Team Kessler (Kessler, Tamsin, Pell, Idris Quell, Sabeline Torvo); report the delta tunnel to Danielle Geller. Gave both awakening stones to Pell; Varrow house ritualist absorbs them fourth bell today, Varrow townhouse, Linden Row. Log any ability change in Jason's shared notebook. Hunter's Road III at 43/50. Rufus wants a private talk. Vance's book still to return (keep up aura-holding). Tobin and the watchers. Show Hollis the Turning Millstone; decide on Lightning Essence auction or buyout. Old City: wait for Arella. Rufus: don't fill awakening-stone slots yet; Farrah about to explain the opportunity.",
+  "next": "Seven knows Nate is an outworlder. Promise: come back, tell her about Earth over a dinner on her account, and she'll tell him her real name. Dry Wells: underway with Team Kessler (Kessler, Tamsin, Pell, Idris Quell, Sabeline Torvo); report the delta tunnel to Danielle Geller. Gave both awakening stones to Pell; Varrow house ritualist absorbs them fourth bell today, Varrow townhouse, Linden Row. Log any ability change in Jason's shared notebook. Hunter's Road III at 44/50. Rufus wants a private talk. Vance's book still to return (keep up aura-holding). Tobin and the watchers. Show Hollis the Turning Millstone; decide on Lightning Essence auction or buyout. Old City: wait for Arella. Rufus: don't fill awakening-stone slots yet; Farrah about to explain the opportunity.",
   "about": "Nate Maray's campaign sheet. Edit this file after each scene and set rev to a new string. Equip, loadouts, and pinned tabs stay on the phone. See DATA_SCHEMA.md.",
-  "coins": "1 silver · 3820 iron · 330 lesser",
+  "coins": "1 silver · 3895 iron · 330 lesser",
   "racial": [
     {
       "name": "Relentless Momentum",
@@ -4851,14 +4887,14 @@
     },
     {
       "pct": 100,
-      "note": "Full after a night's sleep. Momentum 0. Relay station, before dawn day 147.",
+      "note": "Recovered naturally from 92% after the stern fight. Momentum 0. Sand barge, dusk day 147.",
       "tone": "mana",
       "label": "MANA",
       "value": 100
     },
     {
       "pct": 100,
-      "note": "Full after a night's sleep. Relay station, before dawn day 147.",
+      "note": "Recovered naturally after the stern fight. Sand barge, dusk day 147.",
       "tone": "stamina",
       "label": "STAMINA",
       "value": 100
@@ -4933,7 +4969,7 @@
     }
   ],
   "identity": {
-    "asOf": "Dawn, day 147 in this world, boarding the third Magic Society sand barge",
+    "asOf": "Dusk, day 147 in this world, aboard the third Magic Society sand barge",
     "name": "Nate Maray",
     "rank": "Iron rank",
     "slots": [
@@ -4961,13 +4997,19 @@
     "kicker": "AETHER SYSTEM · OUTWORLDER",
     "essenceLine": "4 of 4 essences"
   },
-  "location": "At the stern boarding plank of the third Magic Society sand barge, about to board the stern deck with Team Kessler, at dawn on day 147.",
+  "location": "On the stern deck of the third Magic Society sand barge heading north, Invictus in hand, as deckhands lash the broken rail and lanterns are lit at dusk on day 147.",
   "missions": [
     {
       "kind": "SYSTEM",
       "name": "Dry Wells",
       "detail": "Landed late afternoon day 144 in the big suite at Sailor's Watch when Nate told Rufus he would take his place on Danielle Geller's iron roster. Nate is in the iron contingent; the expedition assembles in front of the Adventure Society administration building, departs at first light on day 146 (Society notice posts day 145). Main: march north with the expedition 1/1 (expedition departed at sunrise, day 146); enter the desert astral space 0/1; learn why the desert's water is failing 0/1. Optional: put what Nate saw in the eastern delta tunnel in front of Danielle Geller 0/1. Bonus: come home with every member of Nate's assigned iron team (Team Kessler: Owen Kessler, Tamsin Varrow, Pell Corrin, Idris Quell, Sabeline Torvo) alive 0/1. Hidden: ??? Rewards: 400 iron spirit coins, 2 Water Quintessence, 1 Earth Quintessence, 1 iron-rank equipment piece (main); 1 Wind Quintessence (optional); 1 Awakening Stone (bonus); hidden reward unknown.",
       "status": "ACTIVE"
+    },
+    {
+      "kind": "SYSTEM",
+      "name": "Hold the Stern",
+      "detail": "Landed late afternoon day 147 aboard the third Magic Society sand barge when Kessler posted Nate at the port rail against a stampeding desert herd. Main: keep the stern deck clear until the herd has passed 1/1. Bonus: no one on the stern deck goes over the rail 1/1 (Nate pulled Pell back; Sabeline held the rail). Completed late afternoon day 147 after Corvan Ashe drove off the under-sand creature. Paid: 50 iron spirit coins, 1 Earth Quintessence, bonus 1 Wind Quintessence, plus 25 unlisted iron spirit coins.",
+      "status": "COMPLETE"
     },
     {
       "kind": "SYSTEM",
@@ -5496,8 +5538,8 @@
   ],
   "worldTime": {
     "day": 147,
-    "time": "Dawn",
-    "detail": "Boarding the third Magic Society sand barge's stern deck with Team Kessler; the Society archivist is watching from the bow.",
+    "time": "Dusk",
+    "detail": "Aboard the third Magic Society sand barge heading north; the herd has passed and the under-sand creature was driven off.",
     "dayLabel": "147 days in this world"
   },
   "abilityMeta": {
