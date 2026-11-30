@@ -3991,7 +3991,7 @@
       }
     ]
   },
-  "rev": "2026-11-23-aether-874",
+  "rev": "2026-11-23-aether-885",
   "gear": {
     "doll": [
       [
@@ -4017,9 +4017,9 @@
         "note": "Transcendent, legendary. Points upstream toward the Mistrun source aperture. Keep hidden."
       },
       {
-        "qty": "x1",
+        "qty": "x2",
         "name": "Waterskins",
-        "note": "Full. One full waterskin given to Kessler for the prisoners (first light), past midnight day 147."
+        "note": "Full. One full waterskin given to Kessler for the prisoners (first light), past midnight day 147. +1 full waterskin given by the young crewman Nate pulled from the hunter's mouth (around noon day 148)."
       },
       {
         "qty": "",
@@ -4239,6 +4239,12 @@
         "name": "Under-sand hunter fangs",
         "note": "Bronze-rank crafting material: forearm-length fangs, still razor-edged; weapon or tool work. Looted from the bronze-rank under-sand hunter beside the second barge, late morning day 148 (Ashe's terms: half of the haul to the lead barge master for runner repairs).",
         "slot": ""
+      },
+      {
+        "qty": 1,
+        "name": "Invictus",
+        "note": "Stowed after the under-sand hunter fight, noon day 148.",
+        "slot": ""
       }
     ],
     "outfits": [
@@ -4355,11 +4361,11 @@
         "empty": "empty"
       },
       {
-        "qty": 1,
-        "name": "Invictus",
-        "note": "Drawn from Pocket Space against the stampeding herd on the sand barge, late afternoon day 147.",
+        "qty": "",
+        "name": "",
+        "note": "",
         "slot": "Main hand",
-        "empty": "none"
+        "empty": "empty"
       },
       {
         "qty": 1,
@@ -4813,7 +4819,7 @@
       }
     ]
   },
-  "next": "Seven knows Nate is an outworlder. Promise: come back, tell her about Earth over a dinner on her account, and she'll tell him her real name. Raid aftermath: prisoners released at dawn with the water and sandals; dead raider and curved blade unlooted. The Reader (robed sand-caster, likely silver+) knows Nate's name and paid the raiders to make him fight and watch. Dry Wells: underway with Team Kessler (Kessler, Tamsin, Pell, Idris Quell, Sabeline Torvo); report the delta tunnel to Danielle Geller. Gave both awakening stones to Pell; Varrow house ritualist absorbs them fourth bell today, Varrow townhouse, Linden Row. Log any ability change in Jason's shared notebook. Hunter's Road III at 44/50. Rufus wants a private talk. Vance's book still to return (keep up aura-holding). Tobin and the watchers. Show Hollis the Turning Millstone; decide on Lightning Essence auction or buyout. Old City: wait for Arella. Rufus: don't fill awakening-stone slots yet; Farrah about to explain the opportunity.\nBronze-rank hunter dead beside the second barge (looted; Nate gave lead barge master Gerrit all 4 hide plates and 8 bronze for repairs; convoy moves for hardpan in half an hour; Ashe noticed the body vanish at Nate's touch: 'I'm not asking. Yet.'). Convoy still ~2 h from hardpan; no lightning on the ground today. Ashe's terms: Nate now rides the lead barge with Ashe (still on Kessler's team, sent back when needed); no starlight after dark unless Ashe asks.",
+  "next": "Seven knows Nate is an outworlder. Promise: come back, tell her about Earth over a dinner on her account, and she'll tell him her real name. Raid aftermath: prisoners released at dawn with the water and sandals; dead raider and curved blade unlooted. The Reader (robed sand-caster, likely silver+) knows Nate's name and paid the raiders to make him fight and watch. Dry Wells: underway with Team Kessler (Kessler, Tamsin, Pell, Idris Quell, Sabeline Torvo); report the delta tunnel to Danielle Geller. Gave both awakening stones to Pell; Varrow house ritualist absorbs them fourth bell today, Varrow townhouse, Linden Row. Log any ability change in Jason's shared notebook. Hunter's Road III at 44/50. Rufus wants a private talk. Vance's book still to return (keep up aura-holding). Tobin and the watchers. Show Hollis the Turning Millstone; decide on Lightning Essence auction or buyout. Old City: wait for Arella. Rufus: don't fill awakening-stone slots yet; Farrah about to explain the opportunity.\nBronze-rank hunter dead beside the second barge (looted; Nate gave lead barge master Gerrit all 4 hide plates and 8 bronze for repairs; Mallow's Cup well (water at 40 ft two seasons back per Kessler) is dry, deep, breathing cold air, something clicking below; convoy camps here tonight, pushes on at dawn; Kessler forbade going down; Ashe offers a dawn descent on a proper rope, him at the top (not yet accepted); Starward Gaze: old waterline at 40 ft, masonry broken off at 70 ft, raw rock shaft with fresh parallel claw-like scores below, dark past 100 ft, something pale moved; Ashe's light-stone showed a dry rock floor at ~200 ft opening into a wide chamber, a pale many-jointed thing withdrew and covered the stone; Ashe ordered a double watch and the barge ring set around the well; Nate agreed to the dawn descent (mission Mallow's Cup); Ashe's terms: lightning off unless cornered, rope not scarf, two pulls means come up, don't touch anything pale or sleeping; on second watch with Ashe now, rope swaying with no wind (something rising?); Ashe noticed the body vanish at Nate's touch: 'I'm not asking. Yet.'). Convoy still ~2 h from hardpan; no lightning on the ground today. Ashe's terms: Nate now rides the lead barge with Ashe (still on Kessler's team, sent back when needed); no starlight after dark unless Ashe asks.",
   "about": "Nate Maray's campaign sheet. Edit this file after each scene and set rev to a new string. Equip, loadouts, and pinned tabs stay on the phone. See DATA_SCHEMA.md.",
   "coins": "1 silver · 4085 iron · 330 lesser",
   "racial": [
@@ -4905,18 +4911,18 @@
       "value": "100%"
     },
     {
-      "pct": 56,
-      "note": "Recovering naturally after the hunter fight. Momentum 0.",
+      "pct": 100,
+      "note": "Full after sleeping until second watch. Momentum 0.",
       "tone": "mana",
       "label": "MANA",
-      "value": "56%"
+      "value": "100%"
     },
     {
-      "pct": 95,
-      "note": "Recovering after the hunter fight.",
+      "pct": 100,
+      "note": "Rested and fed (Ashe's flatbread), early afternoon day 148.",
       "tone": "stamina",
       "label": "STAMINA",
-      "value": "95%"
+      "value": "100%"
     }
   ],
   "profile": [
@@ -4988,7 +4994,7 @@
     }
   ],
   "identity": {
-    "asOf": "Noon, day 148 in this world, desert convoy (halted beside the lead barge).",
+    "asOf": "Past midnight, day 148 in this world, desert convoy (second watch at Mallow's Cup well).",
     "name": "Nate Maray",
     "rank": "Iron rank",
     "slots": [
@@ -5016,12 +5022,18 @@
     "kicker": "AETHER SYSTEM · OUTWORLDER",
     "essenceLine": "4 of 4 essences"
   },
-  "location": "Beside the second barge near noon on day 148 while Gerrit bolts hunter plates onto the lead barge, Ashe on the rail watching the dunes.",
+  "location": "On second watch a few steps from the lip of Mallow's Cup well past midnight on day 148, Ashe opposite with his spear, the frayed rope swaying in the windless air.",
   "missions": [
     {
       "kind": "SYSTEM",
       "name": "Dry Wells",
       "detail": "Landed late afternoon day 144 in the big suite at Sailor's Watch when Nate told Rufus he would take his place on Danielle Geller's iron roster. Nate is in the iron contingent; the expedition assembles in front of the Adventure Society administration building, departs at first light on day 146 (Society notice posts day 145). Main: march north with the expedition 1/1 (expedition departed at sunrise, day 146); enter the desert astral space 0/1; learn why the desert's water is failing 0/1. Optional: put what Nate saw in the eastern delta tunnel in front of Danielle Geller 0/1. Bonus: come home with every member of Nate's assigned iron team (Team Kessler: Owen Kessler, Tamsin Varrow, Pell Corrin, Idris Quell, Sabeline Torvo) alive 0/1. Hidden: ??? Rewards: 400 iron spirit coins, 2 Water Quintessence, 1 Earth Quintessence, 1 iron-rank equipment piece (main); 1 Wind Quintessence (optional); 1 Awakening Stone (bonus); hidden reward unknown.",
+      "status": "ACTIVE"
+    },
+    {
+      "kind": "SYSTEM",
+      "name": "Mallow's Cup",
+      "detail": "Landed late afternoon day 148 at Mallow's Cup on the hardpan when Nate told Ashe he would go down the dead well at dawn; Nate accepted it at nightfall. Main: descend the well at dawn on Ashe's rope 0/1; find out what lives in the chamber at the bottom 0/1; return to the surface and give Ashe a report for the Society 0/1. Optional: bring up proof of what is down there 0/1. Bonus: come up the moment Ashe pulls the rope 0/1. Hidden: ??? Rewards: 120 iron spirit coins, 1 Earth Quintessence, Delver's Lightstone (iron-rank light stone that can't be smothered) (main); 1 Water Quintessence (optional); Spidersilk Climbing Rope, 200 ft, iron rank (bonus); hidden reward unknown.",
       "status": "ACTIVE"
     },
     {
@@ -5575,8 +5587,8 @@
   ],
   "worldTime": {
     "day": 148,
-    "time": "Noon",
-    "detail": "Desert convoy halted beside the lead barge while hunter plates are bolted on; hardpan faintly visible to the north.",
+    "time": "Past midnight",
+    "detail": "Second watch at Mallow's Cup with Ashe; still air, the well rope swaying on its own.",
     "dayLabel": "148 days in this world"
   },
   "abilityMeta": {
