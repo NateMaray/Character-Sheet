@@ -3991,7 +3991,7 @@
       }
     ]
   },
-  "rev": "2026-11-23-aether-864",
+  "rev": "2026-11-23-aether-874",
   "gear": {
     "doll": [
       [
@@ -4109,9 +4109,9 @@
         "slot": ""
       },
       {
-        "qty": 13,
+        "qty": 14,
         "name": "Earth Quintessence",
-        "note": "Iron rank, common. 4 prior + 1 from Something in the Cellar reward + 1 looted from the 7-foot Rat Gorger (midday day 107). +1 from Something in the Reeds bonus (mid-afternoon day 109). +1 Drum in the Tall Grass reward (day 109). +1 Bigger Fish bonus (mid-afternoon day 109). +1 looted from the high-iron thorny-tongue frog, north channel (afternoon day 109). +1 Up the Cut bonus (sunset day 109). +1 Loose in the Stables reward (dusk day 146). +1 Hold the Stern reward (late afternoon day 147).",
+        "note": "Iron rank, common. 4 prior + 1 from Something in the Cellar reward + 1 looted from the 7-foot Rat Gorger (midday day 107). +1 from Something in the Reeds bonus (mid-afternoon day 109). +1 Drum in the Tall Grass reward (day 109). +1 Bigger Fish bonus (mid-afternoon day 109). +1 looted from the high-iron thorny-tongue frog, north channel (afternoon day 109). +1 Up the Cut bonus (sunset day 109). +1 Loose in the Stables reward (dusk day 146). +1 Hold the Stern reward (late afternoon day 147). +1 Call the Gap main (late morning day 148).",
         "slot": ""
       },
       {
@@ -4121,9 +4121,9 @@
         "slot": ""
       },
       {
-        "qty": 21,
+        "qty": 22,
         "name": "Water Quintessence",
-        "note": "Iron rank, common. Crafting material; also recharges the Desert-Walker's Cooling Band. 1 Odile's (day 94), 1 Cooling Band (day 105), 4 looted on day 106 (Bull Marsh Snatcher, 2 Whip-Fin Eels, Alpha Mangrove Snatcher), 1 from Mud and Teeth bonus (day 106). +1 from Under the Overhangs reward (mid-morning day 108). +1 from Something in the Reeds reward (mid-afternoon day 109). +1 looted from the thorny-tongue frog (mid-afternoon day 109). +1 Drum in the Tall Grass bonus (day 109). +2 Bigger Fish reward (mid-afternoon day 109). +2 looted from the huge thorny-tongue frog (day 109). +1 each looted from the Star-Marked low-iron and high-iron thorny-tongue frogs, north channel (afternoon day 109). +2 Up the Cut reward (sunset day 109). +1 What the Marsh Kept reward (early afternoon day 114). +1 Sixteen Signatures reward (day 143).",
+        "note": "Iron rank, common. Crafting material; also recharges the Desert-Walker's Cooling Band. 1 Odile's (day 94), 1 Cooling Band (day 105), 4 looted on day 106 (Bull Marsh Snatcher, 2 Whip-Fin Eels, Alpha Mangrove Snatcher), 1 from Mud and Teeth bonus (day 106). +1 from Under the Overhangs reward (mid-morning day 108). +1 from Something in the Reeds reward (mid-afternoon day 109). +1 looted from the thorny-tongue frog (mid-afternoon day 109). +1 Drum in the Tall Grass bonus (day 109). +2 Bigger Fish reward (mid-afternoon day 109). +2 looted from the huge thorny-tongue frog (day 109). +1 each looted from the Star-Marked low-iron and high-iron thorny-tongue frogs, north channel (afternoon day 109). +2 Up the Cut reward (sunset day 109). +1 What the Marsh Kept reward (early afternoon day 114). +1 Sixteen Signatures reward (day 143). +1 Call the Gap optional (late morning day 148).",
         "slot": ""
       },
       {
@@ -4139,9 +4139,9 @@
         "slot": ""
       },
       {
-        "qty": 3,
+        "qty": 4,
         "name": "Wind Quintessence",
-        "note": "Iron rank, common. Crafting material: magic condensed into the essence of wind; a component for ritual magic, alchemy, and forging. Reward from Rearranged Furniture, morning day 104. +1 A Quiet House optional (day 144). +1 Hold the Stern bonus (late afternoon day 147).",
+        "note": "Iron rank, common. Crafting material: magic condensed into the essence of wind; a component for ritual magic, alchemy, and forging. Reward from Rearranged Furniture, morning day 104. +1 A Quiet House optional (day 144). +1 Hold the Stern bonus (late afternoon day 147). +1 Call the Gap bonus (late morning day 148).",
         "slot": ""
       },
       {
@@ -4226,6 +4226,18 @@
         "qty": 1,
         "name": "Dark Quintessence",
         "note": "Iron rank, common. Crafting material: magic condensed into the essence of darkness. Eyes in the Dark reward (past midnight day 147).",
+        "slot": ""
+      },
+      {
+        "qty": 2,
+        "name": "Earth Quintessence (bronze rank)",
+        "note": "Bronze rank, common. Crafting material. Looted from the bronze-rank under-sand hunter beside the second barge, late morning day 148 (Ashe's terms: half of the haul to the lead barge master for runner repairs).",
+        "slot": ""
+      },
+      {
+        "qty": 2,
+        "name": "Under-sand hunter fangs",
+        "note": "Bronze-rank crafting material: forearm-length fangs, still razor-edged; weapon or tool work. Looted from the bronze-rank under-sand hunter beside the second barge, late morning day 148 (Ashe's terms: half of the haul to the lead barge master for runner repairs).",
         "slot": ""
       }
     ],
@@ -4801,9 +4813,9 @@
       }
     ]
   },
-  "next": "Seven knows Nate is an outworlder. Promise: come back, tell her about Earth over a dinner on her account, and she'll tell him her real name. Raid aftermath: prisoners released at dawn with the water and sandals; dead raider and curved blade unlooted. The Reader (robed sand-caster, likely silver+) knows Nate's name and paid the raiders to make him fight and watch. Dry Wells: underway with Team Kessler (Kessler, Tamsin, Pell, Idris Quell, Sabeline Torvo); report the delta tunnel to Danielle Geller. Gave both awakening stones to Pell; Varrow house ritualist absorbs them fourth bell today, Varrow townhouse, Linden Row. Log any ability change in Jason's shared notebook. Hunter's Road III at 44/50. Rufus wants a private talk. Vance's book still to return (keep up aura-holding). Tobin and the watchers. Show Hollis the Turning Millstone; decide on Lightning Essence auction or buyout. Old City: wait for Arella. Rufus: don't fill awakening-stone slots yet; Farrah about to explain the opportunity.\nCall the Gap: keep calling distance until the convoy reaches hardpan (~2 h north); no lightning on the ground today. Ashe's terms: Nate now rides the lead barge with Ashe (still on Kessler's team, sent back when needed); no starlight after dark unless Ashe asks.",
+  "next": "Seven knows Nate is an outworlder. Promise: come back, tell her about Earth over a dinner on her account, and she'll tell him her real name. Raid aftermath: prisoners released at dawn with the water and sandals; dead raider and curved blade unlooted. The Reader (robed sand-caster, likely silver+) knows Nate's name and paid the raiders to make him fight and watch. Dry Wells: underway with Team Kessler (Kessler, Tamsin, Pell, Idris Quell, Sabeline Torvo); report the delta tunnel to Danielle Geller. Gave both awakening stones to Pell; Varrow house ritualist absorbs them fourth bell today, Varrow townhouse, Linden Row. Log any ability change in Jason's shared notebook. Hunter's Road III at 44/50. Rufus wants a private talk. Vance's book still to return (keep up aura-holding). Tobin and the watchers. Show Hollis the Turning Millstone; decide on Lightning Essence auction or buyout. Old City: wait for Arella. Rufus: don't fill awakening-stone slots yet; Farrah about to explain the opportunity.\nBronze-rank hunter dead beside the second barge (looted; Nate gave lead barge master Gerrit all 4 hide plates and 8 bronze for repairs; convoy moves for hardpan in half an hour; Ashe noticed the body vanish at Nate's touch: 'I'm not asking. Yet.'). Convoy still ~2 h from hardpan; no lightning on the ground today. Ashe's terms: Nate now rides the lead barge with Ashe (still on Kessler's team, sent back when needed); no starlight after dark unless Ashe asks.",
   "about": "Nate Maray's campaign sheet. Edit this file after each scene and set rev to a new string. Equip, loadouts, and pinned tabs stay on the phone. See DATA_SCHEMA.md.",
-  "coins": "1 silver · 4015 iron · 330 lesser",
+  "coins": "1 silver · 4085 iron · 330 lesser",
   "racial": [
     {
       "name": "Relentless Momentum",
@@ -4893,18 +4905,18 @@
       "value": "100%"
     },
     {
-      "pct": 65,
-      "note": "Decoy held about 20 s at the second barge's rail: Overcharge and Stormveil Shed still draining. Momentum 0.",
+      "pct": 56,
+      "note": "Recovering naturally after the hunter fight. Momentum 0.",
       "tone": "mana",
       "label": "MANA",
-      "value": "65%"
+      "value": "56%"
     },
     {
-      "pct": 96,
-      "note": "Overcharge drain (2% per 10 s) while holding the decoy.",
+      "pct": 95,
+      "note": "Recovering after the hunter fight.",
       "tone": "stamina",
       "label": "STAMINA",
-      "value": "96%"
+      "value": "95%"
     }
   ],
   "profile": [
@@ -4976,7 +4988,7 @@
     }
   ],
   "identity": {
-    "asOf": "Late morning, day 148 in this world, desert convoy (lead barge bow).",
+    "asOf": "Noon, day 148 in this world, desert convoy (halted beside the lead barge).",
     "name": "Nate Maray",
     "rank": "Iron rank",
     "slots": [
@@ -5004,7 +5016,7 @@
     "kicker": "AETHER SYSTEM · OUTWORLDER",
     "essenceLine": "4 of 4 essences"
   },
-  "location": "Lit up as a decoy at the second barge's far rail, late morning on day 148, as the hunter's ridge tears toward the hull beneath him with Ashe running its crest.",
+  "location": "Beside the second barge near noon on day 148 while Gerrit bolts hunter plates onto the lead barge, Ashe on the rail watching the dunes.",
   "missions": [
     {
       "kind": "SYSTEM",
@@ -5021,8 +5033,8 @@
     {
       "kind": "SYSTEM",
       "name": "Call the Gap",
-      "detail": "Landed morning day 148 at the lead barge's bow when Corvan Ashe left Nate to call the under-sand hunter's distance to the barge master (it was keeping pace about 1,200 ft back and lining up behind the third barge). Accepted by Nate. Main: keep calling the hunter's distance to the barge master until it breaks off or the convoy is clear 0/1. Optional: warn before it closes under 300 ft 1/1 (called at 300 ft). Bonus: no one on the third barge is taken 0/1. Rewards: 50 iron spirit coins, 1 Earth Quintessence (main); 1 Water Quintessence (optional); 1 Wind Quintessence (bonus). Progress (late morning day 148): hunter vanished, resurfaced and surged from 600 ft to 300 ft at the lead barge as the barge master turned hard starboard; Nate called it at 300 ft and closing. Warning went down the line; the hunter then dived and a sand funnel opened 80 ft ahead of the lead barge's bow. Ashe two barges back, coming.",
-      "status": "ACTIVE"
+      "detail": "Landed morning day 148 at the lead barge's bow when Corvan Ashe left Nate to call the under-sand hunter's distance to the barge master (it was keeping pace about 1,200 ft back and lining up behind the third barge). Accepted by Nate. Main: keep calling the hunter's distance to the barge master until it breaks off or the convoy is clear 1/1. Optional: warn before it closes under 300 ft 1/1 (called at 300 ft). Bonus: no one on the third barge is taken 1/1. Rewards: 50 iron spirit coins, 1 Earth Quintessence (main); 1 Water Quintessence (optional); 1 Wind Quintessence (bonus). Completed late morning day 148: Nate called it in to 300 ft, then the bronze-rank hunter was killed beside the second barge (Ashe's spear in its skull, Nate's thrown Comet Strike down its throat as the last hit). No one on the third barge taken. Paid: 50 iron + 20 unlisted iron, 1 Earth, 1 Water, 1 Wind Quintessence.",
+      "status": "COMPLETE"
     },
     {
       "kind": "SYSTEM",
@@ -5563,8 +5575,8 @@
   ],
   "worldTime": {
     "day": 148,
-    "time": "Late morning",
-    "detail": "Convoy running north for hardpan (about 2 hours); Ashe on the third barge stern.",
+    "time": "Noon",
+    "detail": "Desert convoy halted beside the lead barge while hunter plates are bolted on; hardpan faintly visible to the north.",
     "dayLabel": "148 days in this world"
   },
   "abilityMeta": {
