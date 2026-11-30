@@ -3949,7 +3949,7 @@
       }
     ]
   },
-  "rev": "2026-11-23-aether-796",
+  "rev": "2026-11-23-aether-809",
   "gear": {
     "doll": [
       [
@@ -4067,9 +4067,9 @@
         "slot": ""
       },
       {
-        "qty": 11,
+        "qty": 12,
         "name": "Earth Quintessence",
-        "note": "Iron rank, common. 4 prior + 1 from Something in the Cellar reward + 1 looted from the 7-foot Rat Gorger (midday day 107). +1 from Something in the Reeds bonus (mid-afternoon day 109). +1 Drum in the Tall Grass reward (day 109). +1 Bigger Fish bonus (mid-afternoon day 109). +1 looted from the high-iron thorny-tongue frog, north channel (afternoon day 109). +1 Up the Cut bonus (sunset day 109).",
+        "note": "Iron rank, common. 4 prior + 1 from Something in the Cellar reward + 1 looted from the 7-foot Rat Gorger (midday day 107). +1 from Something in the Reeds bonus (mid-afternoon day 109). +1 Drum in the Tall Grass reward (day 109). +1 Bigger Fish bonus (mid-afternoon day 109). +1 looted from the high-iron thorny-tongue frog, north channel (afternoon day 109). +1 Up the Cut bonus (sunset day 109). +1 Loose in the Stables reward (dusk day 146).",
         "slot": ""
       },
       {
@@ -4135,7 +4135,7 @@
       {
         "qty": 6,
         "name": "Enchanted chill-lined 1-gallon waterskin (filled)",
-        "note": "Bought at Harbour Quarter outfitter stall (day 107, 12 iron total); keeps water cool in desert heat.",
+        "note": "Bought at Harbour Quarter outfitter stall (day 107, 12 iron total); keeps water cool in desert heat. One opened and partly drunk at the relay bunkhouse, before dawn day 147 (5 full, 1 part-full).",
         "slot": ""
       },
       {
@@ -4145,9 +4145,9 @@
         "slot": ""
       },
       {
-        "qty": 24,
+        "qty": 22,
         "name": "Fish-and-onion skewers",
-        "note": "From Bette's stall on the harbour docks (dusk day 108). Stays hot in Pocket Space.",
+        "note": "From Bette's stall on the harbour docks (dusk day 108). Stays hot in Pocket Space. Two eaten at the relay bunkhouse, before dawn day 147.",
         "slot": ""
       },
       {
@@ -4160,6 +4160,30 @@
         "qty": 1,
         "name": "Tobin's card",
         "note": "Stiff cream paper printed only with an eye over an open book; no name or address. Show it to any Old City bookseller and ask for Tobin; bring something to trade. Given by Tobin at the Magic Society campus gates, afternoon day 110.",
+        "slot": ""
+      },
+      {
+        "qty": 1,
+        "name": "Monster Core (Iron)",
+        "note": "Iron rank. Looted from the many-legged steam-breathing desert monster, relay station east gap (dusk day 146).",
+        "slot": ""
+      },
+      {
+        "qty": 1,
+        "name": "Scalding Steam Gland",
+        "note": "Iron rank, uncommon crafting material. A fist-sized, leathery bladder still warm to the touch; it hisses faintly when squeezed. Alchemy and forging component for heat and steam. Looted from the many-legged steam-breathing desert monster, relay station east gap (dusk day 146).",
+        "slot": ""
+      },
+      {
+        "qty": 1,
+        "name": "Fire Quintessence",
+        "note": "Iron rank, common. Crafting material: magic condensed into the essence of fire. Looted from the many-legged steam-breathing desert monster, relay station east gap (dusk day 146).",
+        "slot": ""
+      },
+      {
+        "qty": 1,
+        "name": "Invictus",
+        "note": "Iron rank, rare war hammer forged with Gary. Charged (extra lightning on hit) and Return (comes back when thrown; free). Comet Strike works through it. Stowed after the stables kill, dusk day 146.",
         "slot": ""
       }
     ],
@@ -4250,11 +4274,12 @@
         "clothes": [
           {
             "name": "Socks",
+            "note": "Put back on before dawn day 147, relay bunkhouse.",
             "slot": "Shoes"
           },
           {
             "name": "Midnight-blue river-lizard hide boots",
-            "note": "Worn from midday day 145 (swapped from the Fenwalker Boots at the east tents).",
+            "note": "Worn from midday day 145; put back on before dawn day 147, relay bunkhouse.",
             "slot": "Shoes"
           },
           {
@@ -4265,11 +4290,6 @@
             "name": "Mirehide Wraps",
             "note": "Iron rank, uncommon equipment (hands). Hand wraps of dark, oiled marsh leather. Effect: reduces the damage the wearer's hands take from their own unarmed strikes. Effect: unarmed strikes inflict [Marsh Venom] (poison damage over time; stacks). What the Marsh Kept reward, early afternoon day 114. Worn from evening day 114. Wrapped tight over the fists, dawn day 146.",
             "slot": "Hands"
-          },
-          {
-            "name": "Stormveil",
-            "note": "Conjured storm-cloud scarf (ability, not a wardrobe item), dusk day 146; upkeep 1% mana per minute.",
-            "slot": "Neck"
           }
         ]
       },
@@ -4281,11 +4301,11 @@
         "empty": "empty"
       },
       {
-        "qty": 1,
-        "name": "Invictus",
-        "note": "Drawn from Pocket Space against the stables monster, dusk day 146.",
+        "qty": "",
+        "name": "",
+        "note": "",
         "slot": "Main hand",
-        "empty": "none"
+        "empty": "empty"
       },
       {
         "qty": 1,
@@ -4740,7 +4760,7 @@
   },
   "next": "Seven knows Nate is an outworlder. Promise: come back, tell her about Earth over a dinner on her account, and she'll tell him her real name. Dry Wells: underway with Team Kessler (Kessler, Tamsin, Pell, Idris Quell, Sabeline Torvo); report the delta tunnel to Danielle Geller. Gave both awakening stones to Pell; Varrow house ritualist absorbs them fourth bell today, Varrow townhouse, Linden Row. Log any ability change in Jason's shared notebook. Hunter's Road III at 43/50. Rufus wants a private talk. Vance's book still to return (keep up aura-holding). Tobin and the watchers. Show Hollis the Turning Millstone; decide on Lightning Essence auction or buyout. Old City: wait for Arella. Rufus: don't fill awakening-stone slots yet; Farrah about to explain the opportunity.",
   "about": "Nate Maray's campaign sheet. Edit this file after each scene and set rev to a new string. Equip, loadouts, and pinned tabs stay on the phone. See DATA_SCHEMA.md.",
-  "coins": "1 silver · 3745 iron · 330 lesser",
+  "coins": "1 silver · 3820 iron · 330 lesser",
   "racial": [
     {
       "name": "Relentless Momentum",
@@ -4823,25 +4843,25 @@
   },
   "vitals": [
     {
-      "pct": 95,
-      "note": "Shallow claw cut on the forearm through the coat sleeve (self-mending), relay station stables fight, dusk day 146.",
+      "pct": 100,
+      "note": "Full; scalded shins healed overnight. Relay station, before dawn day 147.",
       "tone": "health",
       "label": "HEALTH",
-      "value": 95
+      "value": 100
     },
     {
-      "pct": 89,
-      "note": "Stormveil (5%), Star Mark (2%), Arc Step (4%); Stormveil upkeep 1%/min running. Momentum 1. Dusk day 146.",
+      "pct": 100,
+      "note": "Full after a night's sleep. Momentum 0. Relay station, before dawn day 147.",
       "tone": "mana",
       "label": "MANA",
-      "value": 89
+      "value": 100
     },
     {
-      "pct": 97,
-      "note": "About 97%, relay station stables fight, dusk day 146.",
+      "pct": 100,
+      "note": "Full after a night's sleep. Relay station, before dawn day 147.",
       "tone": "stamina",
       "label": "STAMINA",
-      "value": 97
+      "value": 100
     }
   ],
   "profile": [
@@ -4913,7 +4933,7 @@
     }
   ],
   "identity": {
-    "asOf": "Dusk, day 146 in this world, the first desert relay station",
+    "asOf": "Dawn, day 147 in this world, boarding the third Magic Society sand barge",
     "name": "Nate Maray",
     "rank": "Iron rank",
     "slots": [
@@ -4941,13 +4961,19 @@
     "kicker": "AETHER SYSTEM · OUTWORLDER",
     "essenceLine": "4 of 4 essences"
   },
-  "location": "Posted on the gap between the relay station stables and the east wall at dusk on day 146, while an unknown monster loose among the heidels is being hemmed in.",
+  "location": "At the stern boarding plank of the third Magic Society sand barge, about to board the stern deck with Team Kessler, at dawn on day 147.",
   "missions": [
     {
       "kind": "SYSTEM",
       "name": "Dry Wells",
       "detail": "Landed late afternoon day 144 in the big suite at Sailor's Watch when Nate told Rufus he would take his place on Danielle Geller's iron roster. Nate is in the iron contingent; the expedition assembles in front of the Adventure Society administration building, departs at first light on day 146 (Society notice posts day 145). Main: march north with the expedition 1/1 (expedition departed at sunrise, day 146); enter the desert astral space 0/1; learn why the desert's water is failing 0/1. Optional: put what Nate saw in the eastern delta tunnel in front of Danielle Geller 0/1. Bonus: come home with every member of Nate's assigned iron team (Team Kessler: Owen Kessler, Tamsin Varrow, Pell Corrin, Idris Quell, Sabeline Torvo) alive 0/1. Hidden: ??? Rewards: 400 iron spirit coins, 2 Water Quintessence, 1 Earth Quintessence, 1 iron-rank equipment piece (main); 1 Wind Quintessence (optional); 1 Awakening Stone (bonus); hidden reward unknown.",
       "status": "ACTIVE"
+    },
+    {
+      "kind": "SYSTEM",
+      "name": "Loose in the Stables",
+      "detail": "Landed dusk day 146 at the first desert relay station when Nate took Kessler's post on the east gap against a monster loose among the heidels. Main: stop the creature before it reaches the open desert 1/1 (killed solo with Invictus, Gatling Hammer and a thrown Comet Strike, dusk day 146; MAIN COMPLETE, rewards auto-deposited). MISSION COMPLETE. Rewards: 60 iron spirit coins, 1 Earth Quintessence; plus 15 iron unlisted.",
+      "status": "COMPLETE"
     },
     {
       "kind": "SYSTEM",
@@ -5060,7 +5086,7 @@
     {
       "kind": "SYSTEM",
       "name": "Hunter's Road III",
-      "detail": "Landed day 109 afternoon at the haze dip up the north channel. Objective: slay one-star monsters 43/50 (3–43: one-star kills across 16 iron contracts in the delta villages, river villages and desert edge, days 116–143; 1: Star-Marked low-iron thorny-tongue frog, Invictus smash after Arc Step; 2: high-iron thorny-tongue frog, Starfall Feast on 4 Comet Burn). Rewards on completion: 500 iron spirit coins, 1 Lightning Quintessence, 1 Water Quintessence, 1 Earth Quintessence, 1 Awakening Stone, and an iron-rank equipment item.",
+      "detail": "Landed day 109 afternoon at the haze dip up the north channel. Objective: slay one-star monsters 44/50 (44: iron-rank many-legged steam-breathing desert creature loose in the relay station heidel stables, Gatling Hammer then thrown Comet Strike, dusk day 146; 3–43: one-star kills across 16 iron contracts in the delta villages, river villages and desert edge, days 116–143; 1: Star-Marked low-iron thorny-tongue frog, Invictus smash after Arc Step; 2: high-iron thorny-tongue frog, Starfall Feast on 4 Comet Burn). Rewards on completion: 500 iron spirit coins, 1 Lightning Quintessence, 1 Water Quintessence, 1 Earth Quintessence, 1 Awakening Stone, and an iron-rank equipment item.",
       "status": "ACTIVE"
     },
     {
@@ -5469,10 +5495,10 @@
     }
   ],
   "worldTime": {
-    "day": 146,
-    "time": "Dusk",
-    "detail": "At the first desert relay station, an unknown monster has got into the stables; Team Kessler is containing it.",
-    "dayLabel": "146 days in this world"
+    "day": 147,
+    "time": "Dawn",
+    "detail": "Boarding the third Magic Society sand barge's stern deck with Team Kessler; the Society archivist is watching from the bow.",
+    "dayLabel": "147 days in this world"
   },
   "abilityMeta": {
     "slotsLabel": "LIGHTNING 4/5 · STAR 4/5 · WIND 4/5 · COMET 4/5 AWAKENED",
