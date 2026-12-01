@@ -3991,7 +3991,7 @@
       }
     ]
   },
-  "rev": "2026-11-23-aether-961",
+  "rev": "2026-11-23-aether-971",
   "gear": {
     "doll": [
       [
@@ -4061,15 +4061,15 @@
         "slot": ""
       },
       {
-        "qty": 20,
+        "qty": 21,
         "name": "Earth Quintessence",
-        "note": "Iron rank, common. 4 prior + 1 from Something in the Cellar reward + 1 looted from the 7-foot Rat Gorger (midday day 107). +1 from Something in the Reeds bonus (mid-afternoon day 109). +1 Drum in the Tall Grass reward (day 109). +1 Bigger Fish bonus (mid-afternoon day 109). +1 looted from the high-iron thorny-tongue frog, north channel (afternoon day 109). +1 Up the Cut bonus (sunset day 109). +1 Loose in the Stables reward (dusk day 146). +1 Hold the Stern reward (late afternoon day 147). +1 Call the Gap main (late morning day 148). +1 Mallow's Cup main (early morning day 149). +1 Hold the Well optional (early morning day 149).",
+        "note": "Iron rank, common. 4 prior + 1 from Something in the Cellar reward + 1 looted from the 7-foot Rat Gorger (midday day 107). +1 from Something in the Reeds bonus (mid-afternoon day 109). +1 Drum in the Tall Grass reward (day 109). +1 Bigger Fish bonus (mid-afternoon day 109). +1 looted from the high-iron thorny-tongue frog, north channel (afternoon day 109). +1 Up the Cut bonus (sunset day 109). +1 Loose in the Stables reward (dusk day 146). +1 Hold the Stern reward (late afternoon day 147). +1 Call the Gap main (late morning day 148). +1 Mallow's Cup main (early morning day 149). +1 Hold the Well optional (early morning day 149). +1 Conspicuous bonus (night day 151).",
         "slot": ""
       },
       {
-        "qty": 10,
+        "qty": 11,
         "name": "Lightning Quintessence",
-        "note": "Iron rank, common. 2 prior + 1 from Something in the Cellar reward (midday day 107). +1 Sixteen Signatures reward (day 143). +1 A Quiet House main (day 144). +1 Eyes in the Dark bonus (past midnight day 147). +1 Abandon the Lead Barge optional (late morning day 148). +1 Clear the Shallows main, +1 hidden (early morning day 149).",
+        "note": "Iron rank, common. 2 prior + 1 from Something in the Cellar reward (midday day 107). +1 Sixteen Signatures reward (day 143). +1 A Quiet House main (day 144). +1 Eyes in the Dark bonus (past midnight day 147). +1 Abandon the Lead Barge optional (late morning day 148). +1 Clear the Shallows main, +1 hidden (early morning day 149). +1 Conspicuous main (night day 151).",
         "slot": ""
       },
       {
@@ -4085,9 +4085,9 @@
         "slot": ""
       },
       {
-        "qty": 6,
+        "qty": 7,
         "name": "Wind Quintessence",
-        "note": "Iron rank, common. Crafting material: magic condensed into the essence of wind; a component for ritual magic, alchemy, and forging. Reward from Rearranged Furniture, morning day 104. +1 A Quiet House optional (day 144). +1 Hold the Stern bonus (late afternoon day 147). +1 Call the Gap bonus (late morning day 148). +1 Follow the Line optional (dusk day 151).",
+        "note": "Iron rank, common. Crafting material: magic condensed into the essence of wind; a component for ritual magic, alchemy, and forging. Reward from Rearranged Furniture, morning day 104. +1 A Quiet House optional (day 144). +1 Hold the Stern bonus (late afternoon day 147). +1 Call the Gap bonus (late morning day 148). +1 Follow the Line optional (dusk day 151). +1 Conspicuous optional (night day 151).",
         "slot": ""
       },
       {
@@ -4163,9 +4163,9 @@
         "slot": ""
       },
       {
-        "qty": 1,
+        "qty": 2,
         "name": "Dark Quintessence",
-        "note": "Iron rank, common. Crafting material: magic condensed into the essence of darkness. Eyes in the Dark reward (past midnight day 147).",
+        "note": "Iron rank, common. Crafting material: magic condensed into the essence of darkness. Eyes in the Dark reward (past midnight day 147). +1 Conspicuous hidden (night day 151).",
         "slot": ""
       },
       {
@@ -4664,6 +4664,12 @@
         "name": "Duskveil Hood",
         "note": "Iron rank, uncommon. Follow the Line main reward, dusk day 151. Light sand-coloured hood with a drawable face veil. Keeps off glare and blowing sand. Once a day, pull it low to blur your face to casual onlookers for about 10 minutes; trained senses see through it.",
         "slot": "Head"
+      },
+      {
+        "qty": "",
+        "name": "Dunestrider Sash",
+        "note": "Iron rank, uncommon. Conspicuous main reward, night day 151. Long sand-coloured cloth sash wound twice at the waist. Reduces stamina lost to heat and long travel on foot. Steadies footing on loose sand and scree.",
+        "slot": "Waist"
       }
     ],
     "emptyLabels": {
@@ -4886,9 +4892,9 @@
       }
     ]
   },
-  "next": "Fourth rider: likely in the Dry Wells camp, signalling the mesa from the north ridge; Danielle is keeping Nate in camp as bait while silvers raid the mesa tonight. Bonus open: learn who made the circle-and-wave mark.\nDry Wells: enter the desert astral space; learn why the water is failing; keep Team Kessler alive.\nDanielle has the anchor stone and has called the Magic Society ritualists; she's marked the delta tunnel, Mallow's Cup and the relay station on her map.\nCircle-with-a-wave maker: a polite, ink-fingered Greenstone man with two guards and a green-sealed 'Waterworks survey' paper went north, asking after outworlders. A light flashed twice in the north on night 149.\nMallow's Cup: the water aperture under the pool keeps it dense; it will spawn again in about a month without a ritualist.\nIdris is owed a daylight aiming lesson with the mirror he bought.\nAshe knows about Nate's loot ability and isn't asking yet; Kessler and the convoy know Nate is an outworlder.\nThe Reader (a robed sand-caster, likely silver+) knows Nate's name.\nSeven: dinner promise, and she'll tell him her real name.\nStill open in Greenstone: Rufus's private talk, Farrah's opportunity, Vance's book, Tobin and the watchers, Hollis and the Turning Millstone, the Lightning Essence decision, and waiting for Arella.",
+  "next": "The lamp (hired signaller, caught night 151): her crew was hired to hold the stone for a buyer; the payers seal in green wax, which Penhallow names as the Greenstone Waterworks office seal; the stone's owners want it back before the new moon (about 9 days, so around day 160). Bonus open: learn who made the circle-and-wave mark.\nDry Wells: enter the desert astral space; learn why the water is failing; keep Team Kessler alive.\nDanielle has the anchor stone and has called the Magic Society ritualists; she's marked the delta tunnel, Mallow's Cup and the relay station on her map.\nCircle-with-a-wave maker: a polite, ink-fingered Greenstone man with two guards and a green-sealed 'Waterworks survey' paper went north, asking after outworlders. A light flashed twice in the north on night 149.\nMallow's Cup: the water aperture under the pool keeps it dense; it will spawn again in about a month without a ritualist.\nIdris is owed a daylight aiming lesson with the mirror he bought.\nAshe knows about Nate's loot ability and isn't asking yet; Kessler and the convoy know Nate is an outworlder.\nThe Reader (a robed sand-caster, likely silver+) knows Nate's name.\nSeven: dinner promise, and she'll tell him her real name.\nStill open in Greenstone: Rufus's private talk, Farrah's opportunity, Vance's book, Tobin and the watchers, Hollis and the Turning Millstone, the Lightning Essence decision, and waiting for Arella.",
   "about": "Nate Maray's campaign sheet. Edit this file after each scene and set rev to a new string. Equip, loadouts, and pinned tabs stay on the phone. See DATA_SCHEMA.md.",
-  "coins": "1 silver · 6143 iron · 330 lesser",
+  "coins": "1 silver · 6483 iron · 330 lesser",
   "racial": [
     {
       "name": "Relentless Momentum",
@@ -5061,7 +5067,7 @@
     }
   ],
   "identity": {
-    "asOf": "Dusk, day 151 in this world, Dry Wells camp.",
+    "asOf": "Night, day 151 in this world, Dry Wells command tent.",
     "name": "Nate Maray",
     "rank": "Iron rank",
     "slots": [
@@ -5089,12 +5095,18 @@
     "kicker": "AETHER SYSTEM · OUTWORLDER",
     "essenceLine": "4 of 4 essences"
   },
-  "location": "In the Dry Wells command tent at dusk on day 151, after reporting the mesa to Danielle Geller, who is keeping him in camp as bait for the fourth rider while silvers go to the mesa.",
+  "location": "In the Dry Wells command tent on the night of day 151, reporting to Danielle Geller after catching the signaller, with Ashe, Farrah, Mr Penhallow and the bound woman called the lamp.",
   "missions": [
     {
       "kind": "SYSTEM",
+      "name": "Conspicuous",
+      "detail": "Landed and accepted evening day 151 in the Dry Wells mess tent (Danielle Geller's plan to draw out the fourth rider; Farrah Hurin close cover, Ashe further back). Completed night day 151 in the command tent. Main: draw out the fourth rider 1/1 (the woman in the desert wrap, 'the lamp', on the north ridge); see the rider caught or driven off 1/1 (bound by Ashe, handed to Danielle). Optional: stick to Danielle's story 1/1. Bonus: no one in camp but the rider gets hurt 1/1. Hidden: take the rider without a blow struck 1/1. Rewards paid: 250 iron spirit coins, 1 Lightning Quintessence, Dunestrider Sash (main); 1 Wind Quintessence (optional); 50 iron spirit coins and 1 Earth Quintessence (bonus); 1 Dark Quintessence (hidden); plus 40 iron spirit coins unlisted.",
+      "status": "COMPLETE"
+    },
+    {
+      "kind": "SYSTEM",
       "name": "Follow the Line",
-      "detail": "Landed morning day 151 in the Dry Wells command tent when Nate agreed to Danielle Geller's scouting job, with Ashe and Farrah Hurin trailing at a distance. Accepted mid-morning day 151 as Nate left camp. Main: follow the anchor stone's line north 1/1 (afternoon day 151); find where the twin stone sits 1/1 (on a stone plinth atop a flat-topped dark red mesa about four miles north of the cold camp, sitting in a puddle under a canvas awning beside a signal mirror; afternoon day 151); learn who guards it 1/1 (afternoon day 151, seen through Starward Gaze, ranks unknown: a bored lookout with a short bow minding the mirror; two big men with swords playing dice, likely Brenna's two guards; the ink-fingered man in a neat desert coat testing the puddle with a glass rod and writing in a notebook; three heidels with fitted city claw caps tethered by a water trough in the cleft below the goat path, plus an empty fourth tether); return and report to Danielle Geller 1/1 (command tent, dusk day 151; MAIN COMPLETE, rewards auto-deposited: 300 + 40 unlisted iron, 1 Water Quintessence, Duskveil Hood). Bonus and hidden still open. Optional: reach the twin and get back without being noticed 1/1 (slipped off the dune unseen and mark-chained back to Dry Wells by dusk day 151; OPTIONAL COMPLETE, 1 Wind Quintessence auto-deposited). Bonus: learn who made the circle-and-wave mark 0/1. Hidden: ??? Rewards: 300 iron spirit coins, 1 Water Quintessence, 1 iron-rank equipment piece (main); 1 Wind Quintessence (optional); 60 iron and 1 Dark Quintessence (bonus); hidden reward unknown.",
+      "detail": "Landed morning day 151 in the Dry Wells command tent when Nate agreed to Danielle Geller's scouting job, with Ashe and Farrah Hurin trailing at a distance. Accepted mid-morning day 151 as Nate left camp. Main: follow the anchor stone's line north 1/1 (afternoon day 151); find where the twin stone sits 1/1 (on a stone plinth atop a flat-topped dark red mesa about four miles north of the cold camp, sitting in a puddle under a canvas awning beside a signal mirror; afternoon day 151); learn who guards it 1/1 (afternoon day 151, seen through Starward Gaze; Farrah, from half a mile back, read the two swordsmen as bronze and couldn't read the scribbler at all (folded, probably silver): a bored lookout with a short bow minding the mirror; two big men with swords playing dice, likely Brenna's two guards; the ink-fingered man in a neat desert coat testing the puddle with a glass rod and writing in a notebook; three heidels with fitted city claw caps tethered by a water trough in the cleft below the goat path, plus an empty fourth tether); return and report to Danielle Geller 1/1 (command tent, dusk day 151; MAIN COMPLETE, rewards auto-deposited: 300 + 40 unlisted iron, 1 Water Quintessence, Duskveil Hood). Bonus and hidden still open. Optional: reach the twin and get back without being noticed 1/1 (slipped off the dune unseen and mark-chained back to Dry Wells by dusk day 151; OPTIONAL COMPLETE, 1 Wind Quintessence auto-deposited). Bonus: learn who made the circle-and-wave mark 0/1. Hidden: ??? Rewards: 300 iron spirit coins, 1 Water Quintessence, 1 iron-rank equipment piece (main); 1 Wind Quintessence (optional); 60 iron and 1 Dark Quintessence (bonus); hidden reward unknown.",
       "status": "ACTIVE"
     },
     {
@@ -5690,8 +5702,8 @@
   ],
   "worldTime": {
     "day": 151,
-    "time": "Dusk",
-    "detail": "Dry Wells command tent after the mesa report; silvers head to the mesa tonight while Nate stays in camp to draw out the fourth rider.",
+    "time": "Night",
+    "detail": "Dry Wells command tent; the signaller (the lamp) is caught but her signal reached the mesa, and Danielle wants the full story.",
     "dayLabel": "151 days in this world"
   },
   "abilityMeta": {
