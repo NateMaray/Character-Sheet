@@ -3991,7 +3991,7 @@
       }
     ]
   },
-  "rev": "2026-11-23-aether-986",
+  "rev": "2026-11-23-aether-1004",
   "gear": {
     "doll": [
       [
@@ -4073,7 +4073,7 @@
         "slot": ""
       },
       {
-        "qty": 35,
+        "qty": 36,
         "name": "Water Quintessence",
         "note": "Iron rank, common. Crafting material; also recharges the Desert-Walker's Cooling Band. 1 Odile's (day 94), 1 Cooling Band (day 105), 4 looted on day 106 (Bull Marsh Snatcher, 2 Whip-Fin Eels, Alpha Mangrove Snatcher), 1 from Mud and Teeth bonus (day 106). +1 from Under the Overhangs reward (mid-morning day 108). +1 from Something in the Reeds reward (mid-afternoon day 109). +1 looted from the thorny-tongue frog (mid-afternoon day 109). +1 Drum in the Tall Grass bonus (day 109). +2 Bigger Fish reward (mid-afternoon day 109). +2 looted from the huge thorny-tongue frog (day 109). +1 each looted from the Star-Marked low-iron and high-iron thorny-tongue frogs, north channel (afternoon day 109). +2 Up the Cut reward (sunset day 109). +1 What the Marsh Kept reward (early afternoon day 114). +1 Sixteen Signatures reward (day 143). +1 Call the Gap optional (late morning day 148). +1 Hold the Well main, +1 Hold the Well hidden (early morning day 149). +1 Bottom of the Cup main (early morning day 149). +1 Clear the Shallows optional (early morning day 149). +1 The Empty Tower optional (late afternoon day 149). +1 Follow the Line main (dusk day 151). +1 Running Water main (night day 151).",
         "slot": ""
@@ -4117,19 +4117,19 @@
       {
         "qty": 6,
         "name": "Enchanted chill-lined 1-gallon waterskin (filled)",
-        "note": "Bought at Harbour Quarter outfitter stall (day 107, 12 iron total); keeps water cool in desert heat. One opened and partly drunk at the relay bunkhouse, before dawn day 147 (5 full, 1 part-full).",
-        "slot": ""
-      },
-      {
-        "qty": 24,
-        "name": "Squid skewers (harbour squid)",
-        "note": "Fried, extra crispy, from Bette's stall on the harbour docks (dusk day 108). Stays hot in Pocket Space.",
+        "note": "Bought at Harbour Quarter outfitter stall (day 107, 12 iron total); keeps water cool in desert heat. One opened and partly drunk at the relay bunkhouse, before dawn day 147 (5 full, 1 part-full). More drunk from the part-full skin at dawn on day 152 (5 full, 1 part-full).",
         "slot": ""
       },
       {
         "qty": 22,
+        "name": "Squid skewers (harbour squid)",
+        "note": "Fried, extra crispy, from Bette's stall on the harbour docks (dusk day 108). Stays hot in Pocket Space. Two eaten at dawn on day 152, Dry Wells command tent.",
+        "slot": ""
+      },
+      {
+        "qty": 20,
         "name": "Fish-and-onion skewers",
-        "note": "From Bette's stall on the harbour docks (dusk day 108). Stays hot in Pocket Space. Two eaten at the relay bunkhouse, before dawn day 147.",
+        "note": "From Bette's stall on the harbour docks (dusk day 108). Stays hot in Pocket Space. Two eaten at the relay bunkhouse, before dawn day 147. Two more eaten at dawn on day 152, Dry Wells command tent.",
         "slot": ""
       },
       {
@@ -4157,7 +4157,7 @@
         "slot": ""
       },
       {
-        "qty": 2,
+        "qty": 3,
         "name": "Fire Quintessence",
         "note": "Iron rank, common. Crafting material: magic condensed into the essence of fire. Looted from the many-legged steam-breathing desert monster, relay station east gap (dusk day 146). +1 Running Water hidden (night day 151).",
         "slot": ""
@@ -4261,7 +4261,7 @@
       {
         "qty": "",
         "name": "Twin stone (keyed anchor stone)",
-        "note": "Recovered night day 151 from the dice pair (Dacey and the bag man) in a dune hollow about 3 miles north-east of Dry Wells. It constantly drips water, and it's the sympathetic twin of the anchor stone Danielle holds. Its owners want it back before the new moon (around day 160). Taken out of the wet saddlebag and stored in Pocket Space by Nate, night day 151. In Pocket Space its sympathetic pull is cut off: the vial went limp and the puddle stopped spreading.",
+        "note": "Fist-sized, dark and cold; drips water constantly when out. Sympathetic twin of Danielle's anchor stone, carrying Orsell's inked siphon binding (built to draw, keyed to the dark of the moon). Its last line is about two-thirds written (per Penhallow), written by Orsell remotely past midnight on day 151 before Nate stored it on Danielle's 'now'. In Pocket Space its pull is cut off. Its owners want it back before the new moon (around day 160).",
         "slot": ""
       }
     ],
@@ -4382,7 +4382,7 @@
           },
           {
             "name": "Penhallow's seeker vial",
-            "note": "Borrowed from Mr Penhallow (Magic Society ritualist), morning day 151. Glass vial on a cord holding a flake of the anchor stone; the flake sits against the north side, toward the twin. Spinning means close; dripping means far too close. Night day 151: after the raid found the mesa empty, the flake swung from north to north-east and keeps drifting; the twin is on the move. When Nate stored the twin in Pocket Space, the flake stopped dead and sank to the bottom of the glass.",
+            "note": "Borrowed from Mr Penhallow (Magic Society ritualist), morning day 151. Glass vial on a cord holding a flake of the anchor stone; the flake sits against the north side, toward the twin. Spinning means close; dripping means far too close. Night day 151: after the raid found the mesa empty, the flake swung from north to north-east and keeps drifting; the twin is on the move. When Nate stored the twin in Pocket Space, the flake stopped dead and sank to the bottom of the glass. Once the twin was out on the command-tent table, the flake lifted and pointed straight at it, quivering.",
             "slot": "Neck"
           },
           {
@@ -4687,6 +4687,12 @@
         "name": "Undertow Charm",
         "note": "Iron rank, uncommon. Running Water main reward, night day 151 (replaced the Dewcatcher Flask). Blue-grey river stone on a braided cord. Slightly increases mana regeneration and gives some resistance to heat. Worn from night day 151.",
         "slot": "Neck"
+      },
+      {
+        "qty": "",
+        "name": "Lightkeeper's Mantle",
+        "note": "Iron rank, uncommon. Lighthouse main reward, past midnight day 151. Short shoulder cape of pale sand-grey cloth with a lantern-gold lining. Once a day, flare it to throw a burst of dazzling light that briefly blinds nearby enemies of iron rank and below and, for a moment, shows anything hidden within about 30 ft. Unworn.",
+        "slot": "Back"
       }
     ],
     "emptyLabels": {
@@ -4909,9 +4915,9 @@
       }
     ]
   },
-  "next": "The lamp (hired signaller, caught night 151): her crew was hired to hold the stone for a buyer; the payers seal in green wax, which Penhallow names as the Greenstone Waterworks office seal; the stone's owners want it back before the new moon (about 9 days, so around day 160). Bonus open: learn who made the circle-and-wave mark.\nTwin stone: in Nate's Pocket Space, recovered night 151 from the dice pair (Dacey and the bag man, both taken alive); they were told to be 'at the cut by dawn'; the scribbler rode east alone. The bag man says the scribbler is tied to the stone, will have felt it go quiet, and will come for whoever holds it; he offers to name the scribbler and say where the cut goes, for a price.\nSympathetic residue: Nate carries a faint trace of the keyed anchor stone (smells like a well bucket); Penhallow says it fades in about a week, but the right ritual could track him. Danielle now calls him a lead, not bait.\nDry Wells: enter the desert astral space; learn why the water is failing; keep Team Kessler alive.\nDanielle has the anchor stone and has called the Magic Society ritualists; she's marked the delta tunnel, Mallow's Cup and the relay station on her map.\nCircle-with-a-wave maker: a polite, ink-fingered Greenstone man with two guards and a green-sealed 'Waterworks survey' paper went north, asking after outworlders. A light flashed twice in the north on night 149.\nMallow's Cup: the water aperture under the pool keeps it dense; it will spawn again in about a month without a ritualist.\nIdris is owed a daylight aiming lesson with the mirror he bought.\nAshe knows about Nate's loot ability and isn't asking yet; Kessler and the convoy know Nate is an outworlder.\nThe Reader (a robed sand-caster, likely silver+) knows Nate's name.\nSeven: dinner promise, and she'll tell him her real name.\nStill open in Greenstone: Rufus's private talk, Farrah's opportunity, Vance's book, Tobin and the watchers, Hollis and the Turning Millstone, the Lightning Essence decision, and waiting for Arella.",
+  "next": "The lamp (hired signaller, caught night 151): her crew was hired to hold the stone for a buyer; the payers seal in green wax, which Penhallow names as the Greenstone Waterworks office seal; the stone's owners want it back before the new moon (about 9 days, so around day 160). Bonus open: learn who made the circle-and-wave mark.\nTwin stone: in Pocket Space under Danielle's order (out only on her say). Orsell's ink binding is a siphon built to draw, keyed to the dark of the moon.\nLighthouse: main objectives done. Orsell escaped and is now Corvan's problem, with two silvers left at the wells. The cut is a slot canyon about 4 miles east with a cold firepit (Ashe and Farrah); what it's for is still unknown. The bonus (last line unwritten past the new moon) and the optional (what the cut is for) are still open.\nBag man: in Society custody under Danielle's guard (protection, not a pardon). Penhallow still wants to read the twin's binding.\nSympathetic residue: Nate carries a faint trace of the keyed anchor stone (smells like a well bucket); Penhallow says it fades in about a week, but the right ritual could track him. Danielle now calls him a lead, not bait.\nDry Wells: entered the astral space (a jungle) through a stable water aperture; two other apertures blinked out. Still to do: learn why the apertures and water are failing, and keep Team Kessler alive.\nDanielle has the anchor stone and has called the Magic Society ritualists; she's marked the delta tunnel, Mallow's Cup and the relay station on her map.\nCircle-with-a-wave maker: a polite, ink-fingered Greenstone man with two guards and a green-sealed 'Waterworks survey' paper went north, asking after outworlders. A light flashed twice in the north on night 149.\nMallow's Cup: the water aperture under the pool keeps it dense; it will spawn again in about a month without a ritualist.\nIdris is owed a daylight aiming lesson with the mirror he bought.\nAshe knows about Nate's loot ability and isn't asking yet; Kessler and the convoy know Nate is an outworlder.\nThe Reader (a robed sand-caster, likely silver+) knows Nate's name.\nSeven: dinner promise, and she'll tell him her real name.\nStill open in Greenstone: Rufus's private talk, Farrah's opportunity, Vance's book, Tobin and the watchers, Hollis and the Turning Millstone, the Lightning Essence decision, and waiting for Arella.",
   "about": "Nate Maray's campaign sheet. Edit this file after each scene and set rev to a new string. Equip, loadouts, and pinned tabs stay on the phone. See DATA_SCHEMA.md.",
-  "coins": "1 silver · 6888 iron · 330 lesser",
+  "coins": "1 silver · 7233 iron · 330 lesser",
   "racial": [
     {
       "name": "Relentless Momentum",
@@ -5009,7 +5015,7 @@
     },
     {
       "pct": 100,
-      "note": "Hours of running across the dunes; Second Wind kept recovery at resting speed, full by mid-afternoon day 151.",
+      "note": "A 1.5-mile run back to Dry Wells on the night of day 151; Second Wind and the Dunestrider Sash kept it full.",
       "tone": "stamina",
       "label": "STAMINA",
       "value": "100%"
@@ -5084,7 +5090,7 @@
     }
   ],
   "identity": {
-    "asOf": "Night, day 151 in this world, desert north-east of Dry Wells.",
+    "asOf": "Morning, day 152 in this world, inside the desert astral space (jungle).",
     "name": "Nate Maray",
     "rank": "Iron rank",
     "slots": [
@@ -5112,12 +5118,18 @@
     "kicker": "AETHER SYSTEM · OUTWORLDER",
     "essenceLine": "4 of 4 essences"
   },
-  "location": "Halfway back to Dry Wells, about 1.5 miles out across the desert, on the night of day 151, walking west with Rufus and the two prisoners while the bag man offers to trade information.",
+  "location": "Just through the water aperture into a steaming jungle astral space on the morning of day 152, with Rufus, Farrah, Gary and Danielle's expedition.",
   "missions": [
     {
       "kind": "SYSTEM",
+      "name": "Lighthouse",
+      "detail": "Landed and accepted night day 151 in the Dry Wells command tent (Danielle Geller's plan: leave the twin stone out to draw Orsell into camp). Main: keep the twin within arm's reach while it's out 1/1; store it the instant Danielle says 'now' 1/1; see Orsell caught or driven off 1/1 (he attacked from the east dune, then fled east with Danielle and two silvers in pursuit). Optional: learn where the cut is and what it's for 0/1. Bonus: the siphon's last line is still unwritten when the new moon passes (about day 160) 0/1. Hidden: no one in camp dies 1/1. Main objectives complete past midnight day 151; mission stays active for the optional and the bonus. Rewards: 300 iron spirit coins, 1 Water Quintessence, iron-rank equipment (main); 1 Earth Quintessence (optional); 60 iron spirit coins and 1 Lightning Quintessence (bonus); 1 Fire Quintessence (hidden). Paid: main (300 iron, 1 Water Quintessence, Lightkeeper's Mantle) plus 45 iron unlisted; hidden (1 Fire Quintessence).",
+      "status": "ACTIVE"
+    },
+    {
+      "kind": "SYSTEM",
       "name": "Running Water",
-      "detail": "Landed and accepted night day 151 at Dry Wells; completed night day 151 in a dune hollow about 3 miles north-east of camp. Main: track the twin stone 1/1; recover it or see it secured 1/1 (Rufus pinned Dacey, Ashe took down the bag man, and the dripping saddlebag landed at Nate's feet). Optional: learn who is carrying it 1/1 (the dice pair from the mesa; a third heidel's tracks lead east alone). Bonus: recover it before the new moon 1/1. Hidden: take both carriers alive 1/1. Rewards paid: 300 iron spirit coins, 1 Water Quintessence, Dewcatcher Flask (main); 1 Wind Quintessence (optional); 60 iron spirit coins and 1 Lightning Quintessence (bonus); 1 Fire Quintessence (hidden); plus 45 iron spirit coins unlisted.",
+      "detail": "Landed and accepted night day 151 at Dry Wells; completed night day 151 in a dune hollow about 3 miles north-east of camp. Main: track the twin stone 1/1; recover it or see it secured 1/1 (Rufus pinned Dacey, Ashe took down the bag man, and the dripping saddlebag landed at Nate's feet). Optional: learn who is carrying it 1/1 (the dice pair from the mesa; a third heidel's tracks lead east alone). Bonus: recover it before the new moon 1/1. Hidden: take both carriers alive 1/1. Rewards paid: 300 iron spirit coins, 1 Water Quintessence, Undertow Charm (main; replaced the Dewcatcher Flask); 1 Wind Quintessence (optional); 60 iron spirit coins and 1 Lightning Quintessence (bonus); 1 Fire Quintessence (hidden); plus 45 iron spirit coins unlisted.",
       "status": "COMPLETE"
     },
     {
@@ -5135,7 +5147,7 @@
     {
       "kind": "SYSTEM",
       "name": "Dry Wells",
-      "detail": "Landed late afternoon day 144 in the big suite at Sailor's Watch when Nate told Rufus he would take his place on Danielle Geller's iron roster. Nate is in the iron contingent; the expedition assembles in front of the Adventure Society administration building, departs at first light on day 146 (Society notice posts day 145). Main: march north with the expedition 1/1 (expedition departed at sunrise, day 146); enter the desert astral space 0/1; learn why the desert's water is failing 0/1. Optional: put what Nate saw in the eastern delta tunnel in front of Danielle Geller 1/1 (told her in the Dry Wells command tent, morning day 151; OPTIONAL COMPLETE, 1 Wind Quintessence + 15 unlisted iron auto-deposited). Bonus: come home with every member of Nate's assigned iron team (Team Kessler: Owen Kessler, Tamsin Varrow, Pell Corrin, Idris Quell, Sabeline Torvo) alive 0/1. Hidden: ??? Rewards: 400 iron spirit coins, 2 Water Quintessence, 1 Earth Quintessence, 1 iron-rank equipment piece (main); 1 Wind Quintessence (optional); 1 Awakening Stone (bonus); hidden reward unknown.",
+      "detail": "Landed late afternoon day 144 in the big suite at Sailor's Watch when Nate told Rufus he would take his place on Danielle Geller's iron roster. Nate is in the iron contingent; the expedition assembles in front of the Adventure Society administration building, departs at first light on day 146 (Society notice posts day 145). Main: march north with the expedition 1/1 (expedition departed at sunrise, day 146); enter the desert astral space 1/1 (through a stable water aperture north-east of the wells, morning day 152); learn why the desert's water is failing 0/1. Optional: put what Nate saw in the eastern delta tunnel in front of Danielle Geller 1/1 (told her in the Dry Wells command tent, morning day 151; OPTIONAL COMPLETE, 1 Wind Quintessence + 15 unlisted iron auto-deposited). Bonus: come home with every member of Nate's assigned iron team (Team Kessler: Owen Kessler, Tamsin Varrow, Pell Corrin, Idris Quell, Sabeline Torvo) alive 0/1. Hidden: ??? Rewards: 400 iron spirit coins, 2 Water Quintessence, 1 Earth Quintessence, 1 iron-rank equipment piece (main); 1 Wind Quintessence (optional); 1 Awakening Stone (bonus); hidden reward unknown.",
       "status": "ACTIVE"
     },
     {
@@ -5724,10 +5736,10 @@
     }
   ],
   "worldTime": {
-    "day": 151,
-    "time": "Night",
-    "detail": "Dune hollow north-east of Dry Wells; the twin stone is recovered in its dripping saddlebag, Dacey and the bag man are subdued, and the scribbler's tracks lead east.",
-    "dayLabel": "151 days in this world"
+    "day": 152,
+    "time": "Morning",
+    "detail": "Just through a blue water aperture into a hot, wet jungle astral space with the expedition.",
+    "dayLabel": "152 days in this world"
   },
   "abilityMeta": {
     "slotsLabel": "LIGHTNING 4/5 · STAR 4/5 · WIND 4/5 · COMET 4/5 AWAKENED",
