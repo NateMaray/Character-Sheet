@@ -3991,7 +3991,7 @@
       }
     ]
   },
-  "rev": "2026-11-23-aether-984",
+  "rev": "2026-11-23-aether-986",
   "gear": {
     "doll": [
       [
@@ -4909,7 +4909,7 @@
       }
     ]
   },
-  "next": "The lamp (hired signaller, caught night 151): her crew was hired to hold the stone for a buyer; the payers seal in green wax, which Penhallow names as the Greenstone Waterworks office seal; the stone's owners want it back before the new moon (about 9 days, so around day 160). Bonus open: learn who made the circle-and-wave mark.\nTwin stone: in Nate's Pocket Space, recovered night 151 from the dice pair (Dacey and the bag man, both taken alive); they were told to be 'at the cut by dawn'; the scribbler rode east alone.\nSympathetic residue: Nate carries a faint trace of the keyed anchor stone (smells like a well bucket); Penhallow says it fades in about a week, but the right ritual could track him. Danielle now calls him a lead, not bait.\nDry Wells: enter the desert astral space; learn why the water is failing; keep Team Kessler alive.\nDanielle has the anchor stone and has called the Magic Society ritualists; she's marked the delta tunnel, Mallow's Cup and the relay station on her map.\nCircle-with-a-wave maker: a polite, ink-fingered Greenstone man with two guards and a green-sealed 'Waterworks survey' paper went north, asking after outworlders. A light flashed twice in the north on night 149.\nMallow's Cup: the water aperture under the pool keeps it dense; it will spawn again in about a month without a ritualist.\nIdris is owed a daylight aiming lesson with the mirror he bought.\nAshe knows about Nate's loot ability and isn't asking yet; Kessler and the convoy know Nate is an outworlder.\nThe Reader (a robed sand-caster, likely silver+) knows Nate's name.\nSeven: dinner promise, and she'll tell him her real name.\nStill open in Greenstone: Rufus's private talk, Farrah's opportunity, Vance's book, Tobin and the watchers, Hollis and the Turning Millstone, the Lightning Essence decision, and waiting for Arella.",
+  "next": "The lamp (hired signaller, caught night 151): her crew was hired to hold the stone for a buyer; the payers seal in green wax, which Penhallow names as the Greenstone Waterworks office seal; the stone's owners want it back before the new moon (about 9 days, so around day 160). Bonus open: learn who made the circle-and-wave mark.\nTwin stone: in Nate's Pocket Space, recovered night 151 from the dice pair (Dacey and the bag man, both taken alive); they were told to be 'at the cut by dawn'; the scribbler rode east alone. The bag man says the scribbler is tied to the stone, will have felt it go quiet, and will come for whoever holds it; he offers to name the scribbler and say where the cut goes, for a price.\nSympathetic residue: Nate carries a faint trace of the keyed anchor stone (smells like a well bucket); Penhallow says it fades in about a week, but the right ritual could track him. Danielle now calls him a lead, not bait.\nDry Wells: enter the desert astral space; learn why the water is failing; keep Team Kessler alive.\nDanielle has the anchor stone and has called the Magic Society ritualists; she's marked the delta tunnel, Mallow's Cup and the relay station on her map.\nCircle-with-a-wave maker: a polite, ink-fingered Greenstone man with two guards and a green-sealed 'Waterworks survey' paper went north, asking after outworlders. A light flashed twice in the north on night 149.\nMallow's Cup: the water aperture under the pool keeps it dense; it will spawn again in about a month without a ritualist.\nIdris is owed a daylight aiming lesson with the mirror he bought.\nAshe knows about Nate's loot ability and isn't asking yet; Kessler and the convoy know Nate is an outworlder.\nThe Reader (a robed sand-caster, likely silver+) knows Nate's name.\nSeven: dinner promise, and she'll tell him her real name.\nStill open in Greenstone: Rufus's private talk, Farrah's opportunity, Vance's book, Tobin and the watchers, Hollis and the Turning Millstone, the Lightning Essence decision, and waiting for Arella.",
   "about": "Nate Maray's campaign sheet. Edit this file after each scene and set rev to a new string. Equip, loadouts, and pinned tabs stay on the phone. See DATA_SCHEMA.md.",
   "coins": "1 silver · 6888 iron · 330 lesser",
   "racial": [
@@ -5112,7 +5112,7 @@
     "kicker": "AETHER SYSTEM · OUTWORLDER",
     "essenceLine": "4 of 4 essences"
   },
-  "location": "In a dune hollow about 3 miles north-east of Dry Wells on the night of day 151, with the twin stone stowed in his Pocket Space and both carriers, Dacey and the bag man, held by Rufus and Ashe.",
+  "location": "Halfway back to Dry Wells, about 1.5 miles out across the desert, on the night of day 151, walking west with Rufus and the two prisoners while the bag man offers to trade information.",
   "missions": [
     {
       "kind": "SYSTEM",
