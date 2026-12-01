@@ -3991,7 +3991,7 @@
       }
     ]
   },
-  "rev": "2026-11-23-aether-928",
+  "rev": "2026-11-23-aether-961",
   "gear": {
     "doll": [
       [
@@ -4027,34 +4027,9 @@
         "note": "If you're reading this and you're not me, I didn't make it back. Whatever's inside, don't let the Waterworks bosses have it. They know. — T.R."
       },
       {
-        "qty": 6,
-        "name": "Bandages",
-        "note": "1 from Farrah + 5 fresh linen bandages from Jory Tillman (day 104)."
-      },
-      {
         "qty": "1",
         "name": "Minor healing potion",
         "note": "Gift from Farrah. Save it for real danger."
-      },
-      {
-        "qty": "",
-        "name": "Farrah's essence shortlist",
-        "note": "Swift, Wind, Hammer, Might, Cage, Spider, Vast (if lucky)."
-      },
-      {
-        "qty": "",
-        "name": "Travel provisions",
-        "note": "Hard bread, dried fish and fruit, salty cheese, waterskins. The team bought them."
-      },
-      {
-        "qty": "1 coil",
-        "name": "Rope",
-        "note": "From Farrah."
-      },
-      {
-        "qty": "2",
-        "name": "Oilcloth wraps",
-        "note": "Waterproof gear wraps from Rufus."
       },
       {
         "qty": "",
@@ -4062,15 +4037,9 @@
         "note": "From the cistern oilcloth packet. Same mark as the Waterworks bribers. Rufus: a membership token or a key."
       },
       {
-        "qty": 1,
-        "name": "Heel of bread (from Mae)",
-        "note": "Wrapped in cloth",
-        "slot": ""
-      },
-      {
-        "qty": 12,
+        "qty": 13,
         "name": "Healing potion (everyday, iron rank)",
-        "note": "From Jory Tillman, 5 iron each. Space them out; no mana potion while coin magic is still in you. +1 from Cellar Dwellers reward, night day 92. 1 drunk at the Magic Society, evening day 114. +2 Abandon the Lead Barge bonus (late morning day 148). +2 Hold the Well bonus (early morning day 149).",
+        "note": "From Jory Tillman, 5 iron each. Space them out; no mana potion while coin magic is still in you. +1 from Cellar Dwellers reward, night day 92. 1 drunk at the Magic Society, evening day 114. +2 Abandon the Lead Barge bonus (late morning day 148). +2 Hold the Well bonus (early morning day 149). +1 The Empty Tower optional (late afternoon day 149).",
         "slot": ""
       },
       {
@@ -4086,30 +4055,13 @@
         "slot": ""
       },
       {
-        "qty": "",
-        "name": "Light stone lantern",
-        "note": "Brass; twist the top to brighten or dim. Gift from Rufus."
-      },
-      {
-        "qty": 1,
-        "name": "Mags's old lantern",
-        "note": "Paid Mags 50 iron for a new one plus cellar damages; this one is Nate's now. Stored lit.",
-        "slot": ""
-      },
-      {
-        "qty": 1,
-        "name": "Set-solid mortar boulder",
-        "note": "The old Waterworks mortar sack, set solid years ago; unusable as mortar. From the upwelling chamber, night day 92.",
-        "slot": ""
-      },
-      {
         "qty": 1,
         "name": "Lightning Essence",
         "note": "Unranked, uncommon. A 6-inch storm-blue cube pulled from the lightning upwelling crack under the Old City drains, night day 92. Nate already has 4/4 essences, so he can't absorb it. Options per Rufus: sell, trade, or keep for someone; mention it only to Director Arella.",
         "slot": ""
       },
       {
-        "qty": 19,
+        "qty": 20,
         "name": "Earth Quintessence",
         "note": "Iron rank, common. 4 prior + 1 from Something in the Cellar reward + 1 looted from the 7-foot Rat Gorger (midday day 107). +1 from Something in the Reeds bonus (mid-afternoon day 109). +1 Drum in the Tall Grass reward (day 109). +1 Bigger Fish bonus (mid-afternoon day 109). +1 looted from the high-iron thorny-tongue frog, north channel (afternoon day 109). +1 Up the Cut bonus (sunset day 109). +1 Loose in the Stables reward (dusk day 146). +1 Hold the Stern reward (late afternoon day 147). +1 Call the Gap main (late morning day 148). +1 Mallow's Cup main (early morning day 149). +1 Hold the Well optional (early morning day 149).",
         "slot": ""
@@ -4121,15 +4073,9 @@
         "slot": ""
       },
       {
-        "qty": 31,
+        "qty": 34,
         "name": "Water Quintessence",
-        "note": "Iron rank, common. Crafting material; also recharges the Desert-Walker's Cooling Band. 1 Odile's (day 94), 1 Cooling Band (day 105), 4 looted on day 106 (Bull Marsh Snatcher, 2 Whip-Fin Eels, Alpha Mangrove Snatcher), 1 from Mud and Teeth bonus (day 106). +1 from Under the Overhangs reward (mid-morning day 108). +1 from Something in the Reeds reward (mid-afternoon day 109). +1 looted from the thorny-tongue frog (mid-afternoon day 109). +1 Drum in the Tall Grass bonus (day 109). +2 Bigger Fish reward (mid-afternoon day 109). +2 looted from the huge thorny-tongue frog (day 109). +1 each looted from the Star-Marked low-iron and high-iron thorny-tongue frogs, north channel (afternoon day 109). +2 Up the Cut reward (sunset day 109). +1 What the Marsh Kept reward (early afternoon day 114). +1 Sixteen Signatures reward (day 143). +1 Call the Gap optional (late morning day 148). +1 Hold the Well main, +1 Hold the Well hidden (early morning day 149). +1 Bottom of the Cup main (early morning day 149). +1 Clear the Shallows optional (early morning day 149).",
-        "slot": ""
-      },
-      {
-        "qty": 1,
-        "name": "Henri's 'Lights' chart",
-        "note": "Old canvas chart of the coast south of Greenstone, a circle past the outer reef marked 'Lights' (blue-green lights under the water on calm nights). Gift from Odile, day 94. She asks Nate to take strong friends. Rolled and tied with string by Rufus, dusk day 94.",
+        "note": "Iron rank, common. Crafting material; also recharges the Desert-Walker's Cooling Band. 1 Odile's (day 94), 1 Cooling Band (day 105), 4 looted on day 106 (Bull Marsh Snatcher, 2 Whip-Fin Eels, Alpha Mangrove Snatcher), 1 from Mud and Teeth bonus (day 106). +1 from Under the Overhangs reward (mid-morning day 108). +1 from Something in the Reeds reward (mid-afternoon day 109). +1 looted from the thorny-tongue frog (mid-afternoon day 109). +1 Drum in the Tall Grass bonus (day 109). +2 Bigger Fish reward (mid-afternoon day 109). +2 looted from the huge thorny-tongue frog (day 109). +1 each looted from the Star-Marked low-iron and high-iron thorny-tongue frogs, north channel (afternoon day 109). +2 Up the Cut reward (sunset day 109). +1 What the Marsh Kept reward (early afternoon day 114). +1 Sixteen Signatures reward (day 143). +1 Call the Gap optional (late morning day 148). +1 Hold the Well main, +1 Hold the Well hidden (early morning day 149). +1 Bottom of the Cup main (early morning day 149). +1 Clear the Shallows optional (early morning day 149). +1 The Empty Tower optional (late afternoon day 149). +1 Follow the Line main (dusk day 151).",
         "slot": ""
       },
       {
@@ -4139,9 +4085,9 @@
         "slot": ""
       },
       {
-        "qty": 4,
+        "qty": 6,
         "name": "Wind Quintessence",
-        "note": "Iron rank, common. Crafting material: magic condensed into the essence of wind; a component for ritual magic, alchemy, and forging. Reward from Rearranged Furniture, morning day 104. +1 A Quiet House optional (day 144). +1 Hold the Stern bonus (late afternoon day 147). +1 Call the Gap bonus (late morning day 148).",
+        "note": "Iron rank, common. Crafting material: magic condensed into the essence of wind; a component for ritual magic, alchemy, and forging. Reward from Rearranged Furniture, morning day 104. +1 A Quiet House optional (day 144). +1 Hold the Stern bonus (late afternoon day 147). +1 Call the Gap bonus (late morning day 148). +1 Follow the Line optional (dusk day 151).",
         "slot": ""
       },
       {
@@ -4154,12 +4100,6 @@
         "qty": 1,
         "name": "Herbal antiseptic salve",
         "note": "Palm-sized tin from Jory Tillman (day 104).",
-        "slot": ""
-      },
-      {
-        "qty": 2,
-        "name": "Warm cinnamon-apple hand pies",
-        "note": "Wrapped in brown paper. Gift from Old Marta after clearing her bakery cellar on Millers' Row, midday day 107.",
         "slot": ""
       },
       {
@@ -4284,9 +4224,39 @@
       },
       {
         "qty": 1,
+        "name": "Waterseeker Charm",
+        "note": "Iron rank. A small blue-glass bead on a cord. It turns cold near water that magic has tampered with, and colder the stronger the magic.",
+        "slot": null
+      },
+      {
+        "qty": "",
+        "name": "Light stone lantern",
+        "note": "Brass; twist the top to brighten or dim. Gift from Rufus. Back in Pocket Space past midnight day 149.",
+        "slot": null
+      },
+      {
+        "qty": "",
+        "name": "On Unsolicited Accords",
+        "note": "By Magister Corin. Borrowed from Magister Halen Vance, Room Four, East Annex, day 110. A loan; must be returned. Stowed in Pocket Space past midnight day 149.",
+        "slot": null
+      },
+      {
+        "qty": "",
+        "name": "Invictus",
+        "note": "Back in Pocket Space past midnight day 149, on the relay station wall.",
+        "slot": null
+      },
+      {
+        "qty": "",
         "name": "Spidersilk Climbing Rope",
-        "note": "Iron rank, 200 ft. Bonus reward, Bottom of the Cup, early morning day 149.",
-        "slot": "Pocket Space"
+        "note": "Iron rank, 200 ft. Bonus reward, Bottom of the Cup, early morning day 149. Back in Pocket Space at dawn day 150.",
+        "slot": null
+      },
+      {
+        "qty": 1,
+        "name": "Oasis Flask",
+        "note": "Iron rank. Holds a gallon, and water in it stays cool and clean. Full Barrels bonus reward, morning day 151.",
+        "slot": null
       }
     ],
     "outfits": [
@@ -4350,7 +4320,8 @@
     ],
     "borrowed": [
       "Foreman's lamp",
-      "On Unsolicited Accords"
+      "On Unsolicited Accords",
+      "Penhallow's seeker vial"
     ],
     "equipped": [
       {
@@ -4392,6 +4363,21 @@
             "name": "Mirehide Wraps",
             "note": "Iron rank, uncommon equipment (hands). Hand wraps of dark, oiled marsh leather. Effect: reduces the damage the wearer's hands take from their own unarmed strikes. Effect: unarmed strikes inflict [Marsh Venom] (poison damage over time; stacks). What the Marsh Kept reward, early afternoon day 114. Worn from evening day 114. Wrapped tight over the fists, dawn day 146.",
             "slot": "Hands"
+          },
+          {
+            "name": "Tracker's Fang Pendant",
+            "note": "Worn from evening day 149.",
+            "slot": "Neck"
+          },
+          {
+            "name": "Hushweave Scarf",
+            "note": "Iron rank, uncommon. Dampens the edges of the aura. Worn over the Tracker's Fang Pendant from morning day 151, Dry Wells command tent.",
+            "slot": "Neck"
+          },
+          {
+            "name": "Penhallow's seeker vial",
+            "note": "Borrowed from Mr Penhallow (Magic Society ritualist), morning day 151. Glass vial on a cord holding a flake of the anchor stone; the flake sits against the north side, toward the twin. Spinning means close; dripping means far too close.",
+            "slot": "Neck"
           }
         ]
       },
@@ -4404,15 +4390,15 @@
       },
       {
         "qty": "",
-        "name": "Invictus",
-        "note": "Drawn from Pocket Space and thrown at the pale well creatures, past midnight day 148.",
+        "name": "",
+        "note": "",
         "slot": "Main hand",
-        "empty": "none"
+        "empty": "empty"
       },
       {
         "qty": 1,
-        "name": "On Unsolicited Accords",
-        "note": "By Magister Corin. Borrowed from Magister Halen Vance, Room Four, East Annex, day 110. A loan; must be returned.",
+        "name": "",
+        "note": "",
         "slot": "Off hand",
         "empty": "empty"
       },
@@ -4664,7 +4650,7 @@
       {
         "qty": 1,
         "name": "Tracker's Fang Pendant",
-        "note": "Iron rank, uncommon equipment (neck). A hooked monster fang on a cord. Effect: the wearer feels a faint pull toward any monster he has damaged in the last hour, within about 300 ft. Hunter's Road III reward, past midnight day 148. Not worn.",
+        "note": "Iron rank, uncommon equipment (neck). A hooked monster fang on a cord. Effect: the wearer feels a faint pull toward any monster he has damaged in the last hour, within about 300 ft. Hunter's Road III reward, past midnight day 148. Worn from evening day 149.",
         "slot": "Neck"
       },
       {
@@ -4672,6 +4658,12 @@
         "name": "Groundwalker Boots",
         "note": "Iron rank. Current running through water or ground the wearer stands in doesn't hurt them. Bonus reward, Clear the Shallows, early morning day 149.",
         "slot": "Shoes"
+      },
+      {
+        "qty": "",
+        "name": "Duskveil Hood",
+        "note": "Iron rank, uncommon. Follow the Line main reward, dusk day 151. Light sand-coloured hood with a drawable face veil. Keeps off glare and blowing sand. Once a day, pull it low to blur your face to casual onlookers for about 10 minutes; trained senses see through it.",
+        "slot": "Head"
       }
     ],
     "emptyLabels": {
@@ -4729,6 +4721,10 @@
         "Off hand",
         "Main hand"
       ],
+      "Spidersilk Climbing Rope": [
+        "Off hand",
+        "Main hand"
+      ],
       "Waterskin (cold pool water)": [
         "Belt / sheath",
         "Off hand",
@@ -4765,7 +4761,19 @@
       "9ff4196c-436a-4fdd-9777-06f0f333a334",
       "4bea2d0e-4359-42e9-8775-9810c9768bcd",
       "9955c128-1517-4a80-a058-3edd806a3870",
-      "72dde3c4-0b95-4581-8ad1-4679137f539e"
+      "72dde3c4-0b95-4581-8ad1-4679137f539e",
+      "b8c10812-242b-4e79-85ad-d0738ec05533",
+      "33b25f01-a4ec-4e8e-af9f-304eb78fdfd0",
+      "8bd4bd20-eab8-4656-8619-43ca3c8c2712",
+      "e0c9a010-f512-46d5-b180-9306c67f3178",
+      "a7138746-fcc5-4e3a-aebb-a06c81d90919",
+      "a992364a-a249-4262-bf0f-665ed35915ce",
+      "df8a6a3e-4d09-4774-ad63-e6eb6f43e699",
+      "aa958881-d300-4c78-9d52-c0209999482c",
+      "e6c8eb12-894b-420d-ab23-9e1a630c2e40",
+      "fbb0484f-eebe-4b78-af37-b817e1166edf",
+      "52505f7f-0e00-4ac7-b647-cedffc98123e",
+      "a40a867e-82e0-4940-886a-63c1f38749eb"
     ],
     "defaultLoadouts": [
       {
@@ -4878,9 +4886,9 @@
       }
     ]
   },
-  "next": "Seven knows Nate is an outworlder. Promise: come back, tell her about Earth over a dinner on her account, and she'll tell him her real name. Raid aftermath: prisoners released at dawn with the water and sandals; dead raider and curved blade unlooted. The Reader (robed sand-caster, likely silver+) knows Nate's name and paid the raiders to make him fight and watch. Dry Wells: underway with Team Kessler (Kessler, Tamsin, Pell, Idris Quell, Sabeline Torvo); report the delta tunnel to Danielle Geller. Gave both awakening stones to Pell; Varrow house ritualist absorbs them fourth bell today, Varrow townhouse, Linden Row. Log any ability change in Jason's shared notebook. Hunter's Road III at 44/50. Rufus wants a private talk. Vance's book still to return (keep up aura-holding). Tobin and the watchers. Show Hollis the Turning Millstone; decide on Lightning Essence auction or buyout. Old City: wait for Arella. Rufus: don't fill awakening-stone slots yet; Farrah about to explain the opportunity.\nBronze-rank hunter dead beside the second barge (looted; Nate gave lead barge master Gerrit all 4 hide plates and 8 bronze for repairs; Mallow's Cup well (water at 40 ft two seasons back per Kessler) is dry, deep, breathing cold air, something clicking below; convoy camps here tonight, pushes on at dawn; Kessler forbade going down; Ashe offers a dawn descent on a proper rope, him at the top (not yet accepted); Starward Gaze: old waterline at 40 ft, masonry broken off at 70 ft, raw rock shaft with fresh parallel claw-like scores below, dark past 100 ft, something pale moved; Ashe's light-stone showed a dry rock floor at ~200 ft opening into a wide chamber, a pale many-jointed thing withdrew and covered the stone; Ashe ordered a double watch and the barge ring set around the well; Nate agreed to the dawn descent (mission Mallow's Cup); Ashe's terms: lightning off unless cornered, rope not scarf, two pulls means come up, don't touch anything pale or sleeping; FIGHT at camp: dozens of iron-rank pale six-legged creatures came up the well draining water; Nate killed 6 (saved the lead barge casks), 2 crippled on the clay (one with a smashed foreleg near Gerrit's bedroll, one with two legs shattered; may have fled); the rest fled down the well; a single slow, heavy click from something enormous below; 6 bodies looted in front of the crew (Ashe: 'Forty witnesses... then forty-one'); 7th (crippled) one killed and looted by Gerrit; Nate told Kessler he's an outworlder with a loot ability; Ashe backed it (a gold-ranker in Rimaros had one); Kessler accepts, warns the crew will talk and it could get Nate knifed, and owes him for saving the run three times; descending the well now on ~220 ft of rope (two pulls = come up; holding Ashe's borrowed light stone); fresh triple hook grooves in the shaft, walls glassy past 100 ft; at 150 ft the shaft opens into an 80-ft chamber (floor 50 ft below) heaped with pale drinker moults, one barge-sized; the adult is bronze rank or higher (Star Marked, 70 ft down-left), 8+ thigh-thick legs, Nate climbed out and Ashe hauled him up; the adult jammed its head into the shaft (too big to follow), stabbed a leg up after him and missed; the hardpan thumped; Nate told Ashe 'bronze at least, really big'; Ashe: the adult can't fit the upper shaft, the small ones come up to drink and feed it; Kessler wants to leave now, Ashe raises the next caravans; Nate gave Ashe the full report; Ashe (silver) dropped into the well without a rope to kill the brood adult, one hour before the convoy moves regardless; Nate gave Ashe 1 Shaftwalker's Chalk; Nate guards the convoy (if something big comes out, run); the adult screamed below; Nate killed 4 drinkers at the well lip with Gatling Hammer (bodies jammed at the rim, unlooted); 15+ more burst out fleeing Ashe and scattered; Nate killed 4 more at the water barrels (one chewed the barrel stack, scarred but holding; young crewman unhurt); 8 drinker bodies unlooted; the well went silent and the Star Mark on the brood adult vanished (adult likely dead); Ashe killed the adult and climbed out (untouched, just ichor-stained and annoyed by the climb; silver vs bronze is an errand); split deal: monster parts to Ashe for the Society, anything that makes Nate stronger to Nate; the chamber should be clear; the pool is fresh water, half a lake (Kessler now interested); Nate and Ashe are in the chamber (adult dead with a spear hole through its head, looted: corpse gone in motes, Ashe must explain it to the Society; all loot went into Pocket Space (Ashe's kill, looted with his permission); Nate handed Ashe all his share of the monster parts (6 bronze chitin plates, 4 leg segments, 1 mandible pair) (Ashe stored them in a dimensional satchel; will tell the Society 'an iron-ranker ate it'); in the pool's shallows, dozens of fist-sized pale sacs where new drinkers are manifesting (not eggs; the hoarded pool became dense water magic, so drinkers keep spawning while it stays dense); Nate cleared every sac with Thunderhead and Gatling Hammer (nothing hatched: each Charged Invictus hit crackled through the water and popped a knot of sacs); the pool is still dense and will make more within about a month if left alone; the pool rippled once with no wind; Ashe drank it: cold and clean, the barrels go up full by bucket and rope; Ashe will report the dense pool to the Society at the Dry Wells (a ritualist to thin it, about a month's grace); source found: a small water aperture (door-sized hole to a water dimension) in a crack about 15 ft under the far end; it keeps the pool dense and spawning, and is why wells for 20 miles went dry (the water ran downhill to it); Ashe: the Society will want it badly, others more; Barrels filled, convoy moved north at midday; Ashe is writing two reports (Society and a shorter one for Kessler); late afternoon: the second and last relay station (Old Brenna's), about two days by barge south of the astral space (arrival around day 151), has its gate open, smoke behind the walls, empty signal tower; Kessler halted the convoy; Ashe senses five people inside, alive, lying down, barely moving, nothing hostile; the cookfire smoke went out; Ashe stays with the barges (possible bait); Nate goes in with Tamsin, Pell and Idris (bow) to look at everything; inside: stew over a dead fire, five dying of thirst laid on cots on purpose, the cistern (10 ft across) full and uncovered 20 ft away; Brenna: 'Don't let the boy drink.'; Kessler: 'That's three times now, outworlder. Don't make it a habit.' Nate agreed: fill every barrel, go up, tell Kessler the monster's dead and the water's good, NOT where it comes from (Ashe fears a cart and a knife); barge-sized moult smashed; pool wide as a town square, cool damp air); 8 drinker bodies left unlooted at Mallow's Cup; a large still pool of water behind it (where the well's water went); half a dozen charging Nate; Ashe fighting, Kessler waking camp; Ashe noticed the body vanish at Nate's touch: 'I'm not asking. Yet.'). Convoy still ~2 h from hardpan; no lightning on the ground today. Ashe's terms: Nate now rides the lead barge with Ashe (still on Kessler's team, sent back when needed); no starlight after dark unless Ashe asks.",
+  "next": "Fourth rider: likely in the Dry Wells camp, signalling the mesa from the north ridge; Danielle is keeping Nate in camp as bait while silvers raid the mesa tonight. Bonus open: learn who made the circle-and-wave mark.\nDry Wells: enter the desert astral space; learn why the water is failing; keep Team Kessler alive.\nDanielle has the anchor stone and has called the Magic Society ritualists; she's marked the delta tunnel, Mallow's Cup and the relay station on her map.\nCircle-with-a-wave maker: a polite, ink-fingered Greenstone man with two guards and a green-sealed 'Waterworks survey' paper went north, asking after outworlders. A light flashed twice in the north on night 149.\nMallow's Cup: the water aperture under the pool keeps it dense; it will spawn again in about a month without a ritualist.\nIdris is owed a daylight aiming lesson with the mirror he bought.\nAshe knows about Nate's loot ability and isn't asking yet; Kessler and the convoy know Nate is an outworlder.\nThe Reader (a robed sand-caster, likely silver+) knows Nate's name.\nSeven: dinner promise, and she'll tell him her real name.\nStill open in Greenstone: Rufus's private talk, Farrah's opportunity, Vance's book, Tobin and the watchers, Hollis and the Turning Millstone, the Lightning Essence decision, and waiting for Arella.",
   "about": "Nate Maray's campaign sheet. Edit this file after each scene and set rev to a new string. Equip, loadouts, and pinned tabs stay on the phone. See DATA_SCHEMA.md.",
-  "coins": "1 silver · 5453 iron · 330 lesser",
+  "coins": "1 silver · 6143 iron · 330 lesser",
   "racial": [
     {
       "name": "Relentless Momentum",
@@ -4964,21 +4972,21 @@
   "vitals": [
     {
       "pct": 100,
-      "note": "Unhurt.",
+      "note": "Right palm still paper-dry from the cistern stone, but no longer hurting.",
       "tone": "health",
       "label": "HEALTH",
       "value": "100%"
     },
     {
       "pct": 100,
-      "note": "Recovered over three hours of bucket work, midday day 149.",
+      "note": "About a dozen Star Mark hops (2% each) north from Dry Wells, but Second Wind kept recovery at resting speed while moving, so back to full by mid-afternoon day 151.",
       "tone": "mana",
       "label": "MANA",
       "value": "100%"
     },
     {
       "pct": 100,
-      "note": "Recovered on the afternoon walk north, day 149.",
+      "note": "Hours of running across the dunes; Second Wind kept recovery at resting speed, full by mid-afternoon day 151.",
       "tone": "stamina",
       "label": "STAMINA",
       "value": "100%"
@@ -5053,7 +5061,7 @@
     }
   ],
   "identity": {
-    "asOf": "Late afternoon, day 149 in this world, desert convoy (second relay station rise).",
+    "asOf": "Dusk, day 151 in this world, Dry Wells camp.",
     "name": "Nate Maray",
     "rank": "Iron rank",
     "slots": [
@@ -5081,25 +5089,31 @@
     "kicker": "AETHER SYSTEM · OUTWORLDER",
     "essenceLine": "4 of 4 essences"
   },
-  "location": "In the main room of Brenna's relay station in the late afternoon of day 149, beside five parched people on cots, with Old Brenna gripping his wrist and the full cistern outside the window.",
+  "location": "In the Dry Wells command tent at dusk on day 151, after reporting the mesa to Danielle Geller, who is keeping him in camp as bait for the fourth rider while silvers go to the mesa.",
   "missions": [
     {
       "kind": "SYSTEM",
+      "name": "Follow the Line",
+      "detail": "Landed morning day 151 in the Dry Wells command tent when Nate agreed to Danielle Geller's scouting job, with Ashe and Farrah Hurin trailing at a distance. Accepted mid-morning day 151 as Nate left camp. Main: follow the anchor stone's line north 1/1 (afternoon day 151); find where the twin stone sits 1/1 (on a stone plinth atop a flat-topped dark red mesa about four miles north of the cold camp, sitting in a puddle under a canvas awning beside a signal mirror; afternoon day 151); learn who guards it 1/1 (afternoon day 151, seen through Starward Gaze, ranks unknown: a bored lookout with a short bow minding the mirror; two big men with swords playing dice, likely Brenna's two guards; the ink-fingered man in a neat desert coat testing the puddle with a glass rod and writing in a notebook; three heidels with fitted city claw caps tethered by a water trough in the cleft below the goat path, plus an empty fourth tether); return and report to Danielle Geller 1/1 (command tent, dusk day 151; MAIN COMPLETE, rewards auto-deposited: 300 + 40 unlisted iron, 1 Water Quintessence, Duskveil Hood). Bonus and hidden still open. Optional: reach the twin and get back without being noticed 1/1 (slipped off the dune unseen and mark-chained back to Dry Wells by dusk day 151; OPTIONAL COMPLETE, 1 Wind Quintessence auto-deposited). Bonus: learn who made the circle-and-wave mark 0/1. Hidden: ??? Rewards: 300 iron spirit coins, 1 Water Quintessence, 1 iron-rank equipment piece (main); 1 Wind Quintessence (optional); 60 iron and 1 Dark Quintessence (bonus); hidden reward unknown.",
+      "status": "ACTIVE"
+    },
+    {
+      "kind": "SYSTEM",
       "name": "Dry Wells",
-      "detail": "Landed late afternoon day 144 in the big suite at Sailor's Watch when Nate told Rufus he would take his place on Danielle Geller's iron roster. Nate is in the iron contingent; the expedition assembles in front of the Adventure Society administration building, departs at first light on day 146 (Society notice posts day 145). Main: march north with the expedition 1/1 (expedition departed at sunrise, day 146); enter the desert astral space 0/1; learn why the desert's water is failing 0/1. Optional: put what Nate saw in the eastern delta tunnel in front of Danielle Geller 0/1. Bonus: come home with every member of Nate's assigned iron team (Team Kessler: Owen Kessler, Tamsin Varrow, Pell Corrin, Idris Quell, Sabeline Torvo) alive 0/1. Hidden: ??? Rewards: 400 iron spirit coins, 2 Water Quintessence, 1 Earth Quintessence, 1 iron-rank equipment piece (main); 1 Wind Quintessence (optional); 1 Awakening Stone (bonus); hidden reward unknown.",
+      "detail": "Landed late afternoon day 144 in the big suite at Sailor's Watch when Nate told Rufus he would take his place on Danielle Geller's iron roster. Nate is in the iron contingent; the expedition assembles in front of the Adventure Society administration building, departs at first light on day 146 (Society notice posts day 145). Main: march north with the expedition 1/1 (expedition departed at sunrise, day 146); enter the desert astral space 0/1; learn why the desert's water is failing 0/1. Optional: put what Nate saw in the eastern delta tunnel in front of Danielle Geller 1/1 (told her in the Dry Wells command tent, morning day 151; OPTIONAL COMPLETE, 1 Wind Quintessence + 15 unlisted iron auto-deposited). Bonus: come home with every member of Nate's assigned iron team (Team Kessler: Owen Kessler, Tamsin Varrow, Pell Corrin, Idris Quell, Sabeline Torvo) alive 0/1. Hidden: ??? Rewards: 400 iron spirit coins, 2 Water Quintessence, 1 Earth Quintessence, 1 iron-rank equipment piece (main); 1 Wind Quintessence (optional); 1 Awakening Stone (bonus); hidden reward unknown.",
       "status": "ACTIVE"
     },
     {
       "kind": "SYSTEM",
       "name": "The Empty Tower",
-      "detail": "Landed late afternoon day 149 on the dune rise above Brenna's relay station (the second and last) when Nate agreed to go in with Kessler's team and look at everything. Main: search the relay station 0/1; learn what happened to the five people inside 0/1. Optional: get all five out alive 0/5. Bonus: no one on Kessler's team is hurt inside the station 0/1. Hidden: ??? Rewards: 90 iron spirit coins, 1 Earth Quintessence (main); 1 Water Quintessence, 1 Lesser Healing Potion (optional); Signal Mirror, iron rank (bonus; a hand mirror whose flash can be seen 10 miles away in daylight and can be shown only to whoever you aim it at); hidden reward unknown.",
-      "status": "ACTIVE"
+      "detail": "Landed late afternoon day 149 on the dune rise above Brenna's relay station (the second and last) when Nate agreed to go in with Kessler's team and look at everything. Main: search the relay station 1/1 (found a ring of symbols scratched under the cistern lid around a small dark stone, lifting water skyward, late afternoon day 149); learn what happened to the five people inside 1/1 (a carved circle under the cistern lid drew the water skyward and made every cup leave them thirstier; Nate removed its anchor stone and the circle went dark, late afternoon day 149; MAIN COMPLETE, rewards auto-deposited). Optional: get all five out alive 5/5 (stretchered out, drinking barrel water from Mallow's Cup, late afternoon day 149; OPTIONAL COMPLETE, 1 Water Quintessence and 1 healing potion auto-deposited). Bonus: no one on Kessler's team is hurt inside the station 1/1 (search finished and the barges brought inside the walls with no one hurt, night day 149; BONUS COMPLETE, Signal Mirror auto-deposited). Hidden (revealed): learn who tampered with the cistern 1/1 (Brenna: three riders at dusk on day 146, a polite ink-fingered man with a Greenstone accent and two guards, carrying a 'Waterworks survey' paper with a green wax seal; they spent an hour at the cistern lid, left north before dawn, and asked whether any outworlders had come through; late afternoon day 149; HIDDEN COMPLETE, rewards auto-deposited). Rewards: 90 iron spirit coins, 1 Earth Quintessence (main); 1 Water Quintessence, 1 Lesser Healing Potion (optional); Signal Mirror, iron rank (bonus; a hand mirror whose flash can be seen 10 miles away in daylight and can be shown only to whoever you aim it at); Waterseeker Charm, iron rank, and 60 iron spirit coins (hidden). Paid: 90 iron + 20 unlisted iron, 1 Earth Quintessence. Hidden paid: 60 iron + 15 unlisted iron, Waterseeker Charm. Bonus paid: Signal Mirror. MISSION COMPLETE.",
+      "status": "COMPLETE"
     },
     {
       "kind": "SYSTEM",
       "name": "Full Barrels",
-      "detail": "Landed early morning day 149 in the brood chamber under Mallow's Cup when Nate agreed to Ashe's plan: fill the convoy's barrels from the pool, go up, and keep the aperture quiet. Main: fill every barrel on the convoy's barges from the pool 1/1 (about forty barrels by bucket and pulley, last one sealed midday day 149; MAIN COMPLETE, rewards auto-deposited). Optional: tell Kessler the monster is dead and the water is good 1/1 (at the well lip, midday day 149; OPTIONAL COMPLETE, 1 Earth Quintessence auto-deposited). Bonus: the aperture stays secret from the convoy until Ashe reports it to the Society at the Dry Wells 0/1. Hidden: ??? Rewards: 70 iron spirit coins, 1 Water Quintessence (main); 1 Earth Quintessence (optional); Oasis Flask, iron rank (bonus; holds a gallon, and water in it stays cool and clean); hidden reward unknown. Paid: 70 iron + 20 unlisted iron, 1 Water Quintessence; optional 1 Earth Quintessence. Bonus and hidden stay open until Ashe reports to the Society at the Dry Wells.",
-      "status": "ACTIVE"
+      "detail": "Landed early morning day 149 in the brood chamber under Mallow's Cup when Nate agreed to Ashe's plan: fill the convoy's barrels from the pool, go up, and keep the aperture quiet. Main: fill every barrel on the convoy's barges from the pool 1/1 (about forty barrels by bucket and pulley, last one sealed midday day 149; MAIN COMPLETE, rewards auto-deposited). Optional: tell Kessler the monster is dead and the water is good 1/1 (at the well lip, midday day 149; OPTIONAL COMPLETE, 1 Earth Quintessence auto-deposited). Bonus: the aperture stays secret from the convoy until Ashe reports it to the Society at the Dry Wells 1/1 (reported to Danielle Geller in the Dry Wells command tent with Ashe present, morning day 151; BONUS COMPLETE, Oasis Flask auto-deposited). Hidden (revealed): bring the convoy's barrels of Mallow's Cup water all the way to the Dry Wells 1/1 (barges landed at the Dry Wells, morning day 151; HIDDEN COMPLETE). Rewards: 70 iron spirit coins, 1 Water Quintessence (main); 1 Earth Quintessence (optional); Oasis Flask, iron rank (bonus; holds a gallon, and water in it stays cool and clean); 40 iron spirit coins and 1 Water Quintessence (hidden). Paid: 70 iron + 20 unlisted iron, 1 Water Quintessence; optional 1 Earth Quintessence. Bonus paid: Oasis Flask. Hidden paid: 40 iron + 10 unlisted iron, 1 Water Quintessence. MISSION COMPLETE.",
+      "status": "COMPLETE"
     },
     {
       "kind": "SYSTEM",
@@ -5675,10 +5689,10 @@
     }
   ],
   "worldTime": {
-    "day": 149,
-    "time": "Late afternoon",
-    "detail": "Late afternoon; Nate inside Brenna's relay station with Tamsin, Pell and Idris.",
-    "dayLabel": "149 days in this world"
+    "day": 151,
+    "time": "Dusk",
+    "detail": "Dry Wells command tent after the mesa report; silvers head to the mesa tonight while Nate stays in camp to draw out the fourth rider.",
+    "dayLabel": "151 days in this world"
   },
   "abilityMeta": {
     "slotsLabel": "LIGHTNING 4/5 · STAR 4/5 · WIND 4/5 · COMET 4/5 AWAKENED",
