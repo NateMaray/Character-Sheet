@@ -1274,7 +1274,7 @@
       "mountains": "M 490 248 l 12 -20 l 12 20 M 512 252 l 10 -16 l 10 16 M 525 258 l 9 -14 l 9 14"
     },
     "battle": {
-      "note": "Three iron-rank ambushers sensed by Danielle in the canopy about 200 ft downstream of the leaning tree: two over the left bank, one over the right. Big, with long reach (the scratches 8 ft up). Danielle and Hesketh are holding at the leaning tree.",
+      "note": "Ambush cleared: three canopy ambushers killed and looted on the stream below the leaning tree. Danielle and Hesketh unharmed at the leaning tree.",
       "title": "Astral space: the stream below Danielle's camp",
       "width": 600,
       "allies": [
@@ -1329,9 +1329,9 @@
         }
       ],
       "player": {
-        "x": 320,
-        "y": 300,
-        "label": "You (in the stream)"
+        "x": 330,
+        "y": 270,
+        "label": "You"
       },
       "reveal": [
         {
@@ -1349,44 +1349,7 @@
         "ry": 180
       },
       "compass": "N ↑",
-      "enemies": [
-        {
-          "r": 14,
-          "x": 200,
-          "y": 250,
-          "id": "canopy_l1",
-          "name": "Canopy ambusher (near, left bank)",
-          "rank": "Iron (Danielle's aura sense)",
-          "size": "Longer than a man, mostly arms",
-          "tone": "neutral",
-          "type": "Mottled grey-green, moss-furred hide like wet bark; three forearm-length hooked claws per hand; flat wide head hanging upside down.",
-          "status": "Dead: half in the stream below its branch."
-        },
-        {
-          "r": 14,
-          "x": 310,
-          "y": 295,
-          "id": "canopy_l2",
-          "name": "Canopy ambusher (left bank)",
-          "rank": "Iron (Danielle's aura sense)",
-          "size": "Large, long reach",
-          "tone": "neutral",
-          "type": "Unknown canopy creature; climbs, claws.",
-          "status": "Dead: smashed into the stream."
-        },
-        {
-          "r": 14,
-          "x": 330,
-          "y": 310,
-          "id": "canopy_r1",
-          "name": "Canopy ambusher (right bank)",
-          "rank": "Iron (Danielle's aura sense)",
-          "size": "Large, long reach",
-          "tone": "neutral",
-          "type": "Unknown canopy creature; climbs, claws.",
-          "status": "Dead: face-down in the stream short of the leaning tree."
-        }
-      ],
+      "enemies": [],
       "fogOverlay": 0.3
     },
     "charted": [
@@ -4150,7 +4113,7 @@
       }
     ]
   },
-  "rev": "2026-11-23-aether-1023",
+  "rev": "2026-11-23-aether-1030",
   "gear": {
     "doll": [
       [
@@ -4202,9 +4165,9 @@
         "slot": ""
       },
       {
-        "qty": 8,
+        "qty": 9,
         "name": "Mana potion (everyday, iron rank)",
-        "note": "From Jory Tillman, 4 iron each. Space them out; no mana potion while coin magic is still in you. 1 drunk at Osric's hut before the big frog fight (afternoon day 109). 1 drunk mid-fight against the marsh hydra (early afternoon day 114).",
+        "note": "From Jory Tillman, 4 iron each. Space them out; no mana potion while coin magic is still in you. 1 drunk at Osric's hut before the big frog fight (afternoon day 109). 1 drunk mid-fight against the marsh hydra (early afternoon day 114). +1 Waiting Downstream hidden (late morning day 152).",
         "slot": ""
       },
       {
@@ -4220,9 +4183,9 @@
         "slot": ""
       },
       {
-        "qty": 22,
+        "qty": 23,
         "name": "Earth Quintessence",
-        "note": "Iron rank, common. 4 prior + 1 from Something in the Cellar reward + 1 looted from the 7-foot Rat Gorger (midday day 107). +1 from Something in the Reeds bonus (mid-afternoon day 109). +1 Drum in the Tall Grass reward (day 109). +1 Bigger Fish bonus (mid-afternoon day 109). +1 looted from the high-iron thorny-tongue frog, north channel (afternoon day 109). +1 Up the Cut bonus (sunset day 109). +1 Loose in the Stables reward (dusk day 146). +1 Hold the Stern reward (late afternoon day 147). +1 Call the Gap main (late morning day 148). +1 Mallow's Cup main (early morning day 149). +1 Hold the Well optional (early morning day 149). +1 Conspicuous bonus (night day 151). +1 Follow the Stream main (late morning day 152).",
+        "note": "Iron rank, common. 4 prior + 1 from Something in the Cellar reward + 1 looted from the 7-foot Rat Gorger (midday day 107). +1 from Something in the Reeds bonus (mid-afternoon day 109). +1 Drum in the Tall Grass reward (day 109). +1 Bigger Fish bonus (mid-afternoon day 109). +1 looted from the high-iron thorny-tongue frog, north channel (afternoon day 109). +1 Up the Cut bonus (sunset day 109). +1 Loose in the Stables reward (dusk day 146). +1 Hold the Stern reward (late afternoon day 147). +1 Call the Gap main (late morning day 148). +1 Mallow's Cup main (early morning day 149). +1 Hold the Well optional (early morning day 149). +1 Conspicuous bonus (night day 151). +1 Follow the Stream main (late morning day 152). +1 looted from a canopy ambusher, stream below Danielle's camp (late morning day 152).",
         "slot": ""
       },
       {
@@ -4244,7 +4207,7 @@
         "slot": ""
       },
       {
-        "qty": 8,
+        "qty": "9",
         "name": "Wind Quintessence",
         "note": "Iron rank, common. Crafting material: magic condensed into the essence of wind; a component for ritual magic, alchemy, and forging. Reward from Rearranged Furniture, morning day 104. +1 A Quiet House optional (day 144). +1 Hold the Stern bonus (late afternoon day 147). +1 Call the Gap bonus (late morning day 148). +1 Follow the Line optional (dusk day 151). +1 Conspicuous optional (night day 151). +1 Running Water optional (night day 151).",
         "slot": ""
@@ -4304,9 +4267,9 @@
         "slot": ""
       },
       {
-        "qty": 2,
+        "qty": 3,
         "name": "Monster Core (Iron)",
-        "note": "Iron rank. Looted from the many-legged steam-breathing desert monster, relay station east gap (dusk day 146).",
+        "note": "Iron rank. Looted from the many-legged steam-breathing desert monster, relay station east gap (dusk day 146). +1 looted from a canopy ambusher, stream below Danielle's camp (late morning day 152).",
         "slot": ""
       },
       {
@@ -4316,15 +4279,15 @@
         "slot": ""
       },
       {
-        "qty": 3,
+        "qty": 4,
         "name": "Fire Quintessence",
-        "note": "Iron rank, common. Crafting material: magic condensed into the essence of fire. Looted from the many-legged steam-breathing desert monster, relay station east gap (dusk day 146). +1 Running Water hidden (night day 151).",
+        "note": "Iron rank, common. Crafting material: magic condensed into the essence of fire. Looted from the many-legged steam-breathing desert monster, relay station east gap (dusk day 146). +1 Running Water hidden (night day 151). +1 Waiting Downstream optional (late morning day 152).",
         "slot": ""
       },
       {
-        "qty": 2,
+        "qty": 3,
         "name": "Dark Quintessence",
-        "note": "Iron rank, common. Crafting material: magic condensed into the essence of darkness. Eyes in the Dark reward (past midnight day 147). +1 Conspicuous hidden (night day 151).",
+        "note": "Iron rank, common. Crafting material: magic condensed into the essence of darkness. Eyes in the Dark reward (past midnight day 147). +1 Conspicuous hidden (night day 151). +1 looted from a canopy ambusher, stream below Danielle's camp (late morning day 152).",
         "slot": ""
       },
       {
@@ -4434,6 +4397,18 @@
         "name": "Ember Salve",
         "note": "Iron rank. A small tin of warm, waxy orange salve; rubbed into a wound it stops bleeding and eases pain quickly. Waiting Downstream main reward (late morning day 152).",
         "slot": ""
+      },
+      {
+        "qty": 3,
+        "name": "Canopy ambusher claws",
+        "note": "Iron rank. Hooked claws about a forearm long, from the moss-hided canopy ambushers on the stream below Danielle's camp (late morning day 152). Crafting material.",
+        "slot": ""
+      },
+      {
+        "qty": 1,
+        "name": "Homing Compass",
+        "note": "Iron rank. A battered brass compass whose needle always points to the last place you slept. Waiting Downstream bonus reward (late morning day 152).",
+        "slot": ""
       }
     ],
     "outfits": [
@@ -4498,7 +4473,8 @@
     "borrowed": [
       "Foreman's lamp",
       "On Unsolicited Accords",
-      "Penhallow's seeker vial"
+      "Penhallow's seeker vial",
+      "Hesketh's satchel"
     ],
     "equipped": [
       {
@@ -5088,7 +5064,7 @@
   },
   "next": "Follow the Stream: the team is on the second island and searching it. Nate is scouting the right-hand beach round to the middle; anything built, carved or dug, he leaves alone and fetches Kessler. The report to Danielle's river camp is still owed.\nThe lamp (hired signaller, caught night 151): her crew was hired to hold the stone for a buyer; the payers seal in green wax, which Penhallow names as the Greenstone Waterworks office seal; the stone's owners want it back before the new moon (about 9 days, so around day 160). Bonus open: learn who made the circle-and-wave mark.\nTwin stone: in Pocket Space under Danielle's order (out only on her say). Orsell's ink binding is a siphon built to draw, keyed to the dark of the moon.\nLighthouse: main objectives done. Orsell escaped and is now Corvan's problem, with two silvers left at the wells. The cut is a slot canyon about 4 miles east with a cold firepit (Ashe and Farrah); what it's for is still unknown. The bonus (last line unwritten past the new moon) and the optional (what the cut is for) are still open.\nBag man: in Society custody under Danielle's guard (protection, not a pardon). Penhallow still wants to read the twin's binding.\nSympathetic residue: Nate carries a faint trace of the keyed anchor stone (smells like a well bucket); Penhallow says it fades in about a week, but the right ritual could track him. Danielle now calls him a lead, not bait.\nDry Wells: entered the astral space (a jungle) through a stable water aperture; two other apertures blinked out. Still to do: learn why the apertures and water are failing, and keep Team Kessler alive.\nDanielle has the anchor stone and has called the Magic Society ritualists; she's marked the delta tunnel, Mallow's Cup and the relay station on her map.\nCircle-with-a-wave maker: a polite, ink-fingered Greenstone man with two guards and a green-sealed 'Waterworks survey' paper went north, asking after outworlders. A light flashed twice in the north on night 149.\nMallow's Cup: the water aperture under the pool keeps it dense; it will spawn again in about a month without a ritualist.\nIdris is owed a daylight aiming lesson with the mirror he bought.\nAshe knows about Nate's loot ability and isn't asking yet; Kessler and the convoy know Nate is an outworlder.\nThe Reader (a robed sand-caster, likely silver+) knows Nate's name.\nSeven: dinner promise, and she'll tell him her real name.\nStill open in Greenstone: Rufus's private talk, Farrah's opportunity, Vance's book, Tobin and the watchers, Hollis and the Turning Millstone, the Lightning Essence decision, and waiting for Arella.",
   "about": "Nate Maray's campaign sheet. Edit this file after each scene and set rev to a new string. Equip, loadouts, and pinned tabs stay on the phone. See DATA_SCHEMA.md.",
-  "coins": "1 silver · 7558 iron · 330 lesser",
+  "coins": "1 silver · 7607 iron · 330 lesser",
   "racial": [
     {
       "name": "Relentless Momentum",
@@ -5159,14 +5135,14 @@
       }
     ],
     "missionNames": [
-      "What the Marsh Kept",
-      "The Drowned Lamps",
+      "Hunter's Road IV",
+      "Follow the Stream",
+      "Lighthouse",
+      "Follow the Line",
+      "Dry Wells",
       "Putting a Lid on It",
       "Grinding the Stone",
-      "North road hedgehogs",
-      "Something in the Reeds",
-      "Up the Cut",
-      "Hunter's Road III"
+      "North road hedgehogs"
     ]
   },
   "vitals": [
@@ -5178,18 +5154,18 @@
       "value": "100%"
     },
     {
-      "pct": 36,
-      "note": "Stream ambush, late morning day 152: Star Mark three times (2% each), Arc Step three times (4% each), Constellation (10%).",
+      "pct": 44,
+      "note": "Crossing to island 1, noon day 152: Stormveil conjured (5%), Arc Step twice (4% each), about a minute of upkeep gliding (1%). Stormveil still up.",
       "tone": "mana",
       "label": "MANA",
-      "value": "36%"
+      "value": "44%"
     },
     {
-      "pct": 87,
-      "note": "Gatling Hammer and repeated thrown Invictus on the three canopy ambushers, late morning day 152.",
+      "pct": 100,
+      "note": "Recovered on the walk upstream, noon day 152.",
       "tone": "stamina",
       "label": "STAMINA",
-      "value": "87%"
+      "value": "100%"
     }
   ],
   "profile": [
@@ -5207,7 +5183,7 @@
     },
     {
       "label": "Build",
-      "value": "6'2\", tall and lean, completely hairless"
+      "value": "6'2\", tall and lean, wavy medium-brown hair (regrown since arrival)"
     },
     {
       "label": "Eyes",
@@ -5215,7 +5191,7 @@
     },
     {
       "label": "Gear",
-      "value": "Gilbert's bespoke armour set (midnight-blue wrap vest with brown leather straps, steel-grey undershirt, charcoal trousers, brown leather bracers), socks, honey-brown pebble-buck running shoes"
+      "value": "Gilbert's bespoke armour set (midnight-blue wrap vest with brown leather straps, steel-grey undershirt, charcoal trousers, brown leather bracers), socks, midnight-blue river-lizard hide boots, Mirehide Wraps, Desert-Walker's Cooling Band; Invictus"
     },
     {
       "label": "Allies",
@@ -5261,7 +5237,7 @@
     }
   ],
   "identity": {
-    "asOf": "Late morning, day 152 in this world, island beach in the jungle astral space.",
+    "asOf": "Noon, day 152 in this world, island 1's beach in the jungle astral space.",
     "name": "Nate Maray",
     "rank": "Iron rank",
     "slots": [
@@ -5289,18 +5265,24 @@
     "kicker": "AETHER SYSTEM · OUTWORLDER",
     "essenceLine": "4 of 4 essences"
   },
-  "location": "Falling 30 ft toward the shin-deep, rocky stream below the leaning tree, late morning on day 152, with all three canopy ambushers dead.",
+  "location": "On island 1's beach holding Hesketh's satchel, Stormveil up, while Danielle swims Hesketh across the strait, noon on day 152.",
   "missions": [
     {
       "kind": "SYSTEM",
       "name": "Waiting Downstream",
-      "detail": "Landed late morning day 152 at the leaning tree, when Nate took on the three iron-rank ambushers Danielle sensed in the canopy about 200 ft downstream. Main: kill the three ambushers 3/3 (first: Star Mark and Gatling Hammer; second, the one that went for the leaning tree: Arc Steps, three Constellation motes and thrown Invictus; third: Arc Step up through it and thrown Invictus from above as it fell). Optional: Danielle never has to step in 0/1. Bonus: Hesketh comes through untouched 0/1. Hidden: ??? Rewards: 120 iron spirit coins, 1 tin of Ember Salve (main); 1 Fire Quintessence (optional); 1 Homing Compass (bonus); hidden reward unknown. Main complete late morning day 152; optional and bonus pending the end of the fight. Paid: main (120 iron, 1 tin of Ember Salve) plus 30 iron unlisted.",
+      "detail": "Landed late morning day 152 at the leaning tree, when Nate took on the three iron-rank ambushers Danielle sensed in the canopy about 200 ft downstream. Main: kill the three ambushers 3/3 (first: Star Mark and Gatling Hammer; second, the one that went for the leaning tree: Arc Steps, three Constellation motes and thrown Invictus; third: Arc Step up through it and thrown Invictus from above as it fell). Optional: Danielle never has to step in 1/1. Bonus: Hesketh comes through untouched 1/1. Hidden: take no wounds in the fight 1/1. Rewards: 120 iron spirit coins, 1 tin of Ember Salve (main); 1 Fire Quintessence (optional); 1 Homing Compass (bonus); 1 iron-rank mana potion (hidden). Main complete late morning day 152; Paid: main (120 iron, 1 tin of Ember Salve) plus 30 iron unlisted. Optional, bonus and hidden met; paid 1 Fire Quintessence, 1 Homing Compass, 1 iron-rank mana potion.",
+      "status": "COMPLETE"
+    },
+    {
+      "kind": "SYSTEM",
+      "name": "Hunter's Road IV",
+      "detail": "Landed late morning day 152 at the leaning tree on the stream below Danielle's camp. Objective: slay one-star monsters 0/75. Rewards on completion: 750 iron spirit coins, 2 Lightning Quintessence, 1 Wind Quintessence, 1 Awakening Stone, and an iron-rank equipment item.",
       "status": "ACTIVE"
     },
     {
       "kind": "SYSTEM",
       "name": "Follow the Stream",
-      "detail": "Landed morning day 152 in the jungle astral space when Nate joined Team Kessler to follow their assigned stream. Main: follow Team Kessler's stream to its source or end 1/1 (it empties onto a pebbly beach facing a chain of islands, late morning day 152); report what you find at Danielle's river camp 1/1 (island two clean, team crossing to three; late morning day 152). Optional: mark the stream's route and any branches 0/1. Bonus: bring back a sample of whatever is at the stream's source 0/1. Hidden: ??? Rewards: 150 iron spirit coins, 1 Earth Quintessence, 1 Whetstone of Keen Edges (main); 1 Wind Quintessence (optional); 1 Dark Quintessence (bonus); hidden reward unknown. Main objectives complete late morning day 152; mission stays active for the optional and the bonus. Paid: main (150 iron, 1 Earth Quintessence, Whetstone of Keen Edges) plus 25 iron unlisted.",
+      "detail": "Landed morning day 152 in the jungle astral space when Nate joined Team Kessler to follow their assigned stream. Main: follow Team Kessler's stream to its source or end 1/1 (it empties onto a pebbly beach facing a chain of islands, late morning day 152); report what you find at Danielle's river camp 1/1 (island two clean, team crossing to three; late morning day 152). Optional: mark the stream's route and any branches 1/1 (notched from the leaning tree to the beach, two dead-end game-trail branches included, noon day 152). Bonus: bring back a sample of whatever is at the stream's source 0/1. Hidden: ??? Rewards: 150 iron spirit coins, 1 Earth Quintessence, 1 Whetstone of Keen Edges (main); 1 Wind Quintessence (optional); 1 Dark Quintessence (bonus); hidden reward unknown. Main objectives complete late morning day 152; mission stays active for the optional and the bonus. Paid: main (150 iron, 1 Earth Quintessence, Whetstone of Keen Edges) plus 25 iron unlisted. Optional paid noon day 152: 1 Wind Quintessence plus 15 iron unlisted.",
       "status": "ACTIVE"
     },
     {
@@ -5324,7 +5306,7 @@
     {
       "kind": "SYSTEM",
       "name": "Follow the Line",
-      "detail": "Landed morning day 151 in the Dry Wells command tent when Nate agreed to Danielle Geller's scouting job, with Ashe and Farrah Hurin trailing at a distance. Accepted mid-morning day 151 as Nate left camp. Main: follow the anchor stone's line north 1/1 (afternoon day 151); find where the twin stone sits 1/1 (on a stone plinth atop a flat-topped dark red mesa about four miles north of the cold camp, sitting in a puddle under a canvas awning beside a signal mirror; afternoon day 151); learn who guards it 1/1 (afternoon day 151, seen through Starward Gaze; Farrah, from half a mile back, read the two swordsmen as bronze and couldn't read the scribbler at all (folded, probably silver): a bored lookout with a short bow minding the mirror; two big men with swords playing dice, likely Brenna's two guards; the ink-fingered man in a neat desert coat testing the puddle with a glass rod and writing in a notebook; three heidels with fitted city claw caps tethered by a water trough in the cleft below the goat path, plus an empty fourth tether); return and report to Danielle Geller 1/1 (command tent, dusk day 151; MAIN COMPLETE, rewards auto-deposited: 300 + 40 unlisted iron, 1 Water Quintessence, Duskveil Hood). Bonus and hidden still open. Optional: reach the twin and get back without being noticed 1/1 (slipped off the dune unseen and mark-chained back to Dry Wells by dusk day 151; OPTIONAL COMPLETE, 1 Wind Quintessence auto-deposited). Bonus: learn who made the circle-and-wave mark 0/1. Hidden: ??? Rewards: 300 iron spirit coins, 1 Water Quintessence, 1 iron-rank equipment piece (main); 1 Wind Quintessence (optional); 60 iron and 1 Dark Quintessence (bonus); hidden reward unknown.",
+      "detail": "Landed morning day 151 in the Dry Wells command tent when Nate agreed to Danielle Geller's scouting job, with Ashe and Farrah Hurin trailing at a distance. Accepted mid-morning day 151 as Nate left camp. Main: follow the anchor stone's line north 1/1 (afternoon day 151); find where the twin stone sits 1/1 (on a stone plinth atop a flat-topped dark red mesa about four miles north of the cold camp, sitting in a puddle under a canvas awning beside a signal mirror; afternoon day 151); learn who guards it 1/1 (afternoon day 151, seen through Starward Gaze; Farrah, from half a mile back, read the two swordsmen as bronze and couldn't read the scribbler at all (folded, probably silver): a bored lookout with a short bow minding the mirror; two big men with swords playing dice, likely Brenna's two guards; the ink-fingered man in a neat desert coat testing the puddle with a glass rod and writing in a notebook; three heidels with fitted city claw caps tethered by a water trough in the cleft below the path, plus an empty fourth tether); return and report to Danielle Geller 1/1 (command tent, dusk day 151; MAIN COMPLETE, rewards auto-deposited: 300 + 40 unlisted iron, 1 Water Quintessence, Duskveil Hood). Bonus and hidden still open. Optional: reach the twin and get back without being noticed 1/1 (slipped off the dune unseen and mark-chained back to Dry Wells by dusk day 151; OPTIONAL COMPLETE, 1 Wind Quintessence auto-deposited). Bonus: learn who made the circle-and-wave mark 0/1. Hidden: ??? Rewards: 300 iron spirit coins, 1 Water Quintessence, 1 iron-rank equipment piece (main); 1 Wind Quintessence (optional); 60 iron and 1 Dark Quintessence (bonus); hidden reward unknown.",
       "status": "ACTIVE"
     },
     {
@@ -5811,7 +5793,7 @@
         "Bronze": "Deflected projectiles can be turned back along their path, weakened. (Magic Society record, nearest match; not guaranteed, revealed at rank-up.)",
         "Silver": "The scarf's lightening grows from gliding into true flight (Nate's only flight path). (Magic Society record, nearest match; not guaranteed, revealed at rank-up.)"
       },
-      "detail": "Conjure a scarf of storm cloud threaded with lightning. Worn, it deflects projectiles and blunts blows, more for each [Momentum] you hold, and lets you fall slowly and glide down safely. Shed it and the lightning crawls over your body, sharply raising your speed until it reweaves. Cost: Low mana [5%] to conjure, then very low mana [1%] per minute; Shed costs low mana per second. Cooldown: None; 10 seconds to reweave after a Shed.",
+      "detail": "Conjure a scarf of storm cloud threaded with lightning. Worn, it deflects projectiles and blunts blows, more for each [Momentum] you hold, and lets you fall slowly and glide down safely. Shed it and the lightning crawls over your body, sharply raising your speed until it reweaves. Cost: Low mana [5%] to conjure, then very low mana [1%] per minute; Shed costs low mana [2%] per second. Cooldown: None; 10 seconds to reweave after a Shed.",
       "essence": "Wind",
       "progress": 29
     },
@@ -5920,8 +5902,8 @@
   ],
   "worldTime": {
     "day": 152,
-    "time": "Late morning",
-    "detail": "Jungle astral space; the sun never sets. Team Kessler is at the end of its stream, on a beach facing a chain of islands.",
+    "time": "Noon",
+    "detail": "Jungle astral space; the sun never sets. On island 1's beach, Danielle swimming Hesketh across the strait behind.",
     "dayLabel": "152 days in this world"
   },
   "abilityMeta": {
