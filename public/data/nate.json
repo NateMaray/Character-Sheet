@@ -4113,7 +4113,7 @@
       }
     ]
   },
-  "rev": "2026-11-23-aether-1030",
+  "rev": "2026-11-23-aether-1033",
   "gear": {
     "doll": [
       [
@@ -4473,8 +4473,7 @@
     "borrowed": [
       "Foreman's lamp",
       "On Unsolicited Accords",
-      "Penhallow's seeker vial",
-      "Hesketh's satchel"
+      "Penhallow's seeker vial"
     ],
     "equipped": [
       {
@@ -5154,11 +5153,11 @@
       "value": "100%"
     },
     {
-      "pct": 44,
-      "note": "Crossing to island 1, noon day 152: Stormveil conjured (5%), Arc Step twice (4% each), about a minute of upkeep gliding (1%). Stormveil still up.",
+      "pct": 53,
+      "note": "Stormveil dropped on landing at island 2, noon day 152; recovering naturally on the beach walk to Team Kessler, early afternoon.",
       "tone": "mana",
       "label": "MANA",
-      "value": "44%"
+      "value": "53%"
     },
     {
       "pct": 100,
@@ -5237,7 +5236,7 @@
     }
   ],
   "identity": {
-    "asOf": "Noon, day 152 in this world, island 1's beach in the jungle astral space.",
+    "asOf": "Early afternoon, day 152 in this world, island 2's back beach in the jungle astral space.",
     "name": "Nate Maray",
     "rank": "Iron rank",
     "slots": [
@@ -5265,7 +5264,7 @@
     "kicker": "AETHER SYSTEM · OUTWORLDER",
     "essenceLine": "4 of 4 essences"
   },
-  "location": "On island 1's beach holding Hesketh's satchel, Stormveil up, while Danielle swims Hesketh across the strait, noon on day 152.",
+  "location": "On island 2's back beach with Danielle, Hesketh and Team Kessler, island 3 a quarter mile across the strait with Stormveil down, early afternoon on day 152.",
   "missions": [
     {
       "kind": "SYSTEM",
@@ -5902,8 +5901,8 @@
   ],
   "worldTime": {
     "day": 152,
-    "time": "Noon",
-    "detail": "Jungle astral space; the sun never sets. On island 1's beach, Danielle swimming Hesketh across the strait behind.",
+    "time": "Early afternoon",
+    "detail": "Jungle astral space; the sun never sets. Island 2's back beach with Danielle, Hesketh and Team Kessler, facing island 3 a quarter mile across the strait.",
     "dayLabel": "152 days in this world"
   },
   "abilityMeta": {
