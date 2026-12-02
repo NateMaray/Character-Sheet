@@ -4113,7 +4113,7 @@
       }
     ]
   },
-  "rev": "2026-11-23-aether-1033",
+  "rev": "2026-11-23-aether-1044",
   "gear": {
     "doll": [
       [
@@ -4165,9 +4165,9 @@
         "slot": ""
       },
       {
-        "qty": 9,
+        "qty": 8,
         "name": "Mana potion (everyday, iron rank)",
-        "note": "From Jory Tillman, 4 iron each. Space them out; no mana potion while coin magic is still in you. 1 drunk at Osric's hut before the big frog fight (afternoon day 109). 1 drunk mid-fight against the marsh hydra (early afternoon day 114). +1 Waiting Downstream hidden (late morning day 152).",
+        "note": "From Jory Tillman, 4 iron each. Space them out; no mana potion while coin magic is still in you. 1 drunk at Osric's hut before the big frog fight (afternoon day 109). 1 drunk mid-fight against the marsh hydra (early afternoon day 114). +1 Waiting Downstream hidden (late morning day 152). 1 drunk in the island 3 relay clearing before the recall run (early afternoon day 152).",
         "slot": ""
       },
       {
@@ -4473,7 +4473,8 @@
     "borrowed": [
       "Foreman's lamp",
       "On Unsolicited Accords",
-      "Penhallow's seeker vial"
+      "Penhallow's seeker vial",
+      "Danielle's recall note"
     ],
     "equipped": [
       {
@@ -5134,6 +5135,7 @@
       }
     ],
     "missionNames": [
+      "Recall",
       "Hunter's Road IV",
       "Follow the Stream",
       "Lighthouse",
@@ -5153,18 +5155,18 @@
       "value": "100%"
     },
     {
-      "pct": 53,
-      "note": "Stormveil dropped on landing at island 2, noon day 152; recovering naturally on the beach walk to Team Kessler, early afternoon.",
+      "pct": 65,
+      "note": "Recall run, early afternoon day 152: mana potion (+40%, remnant about 10 minutes, no potions or coins), Stormveil (5%), Arc Step x3 (12%), Star Mark on the dead white tree on island 2's far side (2%), about a minute of upkeep. Stormveil up, 1% a minute.",
       "tone": "mana",
       "label": "MANA",
-      "value": "53%"
+      "value": "65%"
     },
     {
-      "pct": 100,
-      "note": "Recovered on the walk upstream, noon day 152.",
+      "pct": 95,
+      "note": "Half-minute sprint across the strait on Stormveil with Quarry's Wake, early afternoon day 152.",
       "tone": "stamina",
       "label": "STAMINA",
-      "value": "100%"
+      "value": "95%"
     }
   ],
   "profile": [
@@ -5236,7 +5238,7 @@
     }
   ],
   "identity": {
-    "asOf": "Early afternoon, day 152 in this world, island 2's back beach in the jungle astral space.",
+    "asOf": "Early afternoon, day 152 in this world, island 3's crescent beach in the jungle astral space.",
     "name": "Nate Maray",
     "rank": "Iron rank",
     "slots": [
@@ -5264,13 +5266,19 @@
     "kicker": "AETHER SYSTEM · OUTWORLDER",
     "essenceLine": "4 of 4 essences"
   },
-  "location": "On island 2's back beach with Danielle, Hesketh and Team Kessler, island 3 a quarter mile across the strait with Stormveil down, early afternoon on day 152.",
+  "location": "Hitting the strait off island 3's crescent beach at a run on Stormveil, Star Mark on the bone-white dead tree on island 2's far side, carrying Danielle's recall note, early afternoon on day 152.",
   "missions": [
     {
       "kind": "SYSTEM",
       "name": "Waiting Downstream",
       "detail": "Landed late morning day 152 at the leaning tree, when Nate took on the three iron-rank ambushers Danielle sensed in the canopy about 200 ft downstream. Main: kill the three ambushers 3/3 (first: Star Mark and Gatling Hammer; second, the one that went for the leaning tree: Arc Steps, three Constellation motes and thrown Invictus; third: Arc Step up through it and thrown Invictus from above as it fell). Optional: Danielle never has to step in 1/1. Bonus: Hesketh comes through untouched 1/1. Hidden: take no wounds in the fight 1/1. Rewards: 120 iron spirit coins, 1 tin of Ember Salve (main); 1 Fire Quintessence (optional); 1 Homing Compass (bonus); 1 iron-rank mana potion (hidden). Main complete late morning day 152; Paid: main (120 iron, 1 tin of Ember Salve) plus 30 iron unlisted. Optional, bonus and hidden met; paid 1 Fire Quintessence, 1 Homing Compass, 1 iron-rank mana potion.",
       "status": "COMPLETE"
+    },
+    {
+      "kind": "SYSTEM",
+      "name": "Recall",
+      "detail": "Landed early afternoon day 152 in the relay-column clearing on island 3 when Danielle Geller handed Nate a silver-marked note recalling every search team. Accepted on the spot. Main: carry Danielle's note back to her river camp 0/1; put it in the hands of whoever minds the map table 0/1. Optional: reach camp without stopping to fight anything 0/1. Bonus: deliver the note within the hour 0/1. Hidden: ??? Rewards: 120 iron spirit coins, 1 Earth Quintessence, 1 jar of mending salve (main); 30 iron spirit coins, 1 waxed-cord hammock (optional); 1 Lightning Quintessence (bonus); hidden reward unknown.",
+      "status": "ACTIVE"
     },
     {
       "kind": "SYSTEM",
@@ -5792,7 +5800,7 @@
         "Bronze": "Deflected projectiles can be turned back along their path, weakened. (Magic Society record, nearest match; not guaranteed, revealed at rank-up.)",
         "Silver": "The scarf's lightening grows from gliding into true flight (Nate's only flight path). (Magic Society record, nearest match; not guaranteed, revealed at rank-up.)"
       },
-      "detail": "Conjure a scarf of storm cloud threaded with lightning. Worn, it deflects projectiles and blunts blows, more for each [Momentum] you hold, and lets you fall slowly and glide down safely. Shed it and the lightning crawls over your body, sharply raising your speed until it reweaves. Cost: Low mana [5%] to conjure, then very low mana [1%] per minute; Shed costs low mana [2%] per second. Cooldown: None; 10 seconds to reweave after a Shed.",
+      "detail": "Conjure a scarf of storm cloud threaded with lightning. Worn, it deflects projectiles and blunts blows, more for each [Momentum] you hold, lets you fall slowly and glide down safely, and lets you run across water as long as you keep your speed. Shed it and the lightning crawls over your body, sharply raising your speed until it reweaves. Cost: Low mana [5%] to conjure, then very low mana [1%] per minute; Shed costs low mana [2%] per second. Cooldown: None; 10 seconds to reweave after a Shed.",
       "essence": "Wind",
       "progress": 29
     },
@@ -5902,7 +5910,7 @@
   "worldTime": {
     "day": 152,
     "time": "Early afternoon",
-    "detail": "Jungle astral space; the sun never sets. Island 2's back beach with Danielle, Hesketh and Team Kessler, facing island 3 a quarter mile across the strait.",
+    "detail": "Jungle astral space; the sun never sets. Island 3's crescent beach under the ridge, alone; the others wait on island 2's back beach for his signal.",
     "dayLabel": "152 days in this world"
   },
   "abilityMeta": {
