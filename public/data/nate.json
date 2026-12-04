@@ -4113,7 +4113,7 @@
       }
     ]
   },
-  "rev": "2026-11-23-aether-1080",
+  "rev": "2026-11-23-aether-1083",
   "gear": {
     "doll": [
       [
@@ -5214,18 +5214,18 @@
       "value": "100%"
     },
     {
-      "pct": 61,
-      "note": "Second iron mana potion of the day (+40%) in the island 3 clearing, early afternoon day 152, about 35 minutes after the first; mana was about a fifth after the run from camp. Stormveil down. Potion cooldown about 10 minutes.",
+      "pct": 54,
+      "note": "Second iron mana potion of the day (+40%) in the island 3 clearing, early afternoon day 152, about 35 minutes after the first; mana was about a fifth after the run from camp. Stormveil down. Potion cooldown about 10 minutes. A little regen on the walk down to the shore. Stormveil back up (5%) and Star Mark on a leaning palm on island 2 (2%) for the strait crossing, plus upkeep.",
       "tone": "mana",
       "label": "MANA",
-      "value": "61%"
+      "value": "54%"
     },
     {
-      "pct": 45,
+      "pct": 48,
       "note": "Stormveil and Quarry's Wake run of about 4 miles, river camp to island 3, with the stream-creature fight on the way; legs burning on arrival, early afternoon day 152.",
       "tone": "stamina",
       "label": "STAMINA",
-      "value": "45%"
+      "value": "48%"
     }
   ],
   "profile": [
@@ -5297,7 +5297,7 @@
     }
   ],
   "identity": {
-    "asOf": "Early afternoon, day 152 in this world, Danielle's river camp supply tent.",
+    "asOf": "Afternoon, day 152 in this world, island 2 beach.",
     "name": "Nate Maray",
     "rank": "Iron rank",
     "slots": [
@@ -5325,7 +5325,7 @@
     "kicker": "AETHER SYSTEM · OUTWORLDER",
     "essenceLine": "4 of 4 essences"
   },
-  "location": "In the island 3 clearing by the column with Danielle, Kessler and Hesketh, Stormveil down, Danielle asking exactly where Harl met the creature, early afternoon on day 152.",
+  "location": "On island 2's beach by a leaning palm under Stormveil, just across the quarter-mile strait from island 3 after passing a deep, pale, auraless shape drifting far below, afternoon on day 152.",
   "missions": [
     {
       "kind": "SYSTEM",
@@ -5974,8 +5974,8 @@
   ],
   "worldTime": {
     "day": 152,
-    "time": "Early afternoon",
-    "detail": "Back in the island 3 clearing with Harl's warning for Danielle.",
+    "time": "Afternoon",
+    "detail": "Crossing back toward Danielle's river camp; just landed on island 2.",
     "dayLabel": "152 days in this world"
   },
   "abilityMeta": {
