@@ -4113,7 +4113,7 @@
       }
     ]
   },
-  "rev": "2026-11-23-aether-1071",
+  "rev": "2026-11-23-aether-1080",
   "gear": {
     "doll": [
       [
@@ -4165,9 +4165,9 @@
         "slot": ""
       },
       {
-        "qty": 7,
+        "qty": 6,
         "name": "Mana potion (everyday, iron rank)",
-        "note": "From Jory Tillman, 4 iron each. Space them out; no mana potion while coin magic is still in you. 1 drunk at Osric's hut before the big frog fight (afternoon day 109). 1 drunk mid-fight against the marsh hydra (early afternoon day 114). +1 Waiting Downstream hidden (late morning day 152). 1 drunk in the island 3 relay clearing before the recall run (early afternoon day 152). 1 drunk at the blue-flag healer's tent, early afternoon day 152.",
+        "note": "From Jory Tillman, 4 iron each. Space them out; no mana potion while coin magic is still in you. 1 drunk at Osric's hut before the big frog fight (afternoon day 109). 1 drunk mid-fight against the marsh hydra (early afternoon day 114). +1 Waiting Downstream hidden (late morning day 152). 1 drunk in the island 3 relay clearing before the recall run (early afternoon day 152). 1 drunk at the blue-flag healer's tent, early afternoon day 152. 1 drunk in the island 3 clearing, early afternoon day 152.",
         "slot": ""
       },
       {
@@ -4222,6 +4222,48 @@
         "qty": 1,
         "name": "Waxed-cord hammock",
         "note": "Mundane, well made, no enchantment. Thick beeswax-rubbed cord in a diamond mesh about 8 feet long, hardwood spreader bar at each end, cord loops for tying off. Rolls to about loaf size. Waxed against damp. Recall optional reward (early afternoon day 152).",
+        "slot": ""
+      },
+      {
+        "qty": 1,
+        "name": "Water Quintessence",
+        "note": "Looted from the auraless grey stream creature, shallows below Danielle's river camp, early afternoon day 152.",
+        "slot": ""
+      },
+      {
+        "qty": 1,
+        "name": "Monster Core (Iron)",
+        "note": "Looted from the auraless grey stream creature, shallows below Danielle's river camp, early afternoon day 152.",
+        "slot": ""
+      },
+      {
+        "qty": 1,
+        "name": "Grey stream-hide",
+        "note": "A rolled sheet of slick, eyeless-grey hide about 6 feet long, still faintly wet to the touch however long it sits. Iron-rank crafting material. Looted from the auraless grey stream creature, shallows below Danielle's river camp, early afternoon day 152.",
+        "slot": ""
+      },
+      {
+        "qty": 4,
+        "name": "Hooked teeth",
+        "note": "Curved, backward-hooked teeth about 2 inches long, glassy and pale. Looted from the auraless grey stream creature, shallows below Danielle's river camp, early afternoon day 152.",
+        "slot": ""
+      },
+      {
+        "qty": 1,
+        "name": "Wind Quintessence",
+        "note": "Word from the East Stream reward, early afternoon day 152.",
+        "slot": ""
+      },
+      {
+        "qty": 1,
+        "name": "Fire Quintessence",
+        "note": "Word from the East Stream bonus reward (delivered within half an hour), early afternoon day 152.",
+        "slot": ""
+      },
+      {
+        "qty": 1,
+        "name": "Waxed-canvas map case",
+        "note": "Mundane. A tube of stiff waxed canvas about 18 inches long with a leather end cap and shoulder strap; keeps rolled maps and papers dry. Word from the East Stream reward, early afternoon day 152.",
         "slot": ""
       }
     ],
@@ -4548,6 +4590,11 @@
             "name": "Undertow Charm",
             "note": "Iron rank, uncommon. Slightly increases mana regeneration and gives some resistance to heat. Worn from night day 151, dune hollow north-east of Dry Wells.",
             "slot": "Neck"
+          },
+          {
+            "name": "Strider's Pin",
+            "note": "Iron rank, uncommon equipment (accessory; pins to a collar or strap). A plain bronze-coloured pin shaped like a bent reed. Effect: slightly reduces the stamina you spend running. Word from the East Stream hidden reward (replaced the core), early afternoon day 152. Pinned to the collar of Gilbert's bespoke armour, island 3 clearing, early afternoon day 152.",
+            "slot": "Torso"
           }
         ]
       },
@@ -5076,7 +5123,7 @@
   },
   "next": "Follow the Stream: the team is on the second island and searching it. Nate is scouting the right-hand beach round to the middle; anything built, carved or dug, he leaves alone and fetches Kessler. The report to Danielle's river camp is still owed.\nThe lamp (hired signaller, caught night 151): her crew was hired to hold the stone for a buyer; the payers seal in green wax, which Penhallow names as the Greenstone Waterworks office seal; the stone's owners want it back before the new moon (about 9 days, so around day 160). Bonus open: learn who made the circle-and-wave mark.\nTwin stone: in Pocket Space under Danielle's order (out only on her say). Orsell's ink binding is a siphon built to draw, keyed to the dark of the moon.\nLighthouse: main objectives done. Orsell escaped and is now Corvan's problem, with two silvers left at the wells. The cut is a slot canyon about 4 miles east with a cold firepit (Ashe and Farrah); what it's for is still unknown. The bonus (last line unwritten past the new moon) and the optional (what the cut is for) are still open.\nBag man: in Society custody under Danielle's guard (protection, not a pardon). Penhallow still wants to read the twin's binding.\nSympathetic residue: Nate carries a faint trace of the keyed anchor stone (smells like a well bucket); Penhallow says it fades in about a week, but the right ritual could track him. Danielle now calls him a lead, not bait.\nDry Wells: entered the astral space (a jungle) through a stable water aperture; two other apertures blinked out. Still to do: learn why the apertures and water are failing, and keep Team Kessler alive.\nDanielle has the anchor stone and has called the Magic Society ritualists; she's marked the delta tunnel, Mallow's Cup and the relay station on her map.\nCircle-with-a-wave maker: a polite, ink-fingered Greenstone man with two guards and a green-sealed 'Waterworks survey' paper went north, asking after outworlders. A light flashed twice in the north on night 149.\nMallow's Cup: the water aperture under the pool keeps it dense; it will spawn again in about a month without a ritualist.\nIdris is owed a daylight aiming lesson with the mirror he bought.\nAshe knows about Nate's loot ability and isn't asking yet; Kessler and the convoy know Nate is an outworlder.\nThe Reader (a robed sand-caster, likely silver+) knows Nate's name.\nSeven: dinner promise, and she'll tell him her real name.\nStill open in Greenstone: Rufus's private talk, Farrah's opportunity, Vance's book, Tobin and the watchers, Hollis and the Turning Millstone, the Lightning Essence decision, and waiting for Arella.",
   "about": "Nate Maray's campaign sheet. Edit this file after each scene and set rev to a new string. Equip, loadouts, and pinned tabs stay on the phone. See DATA_SCHEMA.md.",
-  "coins": "1 silver · 7792 iron · 330 lesser",
+  "coins": "1 silver · 7966 iron · 330 lesser",
   "racial": [
     {
       "name": "Relentless Momentum",
@@ -5167,18 +5214,18 @@
       "value": "100%"
     },
     {
-      "pct": 43,
-      "note": "Iron mana potion (+40%) at the blue-flag tent, then Star Mark (2%) on a dead tree about half a mile down the stream and Stormveil up (5%, upkeep 1% a minute), early afternoon day 152. Potion cooldown about 10 minutes. About a minute of Stormveil upkeep to the dead tree. Star Mark on the ripple found no target; Star Mark on Jessup (2%) and another minute of upkeep. Another minute of upkeep. Arc Step through the creature (4%) and Star Mark on it (2%). Upkeep only; Star Mark stayed on the creature (Katarite retcon, no recast). Thrown Comet Strike (6%) on the grey stream creature and upkeep.",
+      "pct": 61,
+      "note": "Second iron mana potion of the day (+40%) in the island 3 clearing, early afternoon day 152, about 35 minutes after the first; mana was about a fifth after the run from camp. Stormveil down. Potion cooldown about 10 minutes.",
       "tone": "mana",
       "label": "MANA",
-      "value": "43%"
+      "value": "61%"
     },
     {
-      "pct": 63,
-      "note": "Stormveil run with Quarry's Wake, then a two-handed Invictus swing from thigh-deep water into the grey stream creature, early afternoon day 152. Invictus thrown and caught on the circle. Thrown Comet Strike (5%) and three more Invictus throws, killing the grey stream creature.",
+      "pct": 45,
+      "note": "Stormveil and Quarry's Wake run of about 4 miles, river camp to island 3, with the stream-creature fight on the way; legs burning on arrival, early afternoon day 152.",
       "tone": "stamina",
       "label": "STAMINA",
-      "value": "63%"
+      "value": "45%"
     }
   ],
   "profile": [
@@ -5278,12 +5325,12 @@
     "kicker": "AETHER SYSTEM · OUTWORLDER",
     "essenceLine": "4 of 4 essences"
   },
-  "location": "On the stream surface under Stormveil beside the dead grey stream creature in the shallows below Danielle's camp, Jessup and the wounded spear-woman on the gravel bank, early afternoon on day 152.",
+  "location": "In the island 3 clearing by the column with Danielle, Kessler and Hesketh, Stormveil down, Danielle asking exactly where Harl met the creature, early afternoon on day 152.",
   "missions": [
     {
       "kind": "SYSTEM",
       "name": "Word from the East Stream",
-      "detail": "Landed and accepted early afternoon day 152 at the river camp healer's tent when Nate agreed to carry Harl's warning to Danielle Geller on island 3 (about 4 miles). Harl's report: east stream, about 1 mile up, hard bend round a split boulder; something grey, long and quick came out of knee-deep water with no aura Harl could feel until it bit. Main: reach Danielle Geller 0/1; give her Harl's warning, including the no-aura detail 0/1. Optional: bring Danielle's answer back to Harl 0/1. Bonus: deliver within half an hour 0/1. Hidden: (hidden) 0/1 [tell Danielle exactly where: the split boulder bend, about 1 mile up the east stream]. Rewards: main 110 iron, 1 Wind Quintessence, 1 waxed-canvas map case; optional 35 iron, 2 stamina potions (everyday, iron rank); bonus 1 Fire Quintessence; hidden 1 Monster Core (Iron). Plus unlisted spirit coins. Half-hour bonus clock started on leaving the healer's tent, early afternoon day 152.",
+      "detail": "Landed and accepted early afternoon day 152 at the river camp healer's tent when Nate agreed to carry Harl's warning to Danielle Geller on island 3 (about 4 miles). Harl's report: east stream, about 1 mile up, hard bend round a split boulder; something grey, long and quick came out of knee-deep water with no aura Harl could feel until it bit. Main: reach Danielle Geller 1/1 (island 3 clearing, early afternoon day 152, about 25 minutes after leaving the tent); give her Harl's warning, including the no-aura detail 1/1. Optional: bring Danielle's answer back to Harl 0/1. Bonus: deliver within half an hour 1/1 (about 26 minutes). Hidden: tell Danielle exactly where (the split-boulder bend, about 1 mile up the east stream) 1/1. Rewards: main 110 iron, 1 Wind Quintessence, 1 waxed-canvas map case; optional 35 iron, 2 stamina potions (everyday, iron rank); bonus 1 Fire Quintessence; hidden Strider's Pin. Plus unlisted spirit coins. Half-hour bonus clock started on leaving the healer's tent, early afternoon day 152. MAIN COMPLETE early afternoon day 152, island 3 clearing. Paid: 110 iron + 40 unlisted, 1 Wind Quintessence, waxed-canvas map case; bonus 1 Fire Quintessence. Hidden paid: Strider's Pin (iron rank, uncommon) + 10 unlisted iron. Optional (Danielle's answer back to Harl) still open.",
       "status": "ACTIVE"
     },
     {
@@ -5928,7 +5975,7 @@
   "worldTime": {
     "day": 152,
     "time": "Early afternoon",
-    "detail": "Just killed the auraless grey stream creature in the shallows below camp; the spear-woman's ankle is bitten.",
+    "detail": "Back in the island 3 clearing with Harl's warning for Danielle.",
     "dayLabel": "152 days in this world"
   },
   "abilityMeta": {
