@@ -4113,7 +4113,7 @@
       }
     ]
   },
-  "rev": "2026-11-23-aether-1070",
+  "rev": "2026-11-23-aether-1071",
   "gear": {
     "doll": [
       [
@@ -5167,18 +5167,18 @@
       "value": "100%"
     },
     {
-      "pct": 50,
-      "note": "Iron mana potion (+40%) at the blue-flag tent, then Star Mark (2%) on a dead tree about half a mile down the stream and Stormveil up (5%, upkeep 1% a minute), early afternoon day 152. Potion cooldown about 10 minutes. About a minute of Stormveil upkeep to the dead tree. Star Mark on the ripple found no target; Star Mark on Jessup (2%) and another minute of upkeep. Another minute of upkeep. Arc Step through the creature (4%) and Star Mark on it (2%). Upkeep only; Star Mark stayed on the creature (Katarite retcon, no recast).",
+      "pct": 43,
+      "note": "Iron mana potion (+40%) at the blue-flag tent, then Star Mark (2%) on a dead tree about half a mile down the stream and Stormveil up (5%, upkeep 1% a minute), early afternoon day 152. Potion cooldown about 10 minutes. About a minute of Stormveil upkeep to the dead tree. Star Mark on the ripple found no target; Star Mark on Jessup (2%) and another minute of upkeep. Another minute of upkeep. Arc Step through the creature (4%) and Star Mark on it (2%). Upkeep only; Star Mark stayed on the creature (Katarite retcon, no recast). Thrown Comet Strike (6%) on the grey stream creature and upkeep.",
       "tone": "mana",
       "label": "MANA",
-      "value": "50%"
+      "value": "43%"
     },
     {
-      "pct": 74,
-      "note": "Stormveil run with Quarry's Wake, then a two-handed Invictus swing from thigh-deep water into the grey stream creature, early afternoon day 152. Invictus thrown and caught on the circle.",
+      "pct": 63,
+      "note": "Stormveil run with Quarry's Wake, then a two-handed Invictus swing from thigh-deep water into the grey stream creature, early afternoon day 152. Invictus thrown and caught on the circle. Thrown Comet Strike (5%) and three more Invictus throws, killing the grey stream creature.",
       "tone": "stamina",
       "label": "STAMINA",
-      "value": "74%"
+      "value": "63%"
     }
   ],
   "profile": [
@@ -5278,7 +5278,7 @@
     "kicker": "AETHER SYSTEM · OUTWORLDER",
     "essenceLine": "4 of 4 essences"
   },
-  "location": "Racing up the stream under Stormveil 80 feet behind his Star Mark on the grey stream creature as it closes on Jessup's spear-carrying companion three strides from the bank, Jessup blowing the horn, early afternoon on day 152.",
+  "location": "On the stream surface under Stormveil beside the dead grey stream creature in the shallows below Danielle's camp, Jessup and the wounded spear-woman on the gravel bank, early afternoon on day 152.",
   "missions": [
     {
       "kind": "SYSTEM",
@@ -5301,7 +5301,7 @@
     {
       "kind": "SYSTEM",
       "name": "Hunter's Road IV",
-      "detail": "Landed late morning day 152 at the leaning tree on the stream below Danielle's camp. Objective: slay one-star monsters 0/75. Rewards on completion: 750 iron spirit coins, 2 Lightning Quintessence, 1 Wind Quintessence, 1 Awakening Stone, and an iron-rank equipment item.",
+      "detail": "Landed late morning day 152 at the leaning tree on the stream below Danielle's camp. Objective: slay one-star monsters 1/75 (1: auraless grey eyeless stream creature, rowboat-long, thrown Comet Strike then three thrown Invictus hits, shallows below Danielle's river camp, early afternoon day 152). Rewards on completion: 750 iron spirit coins, 2 Lightning Quintessence, 1 Wind Quintessence, 1 Awakening Stone, and an iron-rank equipment item.",
       "status": "ACTIVE"
     },
     {
@@ -5928,7 +5928,7 @@
   "worldTime": {
     "day": 152,
     "time": "Early afternoon",
-    "detail": "Fighting an auraless grey stream creature in the water below Jessup near camp.",
+    "detail": "Just killed the auraless grey stream creature in the shallows below camp; the spear-woman's ankle is bitten.",
     "dayLabel": "152 days in this world"
   },
   "abilityMeta": {
