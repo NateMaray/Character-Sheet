@@ -4113,7 +4113,7 @@
       }
     ]
   },
-  "rev": "2026-11-23-aether-1061",
+  "rev": "2026-11-23-aether-1070",
   "gear": {
     "doll": [
       [
@@ -4165,9 +4165,9 @@
         "slot": ""
       },
       {
-        "qty": 8,
+        "qty": 7,
         "name": "Mana potion (everyday, iron rank)",
-        "note": "From Jory Tillman, 4 iron each. Space them out; no mana potion while coin magic is still in you. 1 drunk at Osric's hut before the big frog fight (afternoon day 109). 1 drunk mid-fight against the marsh hydra (early afternoon day 114). +1 Waiting Downstream hidden (late morning day 152). 1 drunk in the island 3 relay clearing before the recall run (early afternoon day 152).",
+        "note": "From Jory Tillman, 4 iron each. Space them out; no mana potion while coin magic is still in you. 1 drunk at Osric's hut before the big frog fight (afternoon day 109). 1 drunk mid-fight against the marsh hydra (early afternoon day 114). +1 Waiting Downstream hidden (late morning day 152). 1 drunk in the island 3 relay clearing before the recall run (early afternoon day 152). 1 drunk at the blue-flag healer's tent, early afternoon day 152.",
         "slot": ""
       },
       {
@@ -4211,12 +4211,6 @@
         "name": "Fish-and-onion skewers",
         "note": "From Bette's stall on the harbour docks (dusk day 108). Stays hot in Pocket Space. Two eaten at the relay bunkhouse, before dawn day 147. Two more eaten at dawn on day 152, Dry Wells command tent.",
         "slot": ""
-      },
-      {
-        "qty": "",
-        "name": "Invictus",
-        "note": "Back in Pocket Space past midnight day 149, on the relay station wall.",
-        "slot": null
       },
       {
         "qty": "",
@@ -4566,10 +4560,10 @@
       },
       {
         "qty": "",
-        "name": "",
-        "note": "",
+        "name": "Invictus",
+        "note": "Drawn from Pocket Space mid-stream, early afternoon day 152; Charged discharged into the grey stream creature.",
         "slot": "Main hand",
-        "empty": "empty"
+        "empty": "none"
       },
       {
         "qty": 1,
@@ -5173,18 +5167,18 @@
       "value": "100%"
     },
     {
-      "pct": 29,
-      "note": "Recall run, early afternoon day 152: mana potion (+40%), Stormveil (5%), Arc Step x3 (12%), Star Mark x7 (14%), and about 30 minutes of Stormveil upkeep, less a little regen. Stormveil dropped in the supply tent after the Geller chest; regen resumes. A few minutes of regen since.",
+      "pct": 50,
+      "note": "Iron mana potion (+40%) at the blue-flag tent, then Star Mark (2%) on a dead tree about half a mile down the stream and Stormveil up (5%, upkeep 1% a minute), early afternoon day 152. Potion cooldown about 10 minutes. About a minute of Stormveil upkeep to the dead tree. Star Mark on the ripple found no target; Star Mark on Jessup (2%) and another minute of upkeep. Another minute of upkeep. Arc Step through the creature (4%) and Star Mark on it (2%). Upkeep only; Star Mark stayed on the creature (Katarite retcon, no recast).",
       "tone": "mana",
       "label": "MANA",
-      "value": "29%"
+      "value": "50%"
     },
     {
-      "pct": 80,
-      "note": "Recall run on Stormveil with Quarry's Wake, island 3 to Danielle's river camp in about 20 minutes, early afternoon day 152.",
+      "pct": 74,
+      "note": "Stormveil run with Quarry's Wake, then a two-handed Invictus swing from thigh-deep water into the grey stream creature, early afternoon day 152. Invictus thrown and caught on the circle.",
       "tone": "stamina",
       "label": "STAMINA",
-      "value": "80%"
+      "value": "74%"
     }
   ],
   "profile": [
@@ -5284,12 +5278,12 @@
     "kicker": "AETHER SYSTEM · OUTWORLDER",
     "essenceLine": "4 of 4 essences"
   },
-  "location": "In the doorway of the blue-flag healer's tent in Danielle's river camp on island 1, about to carry Harl's warning to Danielle on island 3, early afternoon on day 152.",
+  "location": "Racing up the stream under Stormveil 80 feet behind his Star Mark on the grey stream creature as it closes on Jessup's spear-carrying companion three strides from the bank, Jessup blowing the horn, early afternoon on day 152.",
   "missions": [
     {
       "kind": "SYSTEM",
       "name": "Word from the East Stream",
-      "detail": "Landed early afternoon day 152 at the river camp healer's tent when Nate agreed to carry Harl's warning to Danielle Geller on island 3 (about 4 miles). Harl's report: east stream, about 1 mile up, hard bend round a split boulder; something grey, long and quick came out of knee-deep water with no aura Harl could feel until it bit. Main: reach Danielle Geller 0/1; give her Harl's warning, including the no-aura detail 0/1. Optional: bring Danielle's answer back to Harl 0/1. Bonus: deliver within half an hour 0/1. Hidden: (hidden) 0/1 [tell Danielle exactly where: the split boulder bend, about 1 mile up the east stream]. Rewards: main 110 iron, 1 Wind Quintessence, 1 waxed-canvas map case; optional 35 iron, 2 stamina potions (everyday, iron rank); bonus 1 Fire Quintessence; hidden 1 Monster Core (Iron). Plus unlisted spirit coins.",
+      "detail": "Landed and accepted early afternoon day 152 at the river camp healer's tent when Nate agreed to carry Harl's warning to Danielle Geller on island 3 (about 4 miles). Harl's report: east stream, about 1 mile up, hard bend round a split boulder; something grey, long and quick came out of knee-deep water with no aura Harl could feel until it bit. Main: reach Danielle Geller 0/1; give her Harl's warning, including the no-aura detail 0/1. Optional: bring Danielle's answer back to Harl 0/1. Bonus: deliver within half an hour 0/1. Hidden: (hidden) 0/1 [tell Danielle exactly where: the split boulder bend, about 1 mile up the east stream]. Rewards: main 110 iron, 1 Wind Quintessence, 1 waxed-canvas map case; optional 35 iron, 2 stamina potions (everyday, iron rank); bonus 1 Fire Quintessence; hidden 1 Monster Core (Iron). Plus unlisted spirit coins. Half-hour bonus clock started on leaving the healer's tent, early afternoon day 152.",
       "status": "ACTIVE"
     },
     {
@@ -5934,7 +5928,7 @@
   "worldTime": {
     "day": 152,
     "time": "Early afternoon",
-    "detail": "Jungle astral space; the sun never sets. Danielle's river camp on island 1, at the blue-flag healer's tent past the cookfire, as recall teams come in.",
+    "detail": "Fighting an auraless grey stream creature in the water below Jessup near camp.",
     "dayLabel": "152 days in this world"
   },
   "abilityMeta": {
