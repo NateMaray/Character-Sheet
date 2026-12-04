@@ -4113,7 +4113,7 @@
       }
     ]
   },
-  "rev": "2026-11-23-aether-1057",
+  "rev": "2026-11-23-aether-1061",
   "gear": {
     "doll": [
       [
@@ -5154,6 +5154,7 @@
     ],
     "missionNames": [
       "Hunter's Road IV",
+      "Word from the East Stream",
       "Follow the Stream",
       "Lighthouse",
       "Follow the Line",
@@ -5172,11 +5173,11 @@
       "value": "100%"
     },
     {
-      "pct": 28,
-      "note": "Recall run, early afternoon day 152: mana potion (+40%), Stormveil (5%), Arc Step x3 (12%), Star Mark x7 (14%), and about 30 minutes of Stormveil upkeep, less a little regen. Stormveil dropped in the supply tent after the Geller chest; regen resumes.",
+      "pct": 29,
+      "note": "Recall run, early afternoon day 152: mana potion (+40%), Stormveil (5%), Arc Step x3 (12%), Star Mark x7 (14%), and about 30 minutes of Stormveil upkeep, less a little regen. Stormveil dropped in the supply tent after the Geller chest; regen resumes. A few minutes of regen since.",
       "tone": "mana",
       "label": "MANA",
-      "value": "28%"
+      "value": "29%"
     },
     {
       "pct": 80,
@@ -5283,8 +5284,14 @@
     "kicker": "AETHER SYSTEM · OUTWORLDER",
     "essenceLine": "4 of 4 essences"
   },
-  "location": "In the supply tent of Danielle's river camp on island 1, Stormveil dropped, his finds logged into the Geller chest, early afternoon on day 152.",
+  "location": "In the doorway of the blue-flag healer's tent in Danielle's river camp on island 1, about to carry Harl's warning to Danielle on island 3, early afternoon on day 152.",
   "missions": [
+    {
+      "kind": "SYSTEM",
+      "name": "Word from the East Stream",
+      "detail": "Landed early afternoon day 152 at the river camp healer's tent when Nate agreed to carry Harl's warning to Danielle Geller on island 3 (about 4 miles). Harl's report: east stream, about 1 mile up, hard bend round a split boulder; something grey, long and quick came out of knee-deep water with no aura Harl could feel until it bit. Main: reach Danielle Geller 0/1; give her Harl's warning, including the no-aura detail 0/1. Optional: bring Danielle's answer back to Harl 0/1. Bonus: deliver within half an hour 0/1. Hidden: (hidden) 0/1 [tell Danielle exactly where: the split boulder bend, about 1 mile up the east stream]. Rewards: main 110 iron, 1 Wind Quintessence, 1 waxed-canvas map case; optional 35 iron, 2 stamina potions (everyday, iron rank); bonus 1 Fire Quintessence; hidden 1 Monster Core (Iron). Plus unlisted spirit coins.",
+      "status": "ACTIVE"
+    },
     {
       "kind": "SYSTEM",
       "name": "Waiting Downstream",
@@ -5294,7 +5301,7 @@
     {
       "kind": "SYSTEM",
       "name": "Recall",
-      "detail": "Landed and accepted early afternoon day 152 in the relay-column clearing on island 3 when Danielle Geller handed Nate a silver-marked note recalling every search team. Main: carry the note back to her river camp 1/1; put it in the hands of whoever minds the map table 1/1 (the grey-haired Geller woman, about 20 minutes after leaving). Optional: reach camp without stopping to fight anything 1/1. Bonus: deliver the note within the hour 1/1. Hidden: tell no one on the way how the column was found 1/1 (ran past the sweep team without a word). MISSION COMPLETE early afternoon day 152. Paid: 120 iron, 1 Earth Quintessence, 1 jar of mending salve (main) plus 20 iron unlisted; 30 iron (optional) plus 5 iron unlisted; 1 Lightning Quintessence (bonus); 1 Dark Quintessence plus 10 iron unlisted (hidden). Waxed-cord hammock (optional reward) deposited to Pocket Space once slots opened (Geller chest).",
+      "detail": "Landed and accepted early afternoon day 152 in the relay-column clearing on island 3 when Danielle Geller handed Nate a silver-marked note recalling every search team. Main: carry the note back to her river camp 1/1; put it in the hands of whoever minds the map table 1/1 (the Geller ledger-keeper, about 20 minutes after leaving). Optional: reach camp without stopping to fight anything 1/1. Bonus: deliver the note within the hour 1/1. Hidden: tell no one on the way how the column was found 1/1 (ran past the sweep team without a word). MISSION COMPLETE early afternoon day 152. Paid: 120 iron, 1 Earth Quintessence, 1 jar of mending salve (main) plus 20 iron unlisted; 30 iron (optional) plus 5 iron unlisted; 1 Lightning Quintessence (bonus); 1 Dark Quintessence plus 10 iron unlisted (hidden). Waxed-cord hammock (optional reward) deposited to Pocket Space once slots opened (Geller chest).",
       "status": "COMPLETE"
     },
     {
@@ -5927,7 +5934,7 @@
   "worldTime": {
     "day": 152,
     "time": "Early afternoon",
-    "detail": "Jungle astral space; the sun never sets. Danielle's river camp on island 1, supply tent, with the Geller retainer and her ledger.",
+    "detail": "Jungle astral space; the sun never sets. Danielle's river camp on island 1, at the blue-flag healer's tent past the cookfire, as recall teams come in.",
     "dayLabel": "152 days in this world"
   },
   "abilityMeta": {
