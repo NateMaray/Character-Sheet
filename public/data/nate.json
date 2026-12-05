@@ -4113,7 +4113,7 @@
       }
     ]
   },
-  "rev": "2026-11-23-aether-1083",
+  "rev": "2026-11-23-aether-1084",
   "gear": {
     "doll": [
       [
@@ -5214,18 +5214,18 @@
       "value": "100%"
     },
     {
-      "pct": 54,
-      "note": "Second iron mana potion of the day (+40%) in the island 3 clearing, early afternoon day 152, about 35 minutes after the first; mana was about a fifth after the run from camp. Stormveil down. Potion cooldown about 10 minutes. A little regen on the walk down to the shore. Stormveil back up (5%) and Star Mark on a leaning palm on island 2 (2%) for the strait crossing, plus upkeep.",
+      "pct": 30,
+      "note": "Return run island 3 to Danielle's river camp under Stormveil, afternoon day 152: mark-to-mark Star Marks (2% each) and the bank route's longer Stormveil upkeep (1% a minute). Arrived at camp under a third. Stormveil still up.",
       "tone": "mana",
       "label": "MANA",
-      "value": "54%"
+      "value": "30%"
     },
     {
-      "pct": 48,
-      "note": "Stormveil and Quarry's Wake run of about 4 miles, river camp to island 3, with the stream-creature fight on the way; legs burning on arrival, early afternoon day 152.",
+      "pct": 38,
+      "note": "Second 4-mile run of the day, island 3 back to the river camp along the stream bank (roots, mud, a trunk vaulted twice), afternoon day 152. Strider's Pin trims running cost a little.",
       "tone": "stamina",
       "label": "STAMINA",
-      "value": "48%"
+      "value": "38%"
     }
   ],
   "profile": [
@@ -5297,7 +5297,7 @@
     }
   ],
   "identity": {
-    "asOf": "Afternoon, day 152 in this world, island 2 beach.",
+    "asOf": "Afternoon, day 152 in this world, Danielle's river camp, outside the blue-flag healer's tent.",
     "name": "Nate Maray",
     "rank": "Iron rank",
     "slots": [
@@ -5325,7 +5325,7 @@
     "kicker": "AETHER SYSTEM · OUTWORLDER",
     "essenceLine": "4 of 4 essences"
   },
-  "location": "On island 2's beach by a leaning palm under Stormveil, just across the quarter-mile strait from island 3 after passing a deep, pale, auraless shape drifting far below, afternoon on day 152.",
+  "location": "Outside the blue-flag healer's tent in Danielle's river camp, back from island 3 with Danielle's answer, Harl asking what she said, afternoon on day 152.",
   "missions": [
     {
       "kind": "SYSTEM",
@@ -5975,7 +5975,7 @@
   "worldTime": {
     "day": 152,
     "time": "Afternoon",
-    "detail": "Crossing back toward Danielle's river camp; just landed on island 2.",
+    "detail": "Back at Danielle's river camp with her answer for Harl; sentries now face the stream.",
     "dayLabel": "152 days in this world"
   },
   "abilityMeta": {
