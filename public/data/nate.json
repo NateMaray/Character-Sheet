@@ -4113,7 +4113,7 @@
       }
     ]
   },
-  "rev": "2026-11-23-aether-1094",
+  "rev": "2026-11-23-aether-1096",
   "gear": {
     "doll": [
       [
@@ -4231,19 +4231,19 @@
         "slot": ""
       },
       {
-        "qty": 1,
+        "qty": 2,
         "name": "Monster Core (Iron)",
         "note": "Looted from the auraless grey stream creature, shallows below Danielle's river camp, early afternoon day 152.",
         "slot": ""
       },
       {
-        "qty": 1,
+        "qty": 2,
         "name": "Grey stream-hide",
         "note": "A rolled sheet of slick, eyeless-grey hide about 6 feet long, still faintly wet to the touch however long it sits. Iron-rank crafting material. Looted from the auraless grey stream creature, shallows below Danielle's river camp, early afternoon day 152.",
         "slot": ""
       },
       {
-        "qty": 4,
+        "qty": 7,
         "name": "Hooked teeth",
         "note": "Curved, backward-hooked teeth about 2 inches long, glassy and pale. Looted from the auraless grey stream creature, shallows below Danielle's river camp, early afternoon day 152.",
         "slot": ""
@@ -5220,21 +5220,21 @@
   "vitals": [
     {
       "pct": 100,
-      "note": "Full after a night's sleep in Danielle's river camp; dawn day 153.",
+      "note": "Full after a rest period in Danielle's river camp (endless daylight), day 153.",
       "tone": "health",
       "label": "HEALTH",
       "value": "100%"
     },
     {
-      "pct": 80,
-      "note": "Dead-tree pool test, dawn day 153: Stormveil conjured (5%) plus about 2 minutes of upkeep, then Arc Step (4%) and Comet Strike (6%) onto the creature beside Harl. Stormveil still up. Starfall Feast (5%) on the one Comet Burn, refunding a little; then the finishing Invictus swing.",
+      "pct": 78,
+      "note": "Dead-tree pool, after the wake bell, day 153: Stormveil (5%) plus upkeep, Arc Step (4%), Comet Strike (6%), Starfall Feast (5%, small refund). Stormveil still up while he loots and scouts the roots.",
       "tone": "mana",
       "label": "MANA",
-      "value": "80%"
+      "value": "78%"
     },
     {
       "pct": 93,
-      "note": "Dead-tree pool test, dawn day 153: laps on the water, then Comet Strike (5%). Small top-up from Starfall Feast.",
+      "note": "Dead-tree pool test, after the wake bell, day 153: laps on the water, then Comet Strike (5%). Small top-up from Starfall Feast.",
       "tone": "stamina",
       "label": "STAMINA",
       "value": "93%"
@@ -5309,7 +5309,7 @@
     }
   ],
   "identity": {
-    "asOf": "Dawn, day 153 in this world, the dead-tree pool below Danielle's river camp.",
+    "asOf": "After the wake bell, day 153 in this world, the dead-tree pool below Danielle's river camp.",
     "name": "Nate Maray",
     "rank": "Iron rank",
     "slots": [
@@ -5337,7 +5337,7 @@
     "kicker": "AETHER SYSTEM · OUTWORLDER",
     "essenceLine": "4 of 4 essences"
   },
-  "location": "Standing on the water beside Harl at the dead-tree pool below Danielle's river camp, the grey stream creature dead and floating belly-up at his boots, Stormveil still up, dawn on day 153.",
+  "location": "Back out in the dead-tree pool below Danielle's river camp after three passes under the undercut bank, Stormveil up, shortly after the wake bell on day 153.",
   "missions": [
     {
       "kind": "SYSTEM",
@@ -5992,8 +5992,8 @@
   ],
   "worldTime": {
     "day": 153,
-    "time": "Dawn",
-    "detail": "Mist on the water at the dead-tree pool; Danielle's test is about to start.",
+    "time": "After the wake bell",
+    "detail": "The astral space has no night; the sun circles the sky. Shortly after Danielle's wake bell, at the dead-tree pool, the creature test done and the undercut bank scouted.",
     "dayLabel": "153 days in this world"
   },
   "abilityMeta": {
