@@ -4113,7 +4113,7 @@
       }
     ]
   },
-  "rev": "2026-11-23-aether-1087",
+  "rev": "2026-11-23-aether-1094",
   "gear": {
     "doll": [
       [
@@ -4159,9 +4159,9 @@
         "note": "From the cistern oilcloth packet. Same mark as the Waterworks bribers. Rufus: a membership token or a key."
       },
       {
-        "qty": 13,
+        "qty": 15,
         "name": "Healing potion (everyday, iron rank)",
-        "note": "From Jory Tillman, 5 iron each. Space them out; no mana potion while coin magic is still in you. +1 from Cellar Dwellers reward, night day 92. 1 drunk at the Magic Society, evening day 114. +2 Abandon the Lead Barge bonus (late morning day 148). +2 Hold the Well bonus (early morning day 149). +1 The Empty Tower optional (late afternoon day 149).",
+        "note": "From Jory Tillman, 5 iron each. Space them out; no mana potion while coin magic is still in you. +1 from Cellar Dwellers reward, night day 92. 1 drunk at the Magic Society, evening day 114. +2 Abandon the Lead Barge bonus (late morning day 148). +2 Hold the Well bonus (early morning day 149). +1 The Empty Tower optional (late afternoon day 149). +2 What the Water Wants optional (dawn day 153).",
         "slot": ""
       },
       {
@@ -4264,6 +4264,18 @@
         "qty": 1,
         "name": "Waxed-canvas map case",
         "note": "Mundane. A tube of stiff waxed canvas about 18 inches long with a leather end cap and shoulder strap; keeps rolled maps and papers dry. Word from the East Stream reward, early afternoon day 152.",
+        "slot": ""
+      },
+      {
+        "qty": 1,
+        "name": "Light Quintessence",
+        "note": "What the Water Wants bonus reward, dawn day 153.",
+        "slot": ""
+      },
+      {
+        "qty": 1,
+        "name": "Folding brass spyglass",
+        "note": "Iron rank, common. Collapses to about 6 inches; clear out to about a mile. What the Water Wants main reward, dawn day 153.",
         "slot": ""
       }
     ],
@@ -5123,7 +5135,7 @@
   },
   "next": "Follow the Stream: the team is on the second island and searching it. Nate is scouting the right-hand beach round to the middle; anything built, carved or dug, he leaves alone and fetches Kessler. The report to Danielle's river camp is still owed.\nThe lamp (hired signaller, caught night 151): her crew was hired to hold the stone for a buyer; the payers seal in green wax, which Penhallow names as the Greenstone Waterworks office seal; the stone's owners want it back before the new moon (about 9 days, so around day 160). Bonus open: learn who made the circle-and-wave mark.\nTwin stone: in Pocket Space under Danielle's order (out only on her say). Orsell's ink binding is a siphon built to draw, keyed to the dark of the moon.\nLighthouse: main objectives done. Orsell escaped and is now Corvan's problem, with two silvers left at the wells. The cut is a slot canyon about 4 miles east with a cold firepit (Ashe and Farrah); what it's for is still unknown. The bonus (last line unwritten past the new moon) and the optional (what the cut is for) are still open.\nBag man: in Society custody under Danielle's guard (protection, not a pardon). Penhallow still wants to read the twin's binding.\nSympathetic residue: Nate carries a faint trace of the keyed anchor stone (smells like a well bucket); Penhallow says it fades in about a week, but the right ritual could track him. Danielle now calls him a lead, not bait.\nDry Wells: entered the astral space (a jungle) through a stable water aperture; two other apertures blinked out. Still to do: learn why the apertures and water are failing, and keep Team Kessler alive.\nDanielle has the anchor stone and has called the Magic Society ritualists; she's marked the delta tunnel, Mallow's Cup and the relay station on her map.\nCircle-with-a-wave maker: a polite, ink-fingered Greenstone man with two guards and a green-sealed 'Waterworks survey' paper went north, asking after outworlders. A light flashed twice in the north on night 149.\nMallow's Cup: the water aperture under the pool keeps it dense; it will spawn again in about a month without a ritualist.\nIdris is owed a daylight aiming lesson with the mirror he bought.\nAshe knows about Nate's loot ability and isn't asking yet; Kessler and the convoy know Nate is an outworlder.\nThe Reader (a robed sand-caster, likely silver+) knows Nate's name.\nSeven: dinner promise, and she'll tell him her real name.\nStill open in Greenstone: Rufus's private talk, Farrah's opportunity, Vance's book, Tobin and the watchers, Hollis and the Turning Millstone, the Lightning Essence decision, and waiting for Arella.",
   "about": "Nate Maray's campaign sheet. Edit this file after each scene and set rev to a new string. Equip, loadouts, and pinned tabs stay on the phone. See DATA_SCHEMA.md.",
-  "coins": "1 silver · 8016 iron · 330 lesser",
+  "coins": "1 silver · 8201 iron · 330 lesser",
   "racial": [
     {
       "name": "Relentless Momentum",
@@ -5195,6 +5207,7 @@
     ],
     "missionNames": [
       "Hunter's Road IV",
+      "What the Water Wants",
       "Follow the Stream",
       "Lighthouse",
       "Follow the Line",
@@ -5207,24 +5220,24 @@
   "vitals": [
     {
       "pct": 100,
-      "note": "Right palm still paper-dry from the cistern stone, but no longer hurting.",
+      "note": "Full after a night's sleep in Danielle's river camp; dawn day 153.",
       "tone": "health",
       "label": "HEALTH",
       "value": "100%"
     },
     {
-      "pct": 45,
-      "note": "Return run island 3 to Danielle's river camp under Stormveil, afternoon day 152: mark-to-mark Star Marks (2% each) and the bank route's longer Stormveil upkeep (1% a minute). Arrived at camp under a third. Stormveil dropped at the healer's tent while relaying Danielle's answer to Harl. Meditated about 40 minutes on the dirt outside the tent, recovering to about 40%. Rested on into the amber light: about 45%.",
+      "pct": 80,
+      "note": "Dead-tree pool test, dawn day 153: Stormveil conjured (5%) plus about 2 minutes of upkeep, then Arc Step (4%) and Comet Strike (6%) onto the creature beside Harl. Stormveil still up. Starfall Feast (5%) on the one Comet Burn, refunding a little; then the finishing Invictus swing.",
       "tone": "mana",
       "label": "MANA",
-      "value": "45%"
+      "value": "80%"
     },
     {
-      "pct": 55,
-      "note": "Second 4-mile run of the day, island 3 back to the river camp along the stream bank (roots, mud, a trunk vaulted twice), afternoon day 152. Strider's Pin trims running cost a little. About 40 minutes sitting and meditating at camp: recovering. Still resting into early evening: about 55%.",
+      "pct": 93,
+      "note": "Dead-tree pool test, dawn day 153: laps on the water, then Comet Strike (5%). Small top-up from Starfall Feast.",
       "tone": "stamina",
       "label": "STAMINA",
-      "value": "55%"
+      "value": "93%"
     }
   ],
   "profile": [
@@ -5296,7 +5309,7 @@
     }
   ],
   "identity": {
-    "asOf": "Evening, day 152 in this world, Danielle's river camp, outside the blue-flag healer's tent.",
+    "asOf": "Dawn, day 153 in this world, the dead-tree pool below Danielle's river camp.",
     "name": "Nate Maray",
     "rank": "Iron rank",
     "slots": [
@@ -5324,8 +5337,14 @@
     "kicker": "AETHER SYSTEM · OUTWORLDER",
     "essenceLine": "4 of 4 essences"
   },
-  "location": "Resting outside the blue-flag healer's tent in Danielle's river camp as the light goes amber, Harl burning fish at the second fire, early evening on day 152.",
+  "location": "Standing on the water beside Harl at the dead-tree pool below Danielle's river camp, the grey stream creature dead and floating belly-up at his boots, Stormveil still up, dawn on day 153.",
   "missions": [
+    {
+      "kind": "SYSTEM",
+      "name": "What the Water Wants",
+      "detail": "Landed and accepted at dusk day 152 at the east-stream crew's second fire when Nate agreed to Danielle Geller's test for tomorrow, rested: someone stands still in the shallows while Nate runs the water, and they watch which the grey stream creature chooses. Set for dawn day 153 at the dead-tree pool: Harl stands still in the shallows, Nate runs the water, Danielle watches from the bank. Main: take part in Danielle's test, running the water 1/1; learn what draws the creature (movement in the water, stillness, or first pick and commit) 1/1 (stillness: it ignored Nate's running, noise, lightning and a hammer to the head, and kept going for still-standing Harl). Optional: the person standing in the shallows is never bitten 1/1. Bonus: finish the test before noon 1/1 (dawn). Hidden (not shown): follow one back toward where they are coming from 0/1. Rewards: main 120 iron, 1 folding brass spyglass; optional 40 iron, 2 healing potions (everyday, iron rank); bonus 1 Light Quintessence; hidden 1 awakening stone (unrevealed). Plus unlisted spirit coins. MAIN COMPLETE dawn day 153, dead-tree pool. Paid: main 120 iron + 25 unlisted, 1 folding brass spyglass; optional 40 iron, 2 healing potions; bonus 1 Light Quintessence. Hidden still open (follow one back toward where they come from).",
+      "status": "MAIN COMPLETE"
+    },
     {
       "kind": "SYSTEM",
       "name": "Word from the East Stream",
@@ -5347,7 +5366,7 @@
     {
       "kind": "SYSTEM",
       "name": "Hunter's Road IV",
-      "detail": "Landed late morning day 152 at the leaning tree on the stream below Danielle's camp. Objective: slay one-star monsters 1/75 (1: auraless grey eyeless stream creature, rowboat-long, thrown Comet Strike then three thrown Invictus hits, shallows below Danielle's river camp, early afternoon day 152). Rewards on completion: 750 iron spirit coins, 2 Lightning Quintessence, 1 Wind Quintessence, 1 Awakening Stone, and an iron-rank equipment item.",
+      "detail": "Landed late morning day 152 at the leaning tree on the stream below Danielle's camp. Objective: slay one-star monsters 2/75 (2: auraless grey stream creature at the dead-tree pool, Arc Step plus Comet Strike to the skull, then Starfall Feast and a downward Invictus swing, beside Harl, dawn day 153; 1: auraless grey eyeless stream creature, rowboat-long, thrown Comet Strike then three thrown Invictus hits, shallows below Danielle's river camp, early afternoon day 152). Rewards on completion: 750 iron spirit coins, 2 Lightning Quintessence, 1 Wind Quintessence, 1 Awakening Stone, and an iron-rank equipment item.",
       "status": "ACTIVE"
     },
     {
@@ -5972,10 +5991,10 @@
     }
   ],
   "worldTime": {
-    "day": 152,
-    "time": "Evening",
-    "detail": "Resting at Danielle's river camp; Nate turned down the strait-warning run and two rested teams were sent to the stream mouth instead.",
-    "dayLabel": "152 days in this world"
+    "day": 153,
+    "time": "Dawn",
+    "detail": "Mist on the water at the dead-tree pool; Danielle's test is about to start.",
+    "dayLabel": "153 days in this world"
   },
   "abilityMeta": {
     "slotsLabel": "LIGHTNING 4/5 · STAR 4/5 · WIND 4/5 · COMET 4/5 AWAKENED",
