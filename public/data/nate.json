@@ -4113,7 +4113,7 @@
       }
     ]
   },
-  "rev": "2026-11-23-aether-1102",
+  "rev": "2026-11-23-aether-1103",
   "gear": {
     "doll": [
       [
@@ -5336,7 +5336,7 @@
     "kicker": "AETHER SYSTEM · OUTWORLDER",
     "essenceLine": "4 of 4 essences"
   },
-  "location": "Back in the island 3 column clearing with Kessler's team, who plan to land on island 4's sandy cove, Kessler offering a rope to run across the 600 ft gap, Stormveil up, morning day 153.",
+  "location": "In the island 3 column clearing with Kessler's team, packing to swim to island 4's sandy cove once the relief group arrives, Stormveil up, morning day 153.",
   "missions": [
     {
       "kind": "SYSTEM",
