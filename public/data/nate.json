@@ -4113,7 +4113,7 @@
       }
     ]
   },
-  "rev": "2026-11-23-aether-1096",
+  "rev": "2026-11-23-aether-1097",
   "gear": {
     "doll": [
       [
@@ -5207,7 +5207,6 @@
     ],
     "missionNames": [
       "Hunter's Road IV",
-      "What the Water Wants",
       "Follow the Stream",
       "Lighthouse",
       "Follow the Line",
@@ -5337,13 +5336,13 @@
     "kicker": "AETHER SYSTEM · OUTWORLDER",
     "essenceLine": "4 of 4 essences"
   },
-  "location": "Back out in the dead-tree pool below Danielle's river camp after three passes under the undercut bank, Stormveil up, shortly after the wake bell on day 153.",
+  "location": "Running laps on the dead-tree pool below Danielle's river camp, Stormveil up, with Danielle sending search teams back out to the islands after the next meal, day 153.",
   "missions": [
     {
       "kind": "SYSTEM",
       "name": "What the Water Wants",
-      "detail": "Landed and accepted at dusk day 152 at the east-stream crew's second fire when Nate agreed to Danielle Geller's test for tomorrow, rested: someone stands still in the shallows while Nate runs the water, and they watch which the grey stream creature chooses. Set for dawn day 153 at the dead-tree pool: Harl stands still in the shallows, Nate runs the water, Danielle watches from the bank. Main: take part in Danielle's test, running the water 1/1; learn what draws the creature (movement in the water, stillness, or first pick and commit) 1/1 (stillness: it ignored Nate's running, noise, lightning and a hammer to the head, and kept going for still-standing Harl). Optional: the person standing in the shallows is never bitten 1/1. Bonus: finish the test before noon 1/1 (dawn). Hidden (not shown): follow one back toward where they are coming from 0/1. Rewards: main 120 iron, 1 folding brass spyglass; optional 40 iron, 2 healing potions (everyday, iron rank); bonus 1 Light Quintessence; hidden 1 awakening stone (unrevealed). Plus unlisted spirit coins. MAIN COMPLETE dawn day 153, dead-tree pool. Paid: main 120 iron + 25 unlisted, 1 folding brass spyglass; optional 40 iron, 2 healing potions; bonus 1 Light Quintessence. Hidden still open (follow one back toward where they come from).",
-      "status": "MAIN COMPLETE"
+      "detail": "Landed and accepted at dusk day 152 at the east-stream crew's second fire when Nate agreed to Danielle Geller's test for tomorrow, rested: someone stands still in the shallows while Nate runs the water, and they watch which the grey stream creature chooses. Set for dawn day 153 at the dead-tree pool: Harl stands still in the shallows, Nate runs the water, Danielle watches from the bank. Main: take part in Danielle's test, running the water 1/1; learn what draws the creature (movement in the water, stillness, or first pick and commit) 1/1 (stillness: it ignored Nate's running, noise, lightning and a hammer to the head, and kept going for still-standing Harl). Optional: the person standing in the shallows is never bitten 1/1. Bonus: finish the test before noon 1/1 (dawn). Hidden (not shown): follow one back toward where they are coming from 0/1. Rewards: main 120 iron, 1 folding brass spyglass; optional 40 iron, 2 healing potions (everyday, iron rank); bonus 1 Light Quintessence; hidden 1 awakening stone (unrevealed). Plus unlisted spirit coins. MAIN COMPLETE dawn day 153, dead-tree pool. Paid: main 120 iron + 25 unlisted, 1 folding brass spyglass; optional 40 iron, 2 healing potions; bonus 1 Light Quintessence. COMPLETE after the wake bell day 153 when Danielle closed the creature thread (bank staked off and guarded, the tunnel left for her report). Hidden objective lapsed unmet and unrevealed.",
+      "status": "COMPLETE"
     },
     {
       "kind": "SYSTEM",
