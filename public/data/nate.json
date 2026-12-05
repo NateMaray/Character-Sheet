@@ -4113,7 +4113,7 @@
       }
     ]
   },
-  "rev": "2026-11-23-aether-1097",
+  "rev": "2026-11-23-aether-1102",
   "gear": {
     "doll": [
       [
@@ -5225,18 +5225,18 @@
       "value": "100%"
     },
     {
-      "pct": 78,
-      "note": "Dead-tree pool, after the wake bell, day 153: Stormveil (5%) plus upkeep, Arc Step (4%), Comet Strike (6%), Starfall Feast (5%, small refund). Stormveil still up while he loots and scouts the roots.",
+      "pct": 63,
+      "note": "Day 153: the dead-tree pool fight, then Stormveil upkeep for the whole run from camp to the island 3 column clearing (two straits). Stormveil still up.",
       "tone": "mana",
       "label": "MANA",
-      "value": "78%"
+      "value": "63%"
     },
     {
-      "pct": 93,
-      "note": "Dead-tree pool test, after the wake bell, day 153: laps on the water, then Comet Strike (5%). Small top-up from Starfall Feast.",
+      "pct": 85,
+      "note": "Day 153: the dead-tree pool fight, then the full run from camp to the island 3 column clearing, including the gully climb.",
       "tone": "stamina",
       "label": "STAMINA",
-      "value": "93%"
+      "value": "85%"
     }
   ],
   "profile": [
@@ -5308,7 +5308,7 @@
     }
   ],
   "identity": {
-    "asOf": "After the wake bell, day 153 in this world, the dead-tree pool below Danielle's river camp.",
+    "asOf": "Morning (after the wake bell), day 153 in this world, the column clearing on island 3.",
     "name": "Nate Maray",
     "rank": "Iron rank",
     "slots": [
@@ -5336,7 +5336,7 @@
     "kicker": "AETHER SYSTEM · OUTWORLDER",
     "essenceLine": "4 of 4 essences"
   },
-  "location": "Running laps on the dead-tree pool below Danielle's river camp, Stormveil up, with Danielle sending search teams back out to the islands after the next meal, day 153.",
+  "location": "Back in the island 3 column clearing with Kessler's team, who plan to land on island 4's sandy cove, Kessler offering a rope to run across the 600 ft gap, Stormveil up, morning day 153.",
   "missions": [
     {
       "kind": "SYSTEM",
@@ -5991,8 +5991,8 @@
   ],
   "worldTime": {
     "day": 153,
-    "time": "After the wake bell",
-    "detail": "The astral space has no night; the sun circles the sky. Shortly after Danielle's wake bell, at the dead-tree pool, the creature test done and the undercut bank scouted.",
+    "time": "Morning",
+    "detail": "No night in this astral space; the sun circles. After the wake bell, Nate is running ahead from Danielle's river camp to Kessler's team at the island 3 column.",
     "dayLabel": "153 days in this world"
   },
   "abilityMeta": {
