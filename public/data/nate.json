@@ -4113,7 +4113,7 @@
       }
     ]
   },
-  "rev": "2026-11-23-aether-1086",
+  "rev": "2026-11-23-aether-1087",
   "gear": {
     "doll": [
       [
@@ -5213,18 +5213,18 @@
       "value": "100%"
     },
     {
-      "pct": 40,
-      "note": "Return run island 3 to Danielle's river camp under Stormveil, afternoon day 152: mark-to-mark Star Marks (2% each) and the bank route's longer Stormveil upkeep (1% a minute). Arrived at camp under a third. Stormveil dropped at the healer's tent while relaying Danielle's answer to Harl. Meditated about 40 minutes on the dirt outside the tent, recovering to about 40%.",
+      "pct": 45,
+      "note": "Return run island 3 to Danielle's river camp under Stormveil, afternoon day 152: mark-to-mark Star Marks (2% each) and the bank route's longer Stormveil upkeep (1% a minute). Arrived at camp under a third. Stormveil dropped at the healer's tent while relaying Danielle's answer to Harl. Meditated about 40 minutes on the dirt outside the tent, recovering to about 40%. Rested on into the amber light: about 45%.",
       "tone": "mana",
       "label": "MANA",
-      "value": "40%"
+      "value": "45%"
     },
     {
-      "pct": 50,
-      "note": "Second 4-mile run of the day, island 3 back to the river camp along the stream bank (roots, mud, a trunk vaulted twice), afternoon day 152. Strider's Pin trims running cost a little. About 40 minutes sitting and meditating at camp: recovering.",
+      "pct": 55,
+      "note": "Second 4-mile run of the day, island 3 back to the river camp along the stream bank (roots, mud, a trunk vaulted twice), afternoon day 152. Strider's Pin trims running cost a little. About 40 minutes sitting and meditating at camp: recovering. Still resting into early evening: about 55%.",
       "tone": "stamina",
       "label": "STAMINA",
-      "value": "50%"
+      "value": "55%"
     }
   ],
   "profile": [
@@ -5296,7 +5296,7 @@
     }
   ],
   "identity": {
-    "asOf": "Late afternoon, day 152 in this world, Danielle's river camp, outside the blue-flag healer's tent.",
+    "asOf": "Evening, day 152 in this world, Danielle's river camp, outside the blue-flag healer's tent.",
     "name": "Nate Maray",
     "rank": "Iron rank",
     "slots": [
@@ -5324,7 +5324,7 @@
     "kicker": "AETHER SYSTEM · OUTWORLDER",
     "essenceLine": "4 of 4 essences"
   },
-  "location": "Sitting outside the blue-flag healer's tent in Danielle's river camp after meditating, Danielle's ledger-keeper asking him to mark the east-stream attack on the camp chart, late afternoon on day 152.",
+  "location": "Resting outside the blue-flag healer's tent in Danielle's river camp as the light goes amber, Harl burning fish at the second fire, early evening on day 152.",
   "missions": [
     {
       "kind": "SYSTEM",
@@ -5973,8 +5973,8 @@
   ],
   "worldTime": {
     "day": 152,
-    "time": "Late afternoon",
-    "detail": "At Danielle's river camp after a meditation; Danielle's ledger-keeper has brought the camp chart.",
+    "time": "Evening",
+    "detail": "Resting at Danielle's river camp; Nate turned down the strait-warning run and two rested teams were sent to the stream mouth instead.",
     "dayLabel": "152 days in this world"
   },
   "abilityMeta": {
