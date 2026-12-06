@@ -4113,7 +4113,7 @@
       }
     ]
   },
-  "rev": "2026-11-23-aether-1210",
+  "rev": "2026-11-23-aether-1220",
   "gear": {
     "doll": [
       [
@@ -4159,7 +4159,7 @@
         "note": "From the cistern oilcloth packet. Same mark as the Waterworks bribers. Rufus: a membership token or a key."
       },
       {
-        "qty": 10,
+        "qty": 9,
         "name": "Healing potion (everyday, iron rank)",
         "note": "From Jory Tillman, 5 iron each. Space them out; no mana potion while coin magic is still in you. +1 from Cellar Dwellers reward, night day 92. 1 drunk at the Magic Society, evening day 114. +2 Abandon the Lead Barge bonus (late morning day 148). +2 Hold the Well bonus (early morning day 149). +1 The Empty Tower optional (late afternoon day 149). +2 What the Water Wants optional (dawn day 153). 1 given to Gary (crushed ribs) on the north line of the river camp, early afternoon day 153. 1 given to the wounded adventurer he saved from the puppets east of the north line, early afternoon day 153. 1 given to a wounded young man with a bolt in his thigh in the healers' tent, early afternoon day 153. 1 given to a bleeding team-one survivor in the Constellation pool on the north-east island beach, early afternoon day 153.",
         "slot": ""
@@ -5255,18 +5255,18 @@
       "value": "92%"
     },
     {
-      "pct": 62,
-      "note": "Day 153: about 74%; five Star Marks (10%) and High Wind upkeep (about 2%), about 62%. High Wind still up.",
+      "pct": 78,
+      "note": "Star Mark 2% on a carried bread-loaf rock; Stormveil upkeep over several minutes of escort",
       "tone": "mana",
       "label": "MANA",
-      "value": "62%"
+      "value": "78%"
     },
     {
-      "pct": 81,
-      "note": "Day 153: about 86%; five marked throws wrecked the last five puppets, about 81%. Momentum 21 (doubled inside High Wind).",
+      "pct": 60,
+      "note": "Momentum about 40 (three and a half rounds of lobbing at the carried rock while scouting ahead)",
       "tone": "stamina",
       "label": "STAMINA",
-      "value": "81%"
+      "value": "60%"
     }
   ],
   "profile": [
@@ -5366,7 +5366,7 @@
     "kicker": "AETHER SYSTEM · OUTWORLDER",
     "essenceLine": "4 of 4 essences"
   },
-  "location": "Standing in his High Wind column amid the wrecked puppet pack on the beach south of the ravine as team two emerges with three rescued survivors, early afternoon day 153.",
+  "location": "About 100 ft ahead of team two on the tideline, scouting the treeline while lobbing at a marked rock, just after a flock of birds burst from the trees 300 ft ahead, early afternoon day 153.",
   "missions": [
     {
       "kind": "SYSTEM",
