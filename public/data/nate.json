@@ -4113,7 +4113,7 @@
       }
     ]
   },
-  "rev": "2026-11-23-aether-1131",
+  "rev": "2026-11-23-aether-1137",
   "gear": {
     "doll": [
       [
@@ -4276,6 +4276,24 @@
         "qty": 1,
         "name": "Folding brass spyglass",
         "note": "Iron rank, common. Collapses to about 6 inches; clear out to about a mile. What the Water Wants main reward, dawn day 153.",
+        "slot": ""
+      },
+      {
+        "qty": 3,
+        "name": "Animated stone plate",
+        "note": "Bronze rank, crafting material. Dense grey stone slabs still faintly holding animation magic; a golem-maker or smith could use them. Looted from the bronze stone golem, river camp attack, early afternoon day 153.",
+        "slot": ""
+      },
+      {
+        "qty": 1,
+        "name": "Cracked animation lens",
+        "note": "Bronze rank, damaged. A fist-sized lens of cloudy crystal, split down the middle, that sat at the stone golem's centre. Looted from the bronze stone golem, river camp attack, early afternoon day 153.",
+        "slot": ""
+      },
+      {
+        "qty": 12,
+        "name": "Enchanted puppet wire",
+        "note": "Iron rank, crafting material. Coils of fine, springy wire from the wooden puppets' joints. Looted from four puppets, river camp attack, early afternoon day 153.",
         "slot": ""
       }
     ],
@@ -4620,7 +4638,7 @@
       {
         "qty": "",
         "name": "Invictus",
-        "note": "Drawn from Pocket Space mid-stream, early afternoon day 152; Charged discharged into the grey stream creature.",
+        "note": "In hand at the river camp attack, early afternoon day 153; smashed four wooden puppets.",
         "slot": "Main hand",
         "empty": "none"
       },
@@ -5225,18 +5243,18 @@
       "value": "100%"
     },
     {
-      "pct": 78,
-      "note": "Day 153: about 75% on reaching the rise. Around half an hour of quiet watching brought it to about 82%; one Arc Step from the fall down the rise to the camp edge (4%), about 78%.",
+      "pct": 50,
+      "note": "Day 153: about 54% after the stone golem fight. One Arc Step onto the puppet dragging a wounded woman from the healers' rows (4%), about 50%.",
       "tone": "mana",
       "label": "MANA",
-      "value": "78%"
+      "value": "50%"
     },
     {
-      "pct": 88,
-      "note": "Day 153: about 85% on reaching the rise; quiet watching, then a short run to the command tent, about 88%.",
+      "pct": 54,
+      "note": "Day 153: about 60% after carrying the wounded bronze-ranker to the healers; five rapid Invictus throws and a smash to stop six puppets, about 54%.",
       "tone": "stamina",
       "label": "STAMINA",
-      "value": "88%"
+      "value": "54%"
     }
   ],
   "profile": [
@@ -5336,7 +5354,7 @@
     "kicker": "AETHER SYSTEM · OUTWORLDER",
     "essenceLine": "4 of 4 essences"
   },
-  "location": "Outside Danielle Geller's command tent at the river camp, having just reported the abandoned sword on island 3 as she orders full mobilisation, early afternoon day 153.",
+  "location": "At the healers' rows beside Danielle Geller's command tent over six wrecked puppets as the steel spider reaches the east edge of camp, early afternoon day 153.",
   "missions": [
     {
       "kind": "SYSTEM",
@@ -5998,7 +6016,7 @@
   "worldTime": {
     "day": 153,
     "time": "Early afternoon",
-    "detail": "Early afternoon, day 153, outside Danielle Geller's command tent at the river camp; Danielle has ordered full mobilisation after Nate's report of the abandoned sword on island 3.",
+    "detail": "Early afternoon, day 153, the river camp under attack by a construct army and twelve robed riders.",
     "dayLabel": "153 days in this world"
   },
   "abilityMeta": {
