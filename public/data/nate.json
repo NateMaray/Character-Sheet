@@ -4113,7 +4113,7 @@
       }
     ]
   },
-  "rev": "2026-11-23-aether-1206",
+  "rev": "2026-11-23-aether-1210",
   "gear": {
     "doll": [
       [
@@ -5255,18 +5255,18 @@
       "value": "92%"
     },
     {
-      "pct": 98,
-      "note": "Day 153: full after Second Wind; Star Mark on the lead puppet running for team two's ravine (2%), about 98%.",
+      "pct": 62,
+      "note": "Day 153: about 74%; five Star Marks (10%) and High Wind upkeep (about 2%), about 62%. High Wind still up.",
       "tone": "mana",
       "label": "MANA",
-      "value": "98%"
+      "value": "62%"
     },
     {
-      "pct": 93,
-      "note": "Day 153: about 96%; three more throws wrecked three more puppets, about 93%. Momentum 0.",
+      "pct": 81,
+      "note": "Day 153: about 86%; five marked throws wrecked the last five puppets, about 81%. Momentum 21 (doubled inside High Wind).",
       "tone": "stamina",
       "label": "STAMINA",
-      "value": "93%"
+      "value": "81%"
     }
   ],
   "profile": [
@@ -5366,7 +5366,7 @@
     "kicker": "AETHER SYSTEM · OUTWORLDER",
     "essenceLine": "4 of 4 essences"
   },
-  "location": "Ringed by crouching puppets 20 ft out on the beach south of the ravine, the marked lead runner and two more gone up the ravine toward team two, early afternoon day 153.",
+  "location": "Standing in his High Wind column amid the wrecked puppet pack on the beach south of the ravine as team two emerges with three rescued survivors, early afternoon day 153.",
   "missions": [
     {
       "kind": "SYSTEM",
