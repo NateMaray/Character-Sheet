@@ -4113,7 +4113,7 @@
       }
     ]
   },
-  "rev": "2026-11-23-aether-1137",
+  "rev": "2026-11-23-aether-1145",
   "gear": {
     "doll": [
       [
@@ -4165,9 +4165,9 @@
         "slot": ""
       },
       {
-        "qty": 6,
+        "qty": 5,
         "name": "Mana potion (everyday, iron rank)",
-        "note": "From Jory Tillman, 4 iron each. Space them out; no mana potion while coin magic is still in you. 1 drunk at Osric's hut before the big frog fight (afternoon day 109). 1 drunk mid-fight against the marsh hydra (early afternoon day 114). +1 Waiting Downstream hidden (late morning day 152). 1 drunk in the island 3 relay clearing before the recall run (early afternoon day 152). 1 drunk at the blue-flag healer's tent, early afternoon day 152. 1 drunk in the island 3 clearing, early afternoon day 152.",
+        "note": "From Jory Tillman, 4 iron each. Space them out; no mana potion while coin magic is still in you. 1 drunk at Osric's hut before the big frog fight (afternoon day 109). 1 drunk mid-fight against the marsh hydra (early afternoon day 114). +1 Waiting Downstream hidden (late morning day 152). 1 drunk in the island 3 relay clearing before the recall run (early afternoon day 152). 1 drunk at the blue-flag healer's tent, early afternoon day 152. 1 drunk in the island 3 clearing, early afternoon day 152. 1 drunk mid-fight against the silver-rank steel spider, early afternoon day 153.",
         "slot": ""
       },
       {
@@ -5236,25 +5236,25 @@
   },
   "vitals": [
     {
-      "pct": 100,
-      "note": "Full after a rest period in Danielle's river camp (endless daylight), day 153.",
+      "pct": 92,
+      "note": "Day 153: a silver-rank robed fighter's kick clipped his shoulder blade; Relentless Momentum turned most of it into speed. Bruised shoulder, still working, about 92%.",
       "tone": "health",
       "label": "HEALTH",
-      "value": "100%"
+      "value": "92%"
     },
     {
-      "pct": 50,
-      "note": "Day 153: about 54% after the stone golem fight. One Arc Step onto the puppet dragging a wounded woman from the healers' rows (4%), about 50%.",
+      "pct": 88,
+      "note": "Day 153: about 56%; Arc Step (4%) and Comet Strike (6%) spent, then the 30 Momentum burned off and surged mana back near the top; final Arc Step to the command tent (4%), about 88%. Potion remnant may still be active: no coin or mana potion yet.",
       "tone": "mana",
       "label": "MANA",
-      "value": "50%"
+      "value": "88%"
     },
     {
-      "pct": 54,
-      "note": "Day 153: about 60% after carrying the wounded bronze-ranker to the healers; five rapid Invictus throws and a smash to stop six puppets, about 54%.",
+      "pct": 90,
+      "note": "Day 153: about 30%; Comet Strike throw (5%), then the spent Momentum surged stamina back near the top, about 90%. Momentum 0.",
       "tone": "stamina",
       "label": "STAMINA",
-      "value": "54%"
+      "value": "90%"
     }
   ],
   "profile": [
@@ -5354,7 +5354,7 @@
     "kicker": "AETHER SYSTEM · OUTWORLDER",
     "essenceLine": "4 of 4 essences"
   },
-  "location": "At the healers' rows beside Danielle Geller's command tent over six wrecked puppets as the steel spider reaches the east edge of camp, early afternoon day 153.",
+  "location": "Beside the command tent at the river camp, looking back at the rider standing by its crippled steel spider after Comet Strike tore off a rear leg, early afternoon day 153.",
   "missions": [
     {
       "kind": "SYSTEM",
