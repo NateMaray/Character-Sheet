@@ -4113,7 +4113,7 @@
       }
     ]
   },
-  "rev": "2026-11-23-aether-1175",
+  "rev": "2026-11-23-aether-1178",
   "gear": {
     "doll": [
       [
@@ -4306,6 +4306,12 @@
         "qty": 1,
         "name": "Earth Quintessence",
         "note": "Hold the River Camp optional reward, early afternoon day 153.",
+        "slot": ""
+      },
+      {
+        "qty": 1,
+        "name": "Invictus",
+        "note": "Put away in Pocket Space sitting with Rufus and Gary on the river camp shore, early afternoon day 153.",
         "slot": ""
       }
     ],
@@ -4649,10 +4655,10 @@
       },
       {
         "qty": "",
-        "name": "Invictus",
-        "note": "In hand at the river camp attack, early afternoon day 153; smashed four wooden puppets.",
+        "name": "",
+        "note": "",
         "slot": "Main hand",
-        "empty": "none"
+        "empty": "empty"
       },
       {
         "qty": 1,
@@ -5366,7 +5372,7 @@
     "kicker": "AETHER SYSTEM · OUTWORLDER",
     "essenceLine": "4 of 4 essences"
   },
-  "location": "On the river camp's shore with Gary pacing beside a silent Rufus, after Danielle ordered Nate to go be their friend, early afternoon day 153.",
+  "location": "In the scorched river camp command tent with Danielle and Emir, five minutes before the first recovery team leaves, early afternoon day 153.",
   "missions": [
     {
       "kind": "SYSTEM",
@@ -5840,6 +5846,12 @@
       "name": "Up the Cut",
       "detail": "Landed mid-afternoon day 109 on the bank below Osric Fenn's hut when Nate proposed scouting north and Humphrey agreed: look, then decide. Clive believes something up the cut is making the thorny-tongue frogs. Party: Nate, Humphrey (with Stash), Clive, Jason (with Colin). Osric goes back on the cart with the healer and guards. Humphrey's rules: turn back when the sun touches the reeds; nobody fights unless he calls it or they are attacked. Objectives: follow the frog trail north past the bend 1/1; find what is making the thorny-tongue frogs 1/1 (ambient magic pooling in a dip up the north channel, flow blocked by a deliberately built, freshly mended mud-and-reed dam about ten minutes north of the dip, builder unknown; Clive watched it form a new monster); turn back by the time the sun touches the reeds 1/1 (Humphrey called it at the dam). Bonus: everyone comes back on their own feet 1/1. Rewards: 100 iron spirit coins, 2 Water Quintessence, Fenwalker Boots (iron-rank boots; wearer doesn't sink in mud or marsh and moves through reeds without snagging). Bonus: 40 iron spirit coins, 1 Earth Quintessence. COMPLETE at sunset day 109 on the levee road: 100 iron, 2 Water Quintessence, Fenwalker Boots, bonus 40 iron and 1 Earth Quintessence auto-deposited.",
       "status": "COMPLETE"
+    },
+    {
+      "kind": "SYSTEM",
+      "name": "Between the Teams",
+      "detail": "Landed early afternoon day 153 in the river camp command tent when Danielle Geller assigned Nate as runner for the first three recovery teams (each led by a silver-ranker with a tracking stone) across the nearer islands. Nineteen missing are alive; the stones can locate 14, and 5 read alive but unlocatable (set apart by Emir Bahadir). Danielle's orders: no flares; carry positions, finds and calls for help between the teams and command; no fighting unless forced; refill on driftwood, not trees. First team leaves in five minutes. Objectives: carry messages between the three recovery teams and the command tent 0/1; help bring the locatable missing back to camp 0/14. Bonus: every team returns without a flare going up 0/1. Optional: carry a report from each team leader back to Danielle 0/3. Hidden: ??? Rewards: 170 iron spirit coins, 1 Spirit Quintessence. Bonus: Ever-Warm Flask (iron rank). Optional: 3 Mana potions. Unlisted spirit coins on completion.",
+      "status": "ACTIVE"
     }
   ],
   "abilities": [
