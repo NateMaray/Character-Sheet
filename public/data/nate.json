@@ -4113,7 +4113,7 @@
       }
     ]
   },
-  "rev": "2026-11-23-aether-1127",
+  "rev": "2026-11-23-aether-1131",
   "gear": {
     "doll": [
       [
@@ -5225,18 +5225,18 @@
       "value": "100%"
     },
     {
-      "pct": 70,
-      "note": "Day 153: about 55% after meditating and eating at the river camp. Nearly an hour seated in Danielle's command tent answering questions and sketching the ridge structure for Hesketh, about 70%.",
+      "pct": 78,
+      "note": "Day 153: about 75% on reaching the rise. Around half an hour of quiet watching brought it to about 82%; one Arc Step from the fall down the rise to the camp edge (4%), about 78%.",
       "tone": "mana",
       "label": "MANA",
-      "value": "70%"
+      "value": "78%"
     },
     {
-      "pct": 85,
-      "note": "Day 153: tired from the run back to camp; nearly an hour seated in the command tent, about 85%.",
+      "pct": 88,
+      "note": "Day 153: about 85% on reaching the rise; quiet watching, then a short run to the command tent, about 88%.",
       "tone": "stamina",
       "label": "STAMINA",
-      "value": "85%"
+      "value": "88%"
     }
   ],
   "profile": [
@@ -5336,8 +5336,14 @@
     "kicker": "AETHER SYSTEM · OUTWORLDER",
     "essenceLine": "4 of 4 essences"
   },
-  "location": "In Danielle Geller's command tent at the river camp after sketching the ridge structure for Hesketh, early afternoon day 153.",
+  "location": "Outside Danielle Geller's command tent at the river camp, having just reported the abandoned sword on island 3 as she orders full mobilisation, early afternoon day 153.",
   "missions": [
+    {
+      "kind": "SYSTEM",
+      "name": "Hold the River Camp",
+      "detail": "Landed and accepted early afternoon day 153 when constructs (wood, steel and stone golems, some 2-3 times a man's height) and robed riders, one on a huge steel spider, attacked Danielle Geller's river camp from the east. Main: survive the attack and help repel it 0/1. Bonus: identify which robed rider is giving the orders 1/1 (twelve sandy-robed riders; the rider on the 33 ft steel spider directs the others; reported to Danielle). Optional: keep any of the camp's wounded from being carried off 0/1. Rewards: spirit coins plus 1 item, set on completion. Plus unlisted spirit coins.",
+      "status": "ACTIVE"
+    },
     {
       "kind": "SYSTEM",
       "name": "What the Water Wants",
@@ -5992,7 +5998,7 @@
   "worldTime": {
     "day": 153,
     "time": "Early afternoon",
-    "detail": "Early afternoon, day 153, in Danielle Geller's command tent at the river camp; the eastern scouting team's hour is nearly up with no sign of them.",
+    "detail": "Early afternoon, day 153, outside Danielle Geller's command tent at the river camp; Danielle has ordered full mobilisation after Nate's report of the abandoned sword on island 3.",
     "dayLabel": "153 days in this world"
   },
   "abilityMeta": {
