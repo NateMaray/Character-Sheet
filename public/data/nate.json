@@ -4113,7 +4113,7 @@
       }
     ]
   },
-  "rev": "2026-11-23-aether-1145",
+  "rev": "2026-11-23-aether-1153",
   "gear": {
     "doll": [
       [
@@ -4159,9 +4159,9 @@
         "note": "From the cistern oilcloth packet. Same mark as the Waterworks bribers. Rufus: a membership token or a key."
       },
       {
-        "qty": 15,
+        "qty": 14,
         "name": "Healing potion (everyday, iron rank)",
-        "note": "From Jory Tillman, 5 iron each. Space them out; no mana potion while coin magic is still in you. +1 from Cellar Dwellers reward, night day 92. 1 drunk at the Magic Society, evening day 114. +2 Abandon the Lead Barge bonus (late morning day 148). +2 Hold the Well bonus (early morning day 149). +1 The Empty Tower optional (late afternoon day 149). +2 What the Water Wants optional (dawn day 153).",
+        "note": "From Jory Tillman, 5 iron each. Space them out; no mana potion while coin magic is still in you. +1 from Cellar Dwellers reward, night day 92. 1 drunk at the Magic Society, evening day 114. +2 Abandon the Lead Barge bonus (late morning day 148). +2 Hold the Well bonus (early morning day 149). +1 The Empty Tower optional (late afternoon day 149). +2 What the Water Wants optional (dawn day 153). 1 given to Gary (crushed ribs) on the north line of the river camp, early afternoon day 153.",
         "slot": ""
       },
       {
@@ -5243,18 +5243,18 @@
       "value": "92%"
     },
     {
-      "pct": 88,
-      "note": "Day 153: about 56%; Arc Step (4%) and Comet Strike (6%) spent, then the 30 Momentum burned off and surged mana back near the top; final Arc Step to the command tent (4%), about 88%. Potion remnant may still be active: no coin or mana potion yet.",
+      "pct": 85,
+      "note": "Day 153: about 89%; Arc Step from the healers' tent back to the north line (4%), about 85%.",
       "tone": "mana",
       "label": "MANA",
-      "value": "88%"
+      "value": "85%"
     },
     {
-      "pct": 90,
-      "note": "Day 153: about 30%; Comet Strike throw (5%), then the spent Momentum surged stamina back near the top, about 90%. Momentum 0.",
+      "pct": 93,
+      "note": "Day 153: about 97%; carried Farrah 300 ft at a sprint to the healers' tent, about 93%. Momentum 0.",
       "tone": "stamina",
       "label": "STAMINA",
-      "value": "90%"
+      "value": "93%"
     }
   ],
   "profile": [
@@ -5354,7 +5354,7 @@
     "kicker": "AETHER SYSTEM · OUTWORLDER",
     "essenceLine": "4 of 4 essences"
   },
-  "location": "Beside the command tent at the river camp, looking back at the rider standing by its crippled steel spider after Comet Strike tore off a rear leg, early afternoon day 153.",
+  "location": "On the north line of the river camp near Danielle, as the wounded steel abomination flees east toward the treeline 40 ft past him, early afternoon day 153.",
   "missions": [
     {
       "kind": "SYSTEM",
