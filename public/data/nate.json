@@ -4113,7 +4113,7 @@
       }
     ]
   },
-  "rev": "2026-11-23-aether-1115",
+  "rev": "2026-11-23-aether-1121",
   "gear": {
     "doll": [
       [
@@ -4276,6 +4276,12 @@
         "qty": 1,
         "name": "Folding brass spyglass",
         "note": "Iron rank, common. Collapses to about 6 inches; clear out to about a mile. What the Water Wants main reward, dawn day 153.",
+        "slot": ""
+      },
+      {
+        "qty": 1,
+        "name": "Hesketh's charcoal rubbing",
+        "note": "The clearest rubbing of the surviving symbol ring on island 4's second column, for Lady Geller. Stored dry, morning day 153.",
         "slot": ""
       }
     ],
@@ -5225,18 +5231,18 @@
       "value": "100%"
     },
     {
-      "pct": 80,
-      "note": "Day 153: Stormveil upkeep to island 4's cove, dropped at about 58%. Six iron spirit coins on the beach brought it to about 80%, a little rest to about 84%, then an Arc Step (4%) to the top of the cove rocks, about 80%.",
+      "pct": 40,
+      "note": "Day 153: about 68% at island 3's far beach, then about half an hour of Stormveil upkeep running islands 2 and 1 and up the stream to the river camp, about 40%. Stormveil dropped in Danielle's command tent.",
       "tone": "mana",
       "label": "MANA",
-      "value": "80%"
+      "value": "40%"
     },
     {
-      "pct": 85,
-      "note": "Day 153: the dead-tree pool fight, then the full run from camp to the island 3 column clearing, including the gully climb.",
+      "pct": 60,
+      "note": "Day 153: about half an hour of hard running from island 3 back to the river camp.",
       "tone": "stamina",
       "label": "STAMINA",
-      "value": "85%"
+      "value": "60%"
     }
   ],
   "profile": [
@@ -5308,7 +5314,7 @@
     }
   ],
   "identity": {
-    "asOf": "Morning (after the wake bell), day 153 in this world, the sandy cove on island 4.",
+    "asOf": "Late morning, day 153 in this world, Lady Geller's command tent at the river camp.",
     "name": "Nate Maray",
     "rank": "Iron rank",
     "slots": [
@@ -5336,7 +5342,7 @@
     "kicker": "AETHER SYSTEM · OUTWORLDER",
     "essenceLine": "4 of 4 essences"
   },
-  "location": "On top of the 30 ft rock pile at the far end of island 4's cove, Idris below, looking over the canopy at a grey square stone structure on a ridge about half a mile inland where the straight trail leads, morning day 153.",
+  "location": "In Lady Danielle Geller's command tent at the river camp with Danielle and Thalia Mercer, just arrived alone with Kessler's golem report and Hesketh's rubbing, Stormveil dropped, late morning day 153.",
   "missions": [
     {
       "kind": "SYSTEM",
@@ -5991,7 +5997,7 @@
   ],
   "worldTime": {
     "day": 153,
-    "time": "Morning",
+    "time": "Late morning",
     "detail": "No night in this astral space; the sun circles. After the wake bell, Nate is running ahead from Danielle's river camp to Kessler's team at the island 3 column.",
     "dayLabel": "153 days in this world"
   },
