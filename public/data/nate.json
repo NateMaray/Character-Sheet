@@ -4113,7 +4113,7 @@
       }
     ]
   },
-  "rev": "2026-11-23-aether-1220",
+  "rev": "2026-11-23-aether-1227",
   "gear": {
     "doll": [
       [
@@ -5255,18 +5255,18 @@
       "value": "92%"
     },
     {
-      "pct": 78,
-      "note": "Star Mark 2% on a carried bread-loaf rock; Stormveil upkeep over several minutes of escort",
+      "pct": 76,
+      "note": "Stormveil dismissed; no upkeep running",
       "tone": "mana",
       "label": "MANA",
-      "value": "78%"
+      "value": "76%"
     },
     {
-      "pct": 60,
-      "note": "Momentum about 40 (three and a half rounds of lobbing at the carried rock while scouting ahead)",
+      "pct": 42,
+      "note": "Momentum about 55 (lobbing at the carried marked rock on the escort to camp)",
       "tone": "stamina",
       "label": "STAMINA",
-      "value": "60%"
+      "value": "42%"
     }
   ],
   "profile": [
@@ -5366,7 +5366,7 @@
     "kicker": "AETHER SYSTEM · OUTWORLDER",
     "essenceLine": "4 of 4 essences"
   },
-  "location": "About 100 ft ahead of team two on the tideline, scouting the treeline while lobbing at a marked rock, just after a flock of birds burst from the trees 300 ft ahead, early afternoon day 153.",
+  "location": "At the camp beach with team two as stretcher-bearers take their wounded, Danielle Geller demanding Nate explain the two south-point explosions, early afternoon day 153.",
   "missions": [
     {
       "kind": "SYSTEM",
@@ -5844,7 +5844,7 @@
     {
       "kind": "SYSTEM",
       "name": "Between the Teams",
-      "detail": "Landed early afternoon day 153 in the river camp command tent when Danielle Geller assigned Nate as runner for the first three recovery teams (each led by a silver-ranker with a tracking stone) across the nearer islands. Nineteen missing are alive; the stones can locate 14, and 5 read alive but unlocatable (set apart by Emir Bahadir). Danielle's orders: no flares; carry positions, finds and calls for help between the teams and command; no fighting unless forced; refill on driftwood, not trees. First team leaves in five minutes. Objectives: carry messages between the three recovery teams and the command tent 1/1 (Danielle's recall order delivered to team two's scar-chinned bronze leader in the south ravine, early afternoon day 153); help bring the locatable missing back to camp 2/14 (Callum Geller, guarded across the channel to the camp beach; a young Geller woman, carried from the north-east island hollow across the channel; early afternoon day 153). Bonus: every team returns without a flare going up 0/1. Optional: carry a report from each team leader back to Danielle 1/3 (team one's silver leader: a puppet nest on the north-east island, team pinned with the 2 missing alive; delivered early afternoon day 153). Hidden: ??? Rewards: 170 iron spirit coins, 1 Spirit Quintessence. Bonus: Ever-Warm Flask (iron rank). Optional: 3 Mana potions. Unlisted spirit coins on completion.",
+      "detail": "Landed early afternoon day 153 in the river camp command tent when Danielle Geller assigned Nate as runner for the first three recovery teams (each led by a silver-ranker with a tracking stone) across the nearer islands. Nineteen missing are alive; the stones can locate 14, and 5 read alive but unlocatable (set apart by Emir Bahadir). Danielle's orders: no flares; carry positions, finds and calls for help between the teams and command; no fighting unless forced; refill on driftwood, not trees. First team leaves in five minutes. Objectives: carry messages between the three recovery teams and the command tent 1/1 (Danielle's recall order delivered to team two's scar-chinned bronze leader in the south ravine, early afternoon day 153); help bring the locatable missing back to camp 5/14 (Callum Geller, guarded across the channel to the camp beach; a young Geller woman, carried from the north-east island hollow across the channel; three rockslide survivors dug out by team two, escorted up the beach to camp; early afternoon day 153). Bonus: every team returns without a flare going up 0/1. Optional: carry a report from each team leader back to Danielle 1/3 (team one's silver leader: a puppet nest on the north-east island, team pinned with the 2 missing alive; delivered early afternoon day 153). Hidden: ??? Rewards: 170 iron spirit coins, 1 Spirit Quintessence. Bonus: Ever-Warm Flask (iron rank). Optional: 3 Mana potions. Unlisted spirit coins on completion.",
       "status": "ACTIVE"
     }
   ],
