@@ -4113,7 +4113,7 @@
       }
     ]
   },
-  "rev": "2026-11-23-aether-1153",
+  "rev": "2026-11-23-aether-1174",
   "gear": {
     "doll": [
       [
@@ -4159,15 +4159,15 @@
         "note": "From the cistern oilcloth packet. Same mark as the Waterworks bribers. Rufus: a membership token or a key."
       },
       {
-        "qty": 14,
+        "qty": 12,
         "name": "Healing potion (everyday, iron rank)",
-        "note": "From Jory Tillman, 5 iron each. Space them out; no mana potion while coin magic is still in you. +1 from Cellar Dwellers reward, night day 92. 1 drunk at the Magic Society, evening day 114. +2 Abandon the Lead Barge bonus (late morning day 148). +2 Hold the Well bonus (early morning day 149). +1 The Empty Tower optional (late afternoon day 149). +2 What the Water Wants optional (dawn day 153). 1 given to Gary (crushed ribs) on the north line of the river camp, early afternoon day 153.",
+        "note": "From Jory Tillman, 5 iron each. Space them out; no mana potion while coin magic is still in you. +1 from Cellar Dwellers reward, night day 92. 1 drunk at the Magic Society, evening day 114. +2 Abandon the Lead Barge bonus (late morning day 148). +2 Hold the Well bonus (early morning day 149). +1 The Empty Tower optional (late afternoon day 149). +2 What the Water Wants optional (dawn day 153). 1 given to Gary (crushed ribs) on the north line of the river camp, early afternoon day 153. 1 given to the wounded adventurer he saved from the puppets east of the north line, early afternoon day 153. 1 given to a wounded young man with a bolt in his thigh in the healers' tent, early afternoon day 153.",
         "slot": ""
       },
       {
-        "qty": 5,
+        "qty": 7,
         "name": "Mana potion (everyday, iron rank)",
-        "note": "From Jory Tillman, 4 iron each. Space them out; no mana potion while coin magic is still in you. 1 drunk at Osric's hut before the big frog fight (afternoon day 109). 1 drunk mid-fight against the marsh hydra (early afternoon day 114). +1 Waiting Downstream hidden (late morning day 152). 1 drunk in the island 3 relay clearing before the recall run (early afternoon day 152). 1 drunk at the blue-flag healer's tent, early afternoon day 152. 1 drunk in the island 3 clearing, early afternoon day 152. 1 drunk mid-fight against the silver-rank steel spider, early afternoon day 153.",
+        "note": "From Jory Tillman, 4 iron each. Space them out; no mana potion while coin magic is still in you. 1 drunk at Osric's hut before the big frog fight (afternoon day 109). 1 drunk mid-fight against the marsh hydra (early afternoon day 114). +1 Waiting Downstream hidden (late morning day 152). 1 drunk in the island 3 relay clearing before the recall run (early afternoon day 152). 1 drunk at the blue-flag healer's tent, early afternoon day 152. 1 drunk in the island 3 clearing, early afternoon day 152. 1 drunk mid-fight against the silver-rank steel spider, early afternoon day 153. +2 Hold the River Camp bonus (early afternoon day 153).",
         "slot": ""
       },
       {
@@ -4294,6 +4294,18 @@
         "qty": 12,
         "name": "Enchanted puppet wire",
         "note": "Iron rank, crafting material. Coils of fine, springy wire from the wooden puppets' joints. Looted from four puppets, river camp attack, early afternoon day 153.",
+        "slot": ""
+      },
+      {
+        "qty": 1,
+        "name": "Self-fuelling lantern (iron rank)",
+        "note": "Hold the River Camp reward, early afternoon day 153. A plain brass lantern that draws a trickle of ambient mana to burn; steady light out to about 30 ft, shutter dims it. Never needs oil.",
+        "slot": ""
+      },
+      {
+        "qty": 1,
+        "name": "Earth Quintessence",
+        "note": "Hold the River Camp optional reward, early afternoon day 153.",
         "slot": ""
       }
     ],
@@ -5153,7 +5165,7 @@
   },
   "next": "Follow the Stream: the team is on the second island and searching it. Nate is scouting the right-hand beach round to the middle; anything built, carved or dug, he leaves alone and fetches Kessler. The report to Danielle's river camp is still owed.\nThe lamp (hired signaller, caught night 151): her crew was hired to hold the stone for a buyer; the payers seal in green wax, which Penhallow names as the Greenstone Waterworks office seal; the stone's owners want it back before the new moon (about 9 days, so around day 160). Bonus open: learn who made the circle-and-wave mark.\nTwin stone: in Pocket Space under Danielle's order (out only on her say). Orsell's ink binding is a siphon built to draw, keyed to the dark of the moon.\nLighthouse: main objectives done. Orsell escaped and is now Corvan's problem, with two silvers left at the wells. The cut is a slot canyon about 4 miles east with a cold firepit (Ashe and Farrah); what it's for is still unknown. The bonus (last line unwritten past the new moon) and the optional (what the cut is for) are still open.\nBag man: in Society custody under Danielle's guard (protection, not a pardon). Penhallow still wants to read the twin's binding.\nSympathetic residue: Nate carries a faint trace of the keyed anchor stone (smells like a well bucket); Penhallow says it fades in about a week, but the right ritual could track him. Danielle now calls him a lead, not bait.\nDry Wells: entered the astral space (a jungle) through a stable water aperture; two other apertures blinked out. Still to do: learn why the apertures and water are failing, and keep Team Kessler alive.\nDanielle has the anchor stone and has called the Magic Society ritualists; she's marked the delta tunnel, Mallow's Cup and the relay station on her map.\nCircle-with-a-wave maker: a polite, ink-fingered Greenstone man with two guards and a green-sealed 'Waterworks survey' paper went north, asking after outworlders. A light flashed twice in the north on night 149.\nMallow's Cup: the water aperture under the pool keeps it dense; it will spawn again in about a month without a ritualist.\nIdris is owed a daylight aiming lesson with the mirror he bought.\nAshe knows about Nate's loot ability and isn't asking yet; Kessler and the convoy know Nate is an outworlder.\nThe Reader (a robed sand-caster, likely silver+) knows Nate's name.\nSeven: dinner promise, and she'll tell him her real name.\nStill open in Greenstone: Rufus's private talk, Farrah's opportunity, Vance's book, Tobin and the watchers, Hollis and the Turning Millstone, the Lightning Essence decision, and waiting for Arella.",
   "about": "Nate Maray's campaign sheet. Edit this file after each scene and set rev to a new string. Equip, loadouts, and pinned tabs stay on the phone. See DATA_SCHEMA.md.",
-  "coins": "1 silver · 8195 iron · 330 lesser",
+  "coins": "1 silver · 8545 iron · 330 lesser",
   "racial": [
     {
       "name": "Relentless Momentum",
@@ -5243,15 +5255,15 @@
       "value": "92%"
     },
     {
-      "pct": 85,
-      "note": "Day 153: about 89%; Arc Step from the healers' tent back to the north line (4%), about 85%.",
+      "pct": 95,
+      "note": "Day 153: about 23%; Star Mark on a treeline trunk and a 40-stack Comet Strike (8%) down to about 15%, then Second Wind restored 80%, about 95%.",
       "tone": "mana",
       "label": "MANA",
-      "value": "85%"
+      "value": "95%"
     },
     {
       "pct": 93,
-      "note": "Day 153: about 97%; carried Farrah 300 ft at a sprint to the healers' tent, about 93%. Momentum 0.",
+      "note": "Day 153: about 46%; about 28 throws to build 40 stacks and the Comet Strike left about 13%, then Second Wind restored 80%, about 93%. Momentum 0 (all consumed).",
       "tone": "stamina",
       "label": "STAMINA",
       "value": "93%"
@@ -5354,13 +5366,13 @@
     "kicker": "AETHER SYSTEM · OUTWORLDER",
     "essenceLine": "4 of 4 essences"
   },
-  "location": "On the north line of the river camp near Danielle, as the wounded steel abomination flees east toward the treeline 40 ft past him, early afternoon day 153.",
+  "location": "At the felled tree on the treeline 150 ft east of the river camp's beach, as Humphrey Geller comes out of the trees carrying a wounded survivor with four more behind him, early afternoon day 153.",
   "missions": [
     {
       "kind": "SYSTEM",
       "name": "Hold the River Camp",
-      "detail": "Landed and accepted early afternoon day 153 when constructs (wood, steel and stone golems, some 2-3 times a man's height) and robed riders, one on a huge steel spider, attacked Danielle Geller's river camp from the east. Main: survive the attack and help repel it 0/1. Bonus: identify which robed rider is giving the orders 1/1 (twelve sandy-robed riders; the rider on the 33 ft steel spider directs the others; reported to Danielle). Optional: keep any of the camp's wounded from being carried off 0/1. Rewards: spirit coins plus 1 item, set on completion. Plus unlisted spirit coins.",
-      "status": "ACTIVE"
+      "detail": "Landed and accepted early afternoon day 153 when constructs (wood, steel and stone golems, some 2-3 times a man's height) and robed riders, one on a huge steel spider, attacked Danielle Geller's river camp from the east. Main: survive the attack and help repel it 1/1 (puppets and riders fell back east dragging the crippled spider; Danielle ordered no pursuit). Bonus: identify which robed rider is giving the orders 1/1 (twelve sandy-robed riders; the rider on the 33 ft steel spider directs the others; reported to Danielle). Optional: keep any of the camp's wounded from being carried off 1/1 (killed the four puppets dragging a wounded adventurer east, about 80 ft past the north line). Rewards: main 200 iron, 1 self-fuelling iron-rank lantern; bonus 60 iron, 2 mana potions (everyday, iron rank); optional 50 iron, 1 Earth Quintessence. Plus unlisted spirit coins. COMPLETE early afternoon day 153 at the river camp. Paid: main 200 iron + 40 unlisted, lantern; bonus 60 iron, 2 mana potions; optional 50 iron, 1 Earth Quintessence.",
+      "status": "COMPLETE"
     },
     {
       "kind": "SYSTEM",
