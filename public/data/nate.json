@@ -4113,7 +4113,7 @@
       }
     ]
   },
-  "rev": "2026-11-23-aether-1121",
+  "rev": "2026-11-23-aether-1127",
   "gear": {
     "doll": [
       [
@@ -4201,15 +4201,15 @@
         "slot": ""
       },
       {
-        "qty": 22,
+        "qty": 18,
         "name": "Squid skewers (harbour squid)",
-        "note": "Fried, extra crispy, from Bette's stall on the harbour docks (dusk day 108). Stays hot in Pocket Space. Two eaten at dawn on day 152, Dry Wells command tent.",
+        "note": "Fried, extra crispy, from Bette's stall on the harbour docks (dusk day 108). Stays hot in Pocket Space. Two eaten at dawn on day 152, Dry Wells command tent. Two more eaten late morning day 153 at the river camp. Two given to Pell around noon day 153.",
         "slot": ""
       },
       {
-        "qty": 20,
+        "qty": 18,
         "name": "Fish-and-onion skewers",
-        "note": "From Bette's stall on the harbour docks (dusk day 108). Stays hot in Pocket Space. Two eaten at the relay bunkhouse, before dawn day 147. Two more eaten at dawn on day 152, Dry Wells command tent.",
+        "note": "From Bette's stall on the harbour docks (dusk day 108). Stays hot in Pocket Space. Two eaten at the relay bunkhouse, before dawn day 147. Two more eaten at dawn on day 152, Dry Wells command tent. Two more eaten late morning day 153 at the river camp.",
         "slot": ""
       },
       {
@@ -4276,12 +4276,6 @@
         "qty": 1,
         "name": "Folding brass spyglass",
         "note": "Iron rank, common. Collapses to about 6 inches; clear out to about a mile. What the Water Wants main reward, dawn day 153.",
-        "slot": ""
-      },
-      {
-        "qty": 1,
-        "name": "Hesketh's charcoal rubbing",
-        "note": "The clearest rubbing of the surviving symbol ring on island 4's second column, for Lady Geller. Stored dry, morning day 153.",
         "slot": ""
       }
     ],
@@ -5231,18 +5225,18 @@
       "value": "100%"
     },
     {
-      "pct": 40,
-      "note": "Day 153: about 68% at island 3's far beach, then about half an hour of Stormveil upkeep running islands 2 and 1 and up the stream to the river camp, about 40%. Stormveil dropped in Danielle's command tent.",
+      "pct": 70,
+      "note": "Day 153: about 55% after meditating and eating at the river camp. Nearly an hour seated in Danielle's command tent answering questions and sketching the ridge structure for Hesketh, about 70%.",
       "tone": "mana",
       "label": "MANA",
-      "value": "40%"
+      "value": "70%"
     },
     {
-      "pct": 60,
-      "note": "Day 153: about half an hour of hard running from island 3 back to the river camp.",
+      "pct": 85,
+      "note": "Day 153: tired from the run back to camp; nearly an hour seated in the command tent, about 85%.",
       "tone": "stamina",
       "label": "STAMINA",
-      "value": "60%"
+      "value": "85%"
     }
   ],
   "profile": [
@@ -5314,7 +5308,7 @@
     }
   ],
   "identity": {
-    "asOf": "Late morning, day 153 in this world, Lady Geller's command tent at the river camp.",
+    "asOf": "Early afternoon, day 153 in this world, the river camp.",
     "name": "Nate Maray",
     "rank": "Iron rank",
     "slots": [
@@ -5342,7 +5336,7 @@
     "kicker": "AETHER SYSTEM · OUTWORLDER",
     "essenceLine": "4 of 4 essences"
   },
-  "location": "In Lady Danielle Geller's command tent at the river camp with Danielle and Thalia Mercer, just arrived alone with Kessler's golem report and Hesketh's rubbing, Stormveil dropped, late morning day 153.",
+  "location": "In Danielle Geller's command tent at the river camp after sketching the ridge structure for Hesketh, early afternoon day 153.",
   "missions": [
     {
       "kind": "SYSTEM",
@@ -5997,8 +5991,8 @@
   ],
   "worldTime": {
     "day": 153,
-    "time": "Late morning",
-    "detail": "No night in this astral space; the sun circles. After the wake bell, Nate is running ahead from Danielle's river camp to Kessler's team at the island 3 column.",
+    "time": "Early afternoon",
+    "detail": "Early afternoon, day 153, in Danielle Geller's command tent at the river camp; the eastern scouting team's hour is nearly up with no sign of them.",
     "dayLabel": "153 days in this world"
   },
   "abilityMeta": {
