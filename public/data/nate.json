@@ -4113,7 +4113,7 @@
       }
     ]
   },
-  "rev": "2026-11-23-aether-1178",
+  "rev": "2026-11-23-aether-1181",
   "gear": {
     "doll": [
       [
@@ -5261,18 +5261,18 @@
       "value": "92%"
     },
     {
-      "pct": 95,
-      "note": "Day 153: about 23%; Star Mark on a treeline trunk and a 40-stack Comet Strike (8%) down to about 15%, then Second Wind restored 80%, about 95%.",
+      "pct": 86,
+      "note": "Day 153: about 88%; Star Mark moved onto the retreating treeline puppet (2%), about 86%.",
       "tone": "mana",
       "label": "MANA",
-      "value": "95%"
+      "value": "86%"
     },
     {
-      "pct": 93,
-      "note": "Day 153: about 46%; about 28 throws to build 40 stacks and the Comet Strike left about 13%, then Second Wind restored 80%, about 93%. Momentum 0 (all consumed).",
+      "pct": 90,
+      "note": "Day 153: about 93%; a half-mile water run across the channel, about 90%. Momentum 0.",
       "tone": "stamina",
       "label": "STAMINA",
-      "value": "93%"
+      "value": "90%"
     }
   ],
   "profile": [
@@ -5372,7 +5372,7 @@
     "kicker": "AETHER SYSTEM · OUTWORLDER",
     "essenceLine": "4 of 4 essences"
   },
-  "location": "In the scorched river camp command tent with Danielle and Emir, five minutes before the first recovery team leaves, early afternoon day 153.",
+  "location": "On the far island beach by the driftwood log, Star Mark on a puppet that has stopped about 800 ft inland where the dragging tracks lead, early afternoon day 153.",
   "missions": [
     {
       "kind": "SYSTEM",
