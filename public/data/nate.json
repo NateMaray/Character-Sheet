@@ -4113,7 +4113,7 @@
       }
     ]
   },
-  "rev": "2026-11-23-aether-1267",
+  "rev": "2026-11-23-aether-1268",
   "gear": {
     "doll": [
       [
@@ -5332,11 +5332,11 @@
       "value": "100%"
     },
     {
-      "pct": 64,
-      "note": "Constellation, Thunderhead and Comet Strike cast at the channel sea snake; Stormveil up (1% per minute). Star Mark 2% still on the boulder at the handler's hole.",
+      "pct": 59,
+      "note": "Constellation, Thunderhead, Comet Strike and Arc Step spent killing the channel sea snake; Stormveil up (1% per minute). Star Mark 2% still on the boulder at the handler's hole.",
       "tone": "mana",
       "label": "MANA",
-      "value": "64%"
+      "value": "59%"
     },
     {
       "pct": 90,
@@ -5443,7 +5443,7 @@
     "kicker": "AETHER SYSTEM · OUTWORLDER",
     "essenceLine": "4 of 4 essences"
   },
-  "location": "Running the channel on Stormveil with the badly hurt iron-rank sea snake chasing him, Invictus back in hand, morning day 154.",
+  "location": "In the air over the channel on Stormveil just after killing the iron-rank sea snake, its corpse floating unlooted near Team Kessler, morning day 154.",
   "missions": [
     {
       "kind": "SYSTEM",
@@ -5478,7 +5478,7 @@
     {
       "kind": "SYSTEM",
       "name": "Hunter's Road IV",
-      "detail": "Landed late morning day 152 at the leaning tree on the stream below Danielle's camp. Objective: slay one-star monsters 2/75 (2: auraless grey stream creature at the dead-tree pool, Arc Step plus Comet Strike to the skull, then Starfall Feast and a downward Invictus swing, beside Harl, dawn day 153; 1: auraless grey eyeless stream creature, rowboat-long, thrown Comet Strike then three thrown Invictus hits, shallows below Danielle's river camp, early afternoon day 152). Rewards on completion: 750 iron spirit coins, 2 Lightning Quintessence, 1 Wind Quintessence, 1 Awakening Stone, and an iron-rank equipment item.",
+      "detail": "Landed late morning day 152 at the leaning tree on the stream below Danielle's camp. Objective: slay one-star monsters 3/75 (3: iron-rank sea snake in the channel between the first and second eastern islands, Constellation, Thunderhead and a thrown Comet Strike, then Arc Step and a downward Invictus throw, morning day 154; 2: auraless grey stream creature at the dead-tree pool, Arc Step plus Comet Strike to the skull, then Starfall Feast and a downward Invictus swing, beside Harl, dawn day 153; 1: auraless grey eyeless stream creature, rowboat-long, thrown Comet Strike then three thrown Invictus hits, shallows below Danielle's river camp, early afternoon day 152). Rewards on completion: 750 iron spirit coins, 2 Lightning Quintessence, 1 Wind Quintessence, 1 Awakening Stone, and an iron-rank equipment item.",
       "status": "ACTIVE"
     },
     {
