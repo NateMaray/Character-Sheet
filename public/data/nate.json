@@ -4113,7 +4113,7 @@
       }
     ]
   },
-  "rev": "2026-11-23-aether-1246",
+  "rev": "2026-11-23-aether-1251",
   "gear": {
     "doll": [
       [
@@ -4315,9 +4315,15 @@
         "slot": ""
       },
       {
-        "qty": 1,
+        "qty": 2,
         "name": "Spirit Quintessence",
-        "note": "Behind the Treeline bonus reward (back unspotted), early afternoon day 153.",
+        "note": "Behind the Treeline bonus reward and Between the Teams reward, early afternoon day 153.",
+        "slot": ""
+      },
+      {
+        "qty": 3,
+        "name": "Dimming Stones",
+        "note": "Iron rank. Crush one to swallow all light in about a 10 ft radius for half a minute. Between the Teams bonus reward, day 153.",
         "slot": ""
       }
     ],
@@ -5234,9 +5240,9 @@
       }
     ]
   },
-  "next": "Follow the Stream: the team is on the second island and searching it. Nate is scouting the right-hand beach round to the middle; anything built, carved or dug, he leaves alone and fetches Kessler. The report to Danielle's river camp is still owed.\nThe lamp (hired signaller, caught night 151): her crew was hired to hold the stone for a buyer; the payers seal in green wax, which Penhallow names as the Greenstone Waterworks office seal; the stone's owners want it back before the new moon (about 9 days, so around day 160). Bonus open: learn who made the circle-and-wave mark.\nTwin stone: in Pocket Space under Danielle's order (out only on her say). Orsell's ink binding is a siphon built to draw, keyed to the dark of the moon.\nLighthouse: main objectives done. Orsell escaped and is now Corvan's problem, with two silvers left at the wells. The cut is a slot canyon about 4 miles east with a cold firepit (Ashe and Farrah); what it's for is still unknown. The bonus (last line unwritten past the new moon) and the optional (what the cut is for) are still open.\nBag man: in Society custody under Danielle's guard (protection, not a pardon). Penhallow still wants to read the twin's binding.\nSympathetic residue: Nate carries a faint trace of the keyed anchor stone (smells like a well bucket); Penhallow says it fades in about a week, but the right ritual could track him. Danielle now calls him a lead, not bait.\nDry Wells: entered the astral space (a jungle) through a stable water aperture; two other apertures blinked out. Still to do: learn why the apertures and water are failing, and keep Team Kessler alive.\nDanielle has the anchor stone and has called the Magic Society ritualists; she's marked the delta tunnel, Mallow's Cup and the relay station on her map.\nCircle-with-a-wave maker: a polite, ink-fingered Greenstone man with two guards and a green-sealed 'Waterworks survey' paper went north, asking after outworlders. A light flashed twice in the north on night 149.\nMallow's Cup: the water aperture under the pool keeps it dense; it will spawn again in about a month without a ritualist.\nIdris is owed a daylight aiming lesson with the mirror he bought.\nAshe knows about Nate's loot ability and isn't asking yet; Kessler and the convoy know Nate is an outworlder.\nThe Reader (a robed sand-caster, likely silver+) knows Nate's name.\nSeven: dinner promise, and she'll tell him her real name.\nStill open in Greenstone: Rufus's private talk, Farrah's opportunity, Vance's book, Tobin and the watchers, Hollis and the Turning Millstone, the Lightning Essence decision, and waiting for Arella.",
+  "next": "Follow the Stream: the team is on the second island and searching it. Nate is scouting the right-hand beach round to the middle; anything built, carved or dug, he leaves alone and fetches Kessler. The report to Danielle's river camp is still owed.\nThe lamp (hired signaller, caught night 151): her crew was hired to hold the stone for a buyer; the payers seal in green wax, which Penhallow names as the Greenstone Waterworks office seal; the stone's owners want it back before the new moon (about 9 days, so around day 160). Bonus open: learn who made the circle-and-wave mark.\nTwin stone: in Pocket Space under Danielle's order (out only on her say). Orsell's ink binding is a siphon built to draw, keyed to the dark of the moon.\nLighthouse: main objectives done. Orsell escaped and is now Corvan's problem, with two silvers left at the wells. The cut is a slot canyon about 4 miles east with a cold firepit (Ashe and Farrah); what it's for is still unknown. The bonus (last line unwritten past the new moon) and the optional (what the cut is for) are still open.\nBag man: in Society custody under Danielle's guard (protection, not a pardon). Penhallow still wants to read the twin's binding.\nSympathetic residue: Nate carries a faint trace of the keyed anchor stone (smells like a well bucket); Penhallow says it fades in about a week, but the right ritual could track him. Danielle now calls him a lead, not bait.\nDry Wells: entered the astral space (a jungle) through a stable water aperture; two other apertures blinked out. Still to do: learn why the apertures and water are failing, and keep Team Kessler alive.\nDanielle has the anchor stone and has called the Magic Society ritualists; she's marked the delta tunnel, Mallow's Cup and the relay station on her map.\nCircle-with-a-wave maker: a polite, ink-fingered Greenstone man with two guards and a green-sealed 'Waterworks survey' paper went north, asking after outworlders. A light flashed twice in the north on night 149.\nMallow's Cup: the water aperture under the pool keeps it dense; it will spawn again in about a month without a ritualist.\nIdris is owed a daylight aiming lesson with the mirror he bought.\nAshe knows about Nate's loot ability and isn't asking yet; Kessler and the convoy know Nate is an outworlder.\nThe Reader (a robed sand-caster, likely silver+) knows Nate's name.\nSeven: dinner promise, and she'll tell him her real name.\nStill open in Greenstone: Rufus's private talk, Farrah's opportunity, Vance's book, Tobin and the watchers, Hollis and the Turning Millstone, the Lightning Essence decision, and waiting for Arella.\nFarrah's wake: Nate promised Gary food and drinks to honour her when he gets back (Nate brings the food, Gary the drink). Rufus and Gary are going back through the portal.",
   "about": "Nate Maray's campaign sheet. Edit this file after each scene and set rev to a new string. Equip, loadouts, and pinned tabs stay on the phone. See DATA_SCHEMA.md.",
-  "coins": "1 silver · 8740 iron · 330 lesser",
+  "coins": "1 silver · 8940 iron · 330 lesser",
   "racial": [
     {
       "name": "Relentless Momentum",
@@ -5437,7 +5443,7 @@
     "kicker": "AETHER SYSTEM · OUTWORLDER",
     "essenceLine": "4 of 4 essences"
   },
-  "location": "Sitting on a crate by the cook fires at the river camp with the crossbow silver, waiting on the search teams, early afternoon day 153.",
+  "location": "On the river camp beach saying goodbye to Gary and Rufus as the wounded line up for the portal, early afternoon day 153.",
   "missions": [
     {
       "kind": "SYSTEM",
@@ -5915,8 +5921,8 @@
     {
       "kind": "SYSTEM",
       "name": "Between the Teams",
-      "detail": "Landed early afternoon day 153 in the river camp command tent when Danielle Geller assigned Nate as runner for the first three recovery teams (each led by a silver-ranker with a tracking stone) across the nearer islands. Nineteen missing are alive; the stones can locate 14, and 5 read alive but unlocatable (set apart by Emir Bahadir). Danielle's orders: no flares; carry positions, finds and calls for help between the teams and command; no fighting unless forced; refill on driftwood, not trees. First team leaves in five minutes. Objectives: carry messages between the three recovery teams and the command tent 1/1 (Danielle's recall order delivered to team two's scar-chinned bronze leader in the south ravine, early afternoon day 153); help bring the locatable missing back to camp 5/14 (Callum Geller, guarded across the channel to the camp beach; a young Geller woman, carried from the north-east island hollow across the channel; three rockslide survivors dug out by team two, escorted up the beach to camp; early afternoon day 153). Bonus: every team returns without a flare going up 0/1. Optional: carry a report from each team leader back to Danielle 1/3 (team one's silver leader: a puppet nest on the north-east island, team pinned with the 2 missing alive; delivered early afternoon day 153). Hidden: ??? Rewards: 170 iron spirit coins, 1 Spirit Quintessence. Bonus: Ever-Warm Flask (iron rank). Optional: 3 Mana potions. Unlisted spirit coins on completion.",
-      "status": "ACTIVE"
+      "detail": "Landed early afternoon day 153 in the river camp command tent when Danielle Geller assigned Nate as runner for the first three recovery teams (each led by a silver-ranker with a tracking stone) across the nearer islands. Nineteen missing are alive; the stones can locate 14, and 5 read alive but unlocatable (set apart by Emir Bahadir). Danielle's orders: no flares; carry positions, finds and calls for help between the teams and command; no fighting unless forced; refill on driftwood, not trees. First team leaves in five minutes. Objectives: carry messages between the three recovery teams and the command tent 1/1 (Danielle's recall order delivered to team two's scar-chinned bronze leader in the south ravine, early afternoon day 153); help bring the missing back to camp: COMPLETE (all 19 found and returned by the recovery and search teams; Nate brought in 5) (Callum Geller, guarded across the channel to the camp beach; a young Geller woman, carried from the north-east island hollow across the channel; three rockslide survivors dug out by team two, escorted up the beach to camp; early afternoon day 153). Bonus: every team returns without a flare going up: DONE. Optional: carry a report from each team leader back to Danielle 1/3, not met (team one's silver leader: a puppet nest on the north-east island, team pinned with the 2 missing alive; delivered early afternoon day 153). Hidden: ??? (not met) Rewards: 170 iron spirit coins, 1 Spirit Quintessence. Bonus: 3 Dimming Stones (iron rank). Optional: 3 Mana potions. Unlisted spirit coins on completion. PAID mid-afternoon day 153: 170 iron, 1 Spirit Quintessence, 3 Dimming Stones, 30 unlisted iron.",
+      "status": "COMPLETE"
     },
     {
       "kind": "SYSTEM",
