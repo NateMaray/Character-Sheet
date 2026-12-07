@@ -4113,7 +4113,7 @@
       }
     ]
   },
-  "rev": "2026-11-23-aether-1251",
+  "rev": "2026-11-23-aether-1259",
   "gear": {
     "doll": [
       [
@@ -4201,13 +4201,13 @@
         "slot": ""
       },
       {
-        "qty": 14,
+        "qty": 12,
         "name": "Squid skewers (harbour squid)",
         "note": "Fried, extra crispy, from Bette's stall on the harbour docks (dusk day 108). Stays hot in Pocket Space. Two eaten at dawn on day 152, Dry Wells command tent. Two more eaten late morning day 153 at the river camp. Two given to Pell around noon day 153. Four taken out at the river camp command tent, early afternoon day 153: two eaten, two given to the crossbow silver.",
         "slot": ""
       },
       {
-        "qty": 14,
+        "qty": 12,
         "name": "Fish-and-onion skewers",
         "note": "From Bette's stall on the harbour docks (dusk day 108). Stays hot in Pocket Space. Two eaten at the relay bunkhouse, before dawn day 147. Two more eaten at dawn on day 152, Dry Wells command tent. Two more eaten late morning day 153 at the river camp. Four taken out at the river camp command tent, early afternoon day 153: two eaten, two given to the crossbow silver.",
         "slot": ""
@@ -5240,7 +5240,7 @@
       }
     ]
   },
-  "next": "Follow the Stream: the team is on the second island and searching it. Nate is scouting the right-hand beach round to the middle; anything built, carved or dug, he leaves alone and fetches Kessler. The report to Danielle's river camp is still owed.\nThe lamp (hired signaller, caught night 151): her crew was hired to hold the stone for a buyer; the payers seal in green wax, which Penhallow names as the Greenstone Waterworks office seal; the stone's owners want it back before the new moon (about 9 days, so around day 160). Bonus open: learn who made the circle-and-wave mark.\nTwin stone: in Pocket Space under Danielle's order (out only on her say). Orsell's ink binding is a siphon built to draw, keyed to the dark of the moon.\nLighthouse: main objectives done. Orsell escaped and is now Corvan's problem, with two silvers left at the wells. The cut is a slot canyon about 4 miles east with a cold firepit (Ashe and Farrah); what it's for is still unknown. The bonus (last line unwritten past the new moon) and the optional (what the cut is for) are still open.\nBag man: in Society custody under Danielle's guard (protection, not a pardon). Penhallow still wants to read the twin's binding.\nSympathetic residue: Nate carries a faint trace of the keyed anchor stone (smells like a well bucket); Penhallow says it fades in about a week, but the right ritual could track him. Danielle now calls him a lead, not bait.\nDry Wells: entered the astral space (a jungle) through a stable water aperture; two other apertures blinked out. Still to do: learn why the apertures and water are failing, and keep Team Kessler alive.\nDanielle has the anchor stone and has called the Magic Society ritualists; she's marked the delta tunnel, Mallow's Cup and the relay station on her map.\nCircle-with-a-wave maker: a polite, ink-fingered Greenstone man with two guards and a green-sealed 'Waterworks survey' paper went north, asking after outworlders. A light flashed twice in the north on night 149.\nMallow's Cup: the water aperture under the pool keeps it dense; it will spawn again in about a month without a ritualist.\nIdris is owed a daylight aiming lesson with the mirror he bought.\nAshe knows about Nate's loot ability and isn't asking yet; Kessler and the convoy know Nate is an outworlder.\nThe Reader (a robed sand-caster, likely silver+) knows Nate's name.\nSeven: dinner promise, and she'll tell him her real name.\nStill open in Greenstone: Rufus's private talk, Farrah's opportunity, Vance's book, Tobin and the watchers, Hollis and the Turning Millstone, the Lightning Essence decision, and waiting for Arella.\nFarrah's wake: Nate promised Gary food and drinks to honour her when he gets back (Nate brings the food, Gary the drink). Rufus and Gary are going back through the portal.",
+  "next": "Follow the Stream: the team is on the second island and searching it. Nate is scouting the right-hand beach round to the middle; anything built, carved or dug, he leaves alone and fetches Kessler. The report to Danielle's river camp is still owed.\nThe lamp (hired signaller, caught night 151): her crew was hired to hold the stone for a buyer; the payers seal in green wax, which Penhallow names as the Greenstone Waterworks office seal; the stone's owners want it back before the new moon (about 9 days, so around day 160). Bonus open: learn who made the circle-and-wave mark.\nTwin stone: in Pocket Space under Danielle's order (out only on her say). Orsell's ink binding is a siphon built to draw, keyed to the dark of the moon.\nLighthouse: main objectives done. Orsell escaped and is now Corvan's problem, with two silvers left at the wells. The cut is a slot canyon about 4 miles east with a cold firepit (Ashe and Farrah); what it's for is still unknown. The bonus (last line unwritten past the new moon) and the optional (what the cut is for) are still open.\nBag man: in Society custody under Danielle's guard (protection, not a pardon). Penhallow still wants to read the twin's binding.\nSympathetic residue: Nate carries a faint trace of the keyed anchor stone (smells like a well bucket); Penhallow says it fades in about a week, but the right ritual could track him. Danielle now calls him a lead, not bait.\nDry Wells: entered the astral space (a jungle) through a stable water aperture; two other apertures blinked out. Still to do: learn why the apertures and water are failing, and keep Team Kessler alive.\nDanielle has the anchor stone and has called the Magic Society ritualists; she's marked the delta tunnel, Mallow's Cup and the relay station on her map.\nCircle-with-a-wave maker: a polite, ink-fingered Greenstone man with two guards and a green-sealed 'Waterworks survey' paper went north, asking after outworlders. A light flashed twice in the north on night 149.\nMallow's Cup: the water aperture under the pool keeps it dense; it will spawn again in about a month without a ritualist.\nIdris is owed a daylight aiming lesson with the mirror he bought.\nAshe knows about Nate's loot ability and isn't asking yet; Kessler and the convoy know Nate is an outworlder.\nThe Reader (a robed sand-caster, likely silver+) knows Nate's name.\nSeven: dinner promise, and she'll tell him her real name.\nStill open in Greenstone: Rufus's private talk, Farrah's opportunity, Vance's book, Tobin and the watchers, Hollis and the Turning Millstone, the Lightning Essence decision, and waiting for Arella.\nFarrah's wake: Nate promised Gary food and drinks to honour her when he gets back (Nate brings the food, Gary the drink). Rufus and Gary went home through the portal.\nSweep the Chain: Team Kessler sweeps the islands for what the grey creatures left.",
   "about": "Nate Maray's campaign sheet. Edit this file after each scene and set rev to a new string. Equip, loadouts, and pinned tabs stay on the phone. See DATA_SCHEMA.md.",
   "coins": "1 silver · 8940 iron · 330 lesser",
   "racial": [
@@ -5325,25 +5325,25 @@
   },
   "vitals": [
     {
-      "pct": 92,
-      "note": "Day 153: a silver-rank robed fighter's kick clipped his shoulder blade; Relentless Momentum turned most of it into speed. Bruised shoulder, still working, about 92%.",
+      "pct": 100,
+      "note": "Fully recovered after sleeping through to the next shift; the bruised shoulder has healed.",
       "tone": "health",
       "label": "HEALTH",
-      "value": "92%"
+      "value": "100%"
     },
     {
-      "pct": 74,
-      "note": "Star Mark 2% on the boulder at the mouth of the handler's hole",
+      "pct": 100,
+      "note": "Star Mark 2% still on the boulder at the mouth of the handler's hole (Nate chose not to mark the construct).",
       "tone": "mana",
       "label": "MANA",
-      "value": "74%"
+      "value": "100%"
     },
     {
-      "pct": 64,
-      "note": "Momentum 0 (fully faded during the treeline scouting, the report and lunch, with no Starlit target to move toward)",
+      "pct": 95,
+      "note": "About 400 ft swim to the first eastern island. Momentum 0.",
       "tone": "stamina",
       "label": "STAMINA",
-      "value": "64%"
+      "value": "95%"
     }
   ],
   "profile": [
@@ -5415,7 +5415,7 @@
     }
   ],
   "identity": {
-    "asOf": "Early afternoon, day 153 in this world, the river camp.",
+    "asOf": "Morning, day 154 in this world, the river camp.",
     "name": "Nate Maray",
     "rank": "Iron rank",
     "slots": [
@@ -5443,7 +5443,7 @@
     "kicker": "AETHER SYSTEM · OUTWORLDER",
     "essenceLine": "4 of 4 essences"
   },
-  "location": "On the river camp beach saying goodbye to Gary and Rufus as the wounded line up for the portal, early afternoon day 153.",
+  "location": "At the edge of a swept clearing about 80 ft into the first eastern island's trees, facing a scorched stone slab and a still, hollowed-out grey construct, morning day 154.",
   "missions": [
     {
       "kind": "SYSTEM",
@@ -5929,6 +5929,12 @@
       "name": "Behind the Treeline",
       "detail": "Landed and accepted early afternoon day 153 on the camp beach when Danielle Geller sent Nate, with Emir's crossbow silver as escort, to find the spot in the trees where a branch cracked behind three directed puppets. Danielle's orders: look, come back, no fights you don't have to take; eyes on whoever is holding the leash, not a war. Objectives: lead the crossbow silver to the spot behind the three puppets 1/1 (clearing about 100 ft into the trees: the dragged puppet opened on a fallen log, its core hollow cut out, fresh small bare long-toed footprints among puppet prints); learn what was directing them 1/1 (a thin grey-brown handler about 3 ft tall steering puppets by touch with long fingers; followed with the silver to a hillside hole at the end of a gully, about 20 idle puppets lining the walls); report back to Danielle 1/1 (the crossbow silver gave the report at the command tent with Nate, early afternoon day 153). Bonus: get there and back without being spotted 1/1. Optional: bring back proof of whatever was there 1/1 (cut puppet chest plate handed to Danielle). Hidden: leave the way in marked 1/1 (Star Mark on the boulder at the hole's mouth, still holding from camp). Rewards: 140 iron spirit coins, 2 Stamina potions. Bonus: 1 Spirit Quintessence. Optional: a pair of Quiet-Step boot wraps (iron rank). Hidden reward: 30 iron spirit coins. Unlisted: 25 iron spirit coins. Main, bonus and hidden paid early afternoon day 153 (195 iron total). Optional paid on handover.",
       "status": "COMPLETE"
+    },
+    {
+      "kind": "SYSTEM",
+      "name": "Sweep the Chain",
+      "detail": "Landed early afternoon day 153 on the river camp beach when Nate stayed on Kessler's team (now a sweep team padded with Emir's people; Pell in the healers' tent) to sweep the islands end to end for whatever the grey puppet creatures left behind. The crossbow silver asked to join as the team's silver; Danielle gave them the eastern chain (where the scouting team lost the sword). Objectives: sweep the island chain with Team Kessler 0/1. Bonus: every member of the team comes back on their feet 0/1. Optional: find what the grey creatures left behind and get it to Danielle 0/1. Hidden: ??? Rewards: 160 iron spirit coins, 2 Mana potions. Bonus: 50 iron spirit coins. Optional: 1 awakening stone. Unlisted spirit coins on completion.",
+      "status": "ACTIVE"
     }
   ],
   "abilities": [
@@ -6115,10 +6121,10 @@
     }
   ],
   "worldTime": {
-    "day": 153,
-    "time": "Early afternoon",
-    "detail": "Early afternoon, day 153, the river camp under attack by a construct army and twelve robed riders.",
-    "dayLabel": "153 days in this world"
+    "day": 154,
+    "time": "Morning",
+    "detail": "Morning, day 154, shift change at the river camp under the astral space's constant light; sweep teams gathering by the water.",
+    "dayLabel": "154 days in this world"
   },
   "abilityMeta": {
     "slotsLabel": "LIGHTNING 4/5 · STAR 4/5 · WIND 4/5 · COMET 4/5 AWAKENED",
