@@ -4113,7 +4113,7 @@
       }
     ]
   },
-  "rev": "2026-11-23-aether-1263",
+  "rev": "2026-11-23-aether-1265",
   "gear": {
     "doll": [
       [
@@ -5332,11 +5332,11 @@
       "value": "100%"
     },
     {
-      "pct": 100,
-      "note": "Star Mark 2% still on the boulder at the mouth of the handler's hole (Nate chose not to mark the construct).",
+      "pct": 95,
+      "note": "Stormveil conjured (5%, then 1% per minute) to run the channel. Star Mark 2% still on the boulder at the mouth of the handler's hole.",
       "tone": "mana",
       "label": "MANA",
-      "value": "100%"
+      "value": "95%"
     },
     {
       "pct": 95,
@@ -5443,7 +5443,7 @@
     "kicker": "AETHER SYSTEM · OUTWORLDER",
     "essenceLine": "4 of 4 essences"
   },
-  "location": "In the workshop clearing on the first eastern island as Team Kessler readies for the next island, Danielle just gone with the core lump, morning day 154.",
+  "location": "Running the channel on Stormveil in a zig-zag beside Team Kessler's swim toward the second eastern island, morning day 154.",
   "missions": [
     {
       "kind": "SYSTEM",
@@ -6123,7 +6123,7 @@
   "worldTime": {
     "day": 154,
     "time": "Morning",
-    "detail": "Morning, day 154, the workshop clearing on the first island of the eastern chain, sweeping with Team Kessler.",
+    "detail": "Morning, day 154, crossing the channel to the second island of the eastern chain with Team Kessler.",
     "dayLabel": "154 days in this world"
   },
   "abilityMeta": {
