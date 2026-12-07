@@ -4113,7 +4113,7 @@
       }
     ]
   },
-  "rev": "2026-11-23-aether-1265",
+  "rev": "2026-11-23-aether-1266",
   "gear": {
     "doll": [
       [
@@ -5332,11 +5332,11 @@
       "value": "100%"
     },
     {
-      "pct": 95,
-      "note": "Stormveil conjured (5%, then 1% per minute) to run the channel. Star Mark 2% still on the boulder at the mouth of the handler's hole.",
+      "pct": 71,
+      "note": "Constellation (10%) and Thunderhead (14%) cast at the iron-rank channel monster; Stormveil up (1% per minute). Star Mark 2% still on the boulder at the handler's hole.",
       "tone": "mana",
       "label": "MANA",
-      "value": "95%"
+      "value": "71%"
     },
     {
       "pct": 95,
@@ -5443,7 +5443,7 @@
     "kicker": "AETHER SYSTEM · OUTWORLDER",
     "essenceLine": "4 of 4 essences"
   },
-  "location": "Running the channel on Stormveil in a zig-zag beside Team Kessler's swim toward the second eastern island, morning day 154.",
+  "location": "Halfway across the channel on Stormveil, fighting an iron-rank monster rising at Idris, morning day 154.",
   "missions": [
     {
       "kind": "SYSTEM",
