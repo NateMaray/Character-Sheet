@@ -4113,7 +4113,7 @@
       }
     ]
   },
-  "rev": "2026-11-23-aether-1278",
+  "rev": "2026-11-23-aether-1281",
   "gear": {
     "doll": [
       [
@@ -5455,7 +5455,7 @@
     "kicker": "AETHER SYSTEM · OUTWORLDER",
     "essenceLine": "4 of 4 essences"
   },
-  "location": "Meditating on the second eastern island's beach during Team Kessler's five-minute rest, morning day 154.",
+  "location": "Halted with Team Kessler at a black rock spur about 600 ft east along the second island's shore, three sleeping iron-rank grey shapes in the shallows about 200 ft ahead, morning day 154.",
   "missions": [
     {
       "kind": "SYSTEM",
@@ -6135,7 +6135,7 @@
   "worldTime": {
     "day": 154,
     "time": "Morning",
-    "detail": "Morning, day 154, the beach of the second island of the eastern chain, sweeping with Team Kessler.",
+    "detail": "Morning, day 154, walking the east shore of the second island of the eastern chain with Team Kessler.",
     "dayLabel": "154 days in this world"
   },
   "abilityMeta": {
