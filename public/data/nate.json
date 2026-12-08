@@ -4113,7 +4113,7 @@
       }
     ]
   },
-  "rev": "2026-11-23-aether-1268",
+  "rev": "2026-11-23-aether-1278",
   "gear": {
     "doll": [
       [
@@ -4231,7 +4231,7 @@
         "slot": ""
       },
       {
-        "qty": 2,
+        "qty": 3,
         "name": "Monster Core (Iron)",
         "note": "Looted from the auraless grey stream creature, shallows below Danielle's river camp, early afternoon day 152.",
         "slot": ""
@@ -4324,6 +4324,18 @@
         "qty": 3,
         "name": "Dimming Stones",
         "note": "Iron rank. Crush one to swallow all light in about a 10 ft radius for half a minute. Between the Teams bonus reward, day 153.",
+        "slot": ""
+      },
+      {
+        "qty": 8,
+        "name": "Sea snake scales",
+        "note": "Grey-green, palm-sized, iron rank. From the channel sea snake, second eastern island, day 154. Crafting material.",
+        "slot": ""
+      },
+      {
+        "qty": 1,
+        "name": "Sea snake venom sac",
+        "note": "Iron rank, still full. From the channel sea snake, day 154. Alchemists buy these.",
         "slot": ""
       }
     ],
@@ -5242,7 +5254,7 @@
   },
   "next": "The lamp (hired signaller, caught night 151): her crew was hired to hold the stone for a buyer; the payers seal in green wax, which Penhallow names as the Greenstone Waterworks office seal; the stone's owners want it back before the new moon (about 9 days, so around day 160). Bonus open: learn who made the circle-and-wave mark.\nTwin stone: in Pocket Space under Danielle's order (out only on her say). Orsell's ink binding is a siphon built to draw, keyed to the dark of the moon.\nLighthouse: main objectives done. Orsell escaped and is now Corvan's problem, with two silvers left at the wells. The cut is a slot canyon about 4 miles east with a cold firepit (Ashe and Farrah); what it's for is still unknown. The bonus (last line unwritten past the new moon) and the optional (what the cut is for) are still open.\nBag man: in Society custody under Danielle's guard (protection, not a pardon). Penhallow still wants to read the twin's binding.\nSympathetic residue: Nate carries a faint trace of the keyed anchor stone (smells like a well bucket); Penhallow says it fades in about a week, but the right ritual could track him. Danielle now calls him a lead, not bait.\nDry Wells: entered the astral space (a jungle) through a stable water aperture; two other apertures blinked out. Still to do: learn why the apertures and water are failing, and keep Team Kessler alive.\nDanielle has the anchor stone and has called the Magic Society ritualists; she's marked the delta tunnel, Mallow's Cup and the relay station on her map.\nCircle-with-a-wave maker: a polite, ink-fingered Greenstone man with two guards and a green-sealed 'Waterworks survey' paper went north, asking after outworlders. A light flashed twice in the north on night 149.\nMallow's Cup: the water aperture under the pool keeps it dense; it will spawn again in about a month without a ritualist.\nIdris is owed a daylight aiming lesson with the mirror he bought.\nAshe knows about Nate's loot ability and isn't asking yet; Kessler and the convoy know Nate is an outworlder.\nThe Reader (a robed sand-caster, likely silver+) knows Nate's name.\nSeven: dinner promise, and she'll tell him her real name.\nStill open in Greenstone: Rufus's private talk, Farrah's opportunity, Vance's book, Tobin and the watchers, Hollis and the Turning Millstone, the Lightning Essence decision, and waiting for Arella.\nFarrah's wake: Nate promised Gary food and drinks to honour her when he gets back (Nate brings the food, Gary the drink). Rufus and Gary went home through the portal.\nSweep the Chain: Team Kessler sweeps the islands for what the grey creatures left.",
   "about": "Nate Maray's campaign sheet. Edit this file after each scene and set rev to a new string. Equip, loadouts, and pinned tabs stay on the phone. See DATA_SCHEMA.md.",
-  "coins": "1 silver · 8940 iron · 330 lesser",
+  "coins": "1 silver · 8946 iron · 330 lesser",
   "racial": [
     {
       "name": "Relentless Momentum",
@@ -5332,18 +5344,18 @@
       "value": "100%"
     },
     {
-      "pct": 59,
-      "note": "Constellation, Thunderhead, Comet Strike and Arc Step spent killing the channel sea snake; Stormveil up (1% per minute). Star Mark 2% still on the boulder at the handler's hole.",
+      "pct": 60,
+      "note": "Normal regen during the five-minute rest on the second island's beach (meditation gives no boost). Star Mark 2% still on the boulder at the handler's hole.",
       "tone": "mana",
       "label": "MANA",
-      "value": "59%"
+      "value": "60%"
     },
     {
-      "pct": 90,
-      "note": "Comet Strike throw (5%) while water-running. Momentum 0 (spent on Comet Strike).",
+      "pct": 92,
+      "note": "Normal regen during the five-minute rest. Momentum 0.",
       "tone": "stamina",
       "label": "STAMINA",
-      "value": "90%"
+      "value": "92%"
     }
   ],
   "profile": [
@@ -5415,7 +5427,7 @@
     }
   ],
   "identity": {
-    "asOf": "Morning, day 154 in this world, the first island of the eastern chain.",
+    "asOf": "Morning, day 154 in this world, the second island of the eastern chain.",
     "name": "Nate Maray",
     "rank": "Iron rank",
     "slots": [
@@ -5443,7 +5455,7 @@
     "kicker": "AETHER SYSTEM · OUTWORLDER",
     "essenceLine": "4 of 4 essences"
   },
-  "location": "In the air over the channel on Stormveil just after killing the iron-rank sea snake, its corpse floating unlooted near Team Kessler, morning day 154.",
+  "location": "Meditating on the second eastern island's beach during Team Kessler's five-minute rest, morning day 154.",
   "missions": [
     {
       "kind": "SYSTEM",
@@ -5947,7 +5959,7 @@
       },
       "detail": "Dissolve into lightning and reappear at a point in line of sight up to about 60 ft away. Enemies in the path take lightning damage and gain [Static Charge]. Each use grants an instance of [Momentum]. Cannot carry passengers. Cost: Low mana [4%]. Cooldown: None.",
       "essence": "Lightning",
-      "progress": 2
+      "progress": 10
     },
     {
       "tag": "Star · Special ability (star, mark, tracking)",
@@ -5958,7 +5970,7 @@
       },
       "detail": "Mark a creature or object you can see with [Starlit]. You always sense its direction and distance through obstacles, out to about 3,300 ft. One mark at a time. Weapons you throw at it curve toward it, and each thrown hit inflicts [Starweight]. Cost: Very low mana [2%]. Cooldown: None.",
       "essence": "Star",
-      "progress": 30
+      "progress": 39
     },
     {
       "tag": "Wind · Special attack (wind, area)",
@@ -5969,7 +5981,7 @@
       },
       "detail": "A hard blast of wind in a cone out to about 15 ft shoves everything back and off balance, knocking down lighter targets and deflecting projectiles. Fire it behind you to launch yourself up or forward and gain [Momentum]. Cost: Low mana [5%]. Cooldown: 6 seconds.",
       "essence": "Wind",
-      "progress": 19
+      "progress": 23
     },
     {
       "tag": "Comet · Special attack (melee, thrown, fire, light)",
@@ -5980,7 +5992,7 @@
       },
       "detail": "Your weapon, fist or thrown weapon ignites with a comet trail. The strike consumes all your [Momentum], dealing extra damage for each, and inflicts [Comet Burn]. Cost: Low mana [6%] and low stamina [5%]. Cooldown: 6 seconds.",
       "essence": "Comet",
-      "progress": 36
+      "progress": 44
     },
     {
       "tag": "Star · Conjuration (star, light, healing)",
@@ -5991,7 +6003,7 @@
       },
       "detail": "Conjure three motes of starlight that orbit you and give off light. Fling a mote at a target within about 60 ft for star damage and [Starweight], or ground all three to form a 10-ft pool of starlit water for 1 minute in which allies slowly recover health and stamina. Cost: Moderate mana [10%]; spent motes re-form after 20 seconds for very low mana [1%]. Cooldown: None; the pool once every 3 minutes.",
       "essence": "Star",
-      "progress": 26
+      "progress": 32
     },
     {
       "tag": "Wind · Conjuration (wind, sky, area)",
@@ -6003,7 +6015,7 @@
       },
       "detail": "Pull the thin, fast wind of the open sky down into a roaring column about 30 ft across over a point within about 60 ft; you can move it at walking pace with focus. Within it you gain [Momentum] twice as fast, and enemies fight shearing gusts that spoil their footing and ranged attacks. Clear air, no cloud or rain. Cost: Moderate mana [10%], then very low mana [1%] every 10 seconds. Cooldown: 30 seconds after it ends.",
       "essence": "Wind",
-      "progress": 22
+      "progress": 29
     },
     {
       "tag": "Wind · Conjuration (wind, storm, lightning, movement)",
@@ -6015,7 +6027,7 @@
       },
       "detail": "Conjure a scarf of storm cloud threaded with lightning. Worn, it deflects projectiles and blunts blows, more for each [Momentum] you hold, lets you fall slowly and glide down safely, and lets you run across water as long as you keep your speed. Shed it and the lightning crawls over your body, sharply raising your speed until it reweaves. Cost: Low mana [5%] to conjure, then very low mana [1%] per minute; Shed costs low mana [2%] per second. Cooldown: None; 10 seconds to reweave after a Shed.",
       "essence": "Wind",
-      "progress": 29
+      "progress": 41
     },
     {
       "tag": "Comet · Aura (omen)",
@@ -6026,7 +6038,7 @@
       },
       "detail": "Aura (about 30 ft). Allies in it move faster. Enemies in it have weakened defences against attackers who are moving, more for each [Momentum] you hold. Cost: None. Cooldown: None.",
       "essence": "Comet",
-      "progress": 10
+      "progress": 11
     },
     {
       "tag": "Star · Special ability (perception, star)",
@@ -6037,7 +6049,7 @@
       },
       "detail": "See fine detail at great distances; line of sight only. Focusing on a creature for a moment inflicts [Exposed]: your next hit on it partially ignores armour and deals increased damage, consuming it. One target at a time. Attacks you make from above deal increased damage, more for each instance of [Starweight] on the target. Cost: None. Cooldown: None.",
       "essence": "Star",
-      "progress": 11
+      "progress": 17
     },
     {
       "tag": "Lightning · Spell (lightning, chain)",
@@ -6048,7 +6060,7 @@
       },
       "detail": "Point at an enemy within about 30 ft and a crack of lightning leaps from your hand to it. Every 2 seconds for 6 seconds it jumps to whichever nearby enemy carries the most [Static Charge], inflicting 1 [Static Charge]. It never strikes allies. You can move freely while it jumps. Cost: Moderate mana [14%]. Cooldown: 30 seconds.",
       "essence": "Lightning",
-      "progress": 21
+      "progress": 25
     },
     {
       "tag": "Wind · Special ability (recovery)",
@@ -6059,7 +6071,7 @@
       },
       "detail": "Consuming [Momentum] restores 2% mana and 2% stamina per instance. While you're moving, your natural mana and stamina recovery is as fast as at rest. Cost: None. Cooldown: None.",
       "essence": "Wind",
-      "progress": 20
+      "progress": 24
     },
     {
       "tag": "Comet · Special ability (movement, hunt)",
@@ -6070,7 +6082,7 @@
       },
       "detail": "You move faster while moving toward your [Starlit] target, and your [Momentum] doesn't fade while you do. Each thrown weapon that hits your [Starlit] target grants [Momentum]. Cost: None. Cooldown: None.",
       "essence": "Comet",
-      "progress": 20
+      "progress": 26
     },
     {
       "tag": "Comet · Spell (fire, light, execute)",
@@ -6084,7 +6096,7 @@
       },
       "detail": "Speak the incantation to ignite every [Comet Burn] on a target within about 30 ft in one flare, consuming them all. Deals radiant fire damage that scales with the instances consumed and restores health, stamina and mana for each. Cost: Low mana [5%]. Cooldown: 15 seconds.",
       "essence": "Comet",
-      "progress": 16
+      "progress": 18
     },
     {
       "tag": "Star · Conjuration (star, gravity, darkness)",
@@ -6098,7 +6110,7 @@
       },
       "detail": "Conjure a tiny, dense dark star at a point you can see within about 60 ft. Enemies within about 15 ft are dragged toward it, slowed, crushed, and gain [Starweight] every 2 seconds. Collapse it to strike everything in the pull, with extra damage per [Starweight], consuming them. Cost: Moderate mana [10%], then about 1% mana every 2 seconds. Cooldown: 20 seconds after it ends.",
       "essence": "Star",
-      "progress": 14
+      "progress": 17
     },
     {
       "tag": "Lightning · Spell (lightning, area, duration)",
@@ -6106,7 +6118,7 @@
       "rank": "Iron 0",
       "detail": "Call down a rain of charged droplets over a 20-ft radius around you for 10 seconds. Enemies in it take minor lightning damage and gain [Static Charge] every 3 seconds. Cost: Low mana [6%]. Cooldown: 15 seconds.",
       "essence": "Lightning",
-      "progress": 17
+      "progress": 19
     },
     {
       "tag": "Lightning · Special ability (speed, lightning, stance)",
@@ -6117,13 +6129,13 @@
       },
       "detail": "Channel lightning through your body for as long as you sustain it: sharply faster movement, reflexes and attacks, and extra lightning damage on your strikes. Cost: Low mana [5%] to start, then low mana [3%] and very low stamina [2%] every 10 seconds. Cooldown: 30 seconds after it ends.",
       "essence": "Lightning",
-      "progress": 15
+      "progress": 19
     }
   ],
   "worldTime": {
     "day": 154,
     "time": "Morning",
-    "detail": "Morning, day 154, crossing the channel to the second island of the eastern chain with Team Kessler.",
+    "detail": "Morning, day 154, the beach of the second island of the eastern chain, sweeping with Team Kessler.",
     "dayLabel": "154 days in this world"
   },
   "abilityMeta": {
