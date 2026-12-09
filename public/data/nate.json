@@ -4113,7 +4113,7 @@
       }
     ]
   },
-  "rev": "2026-11-23-aether-1290",
+  "rev": "2026-11-23-aether-1304",
   "gear": {
     "doll": [
       [
@@ -4167,13 +4167,13 @@
       {
         "qty": 7,
         "name": "Mana potion (everyday, iron rank)",
-        "note": "From Jory Tillman, 4 iron each. Space them out; no mana potion while coin magic is still in you. 1 drunk at Osric's hut before the big frog fight (afternoon day 109). 1 drunk mid-fight against the marsh hydra (early afternoon day 114). +1 Waiting Downstream hidden (late morning day 152). 1 drunk in the island 3 relay clearing before the recall run (early afternoon day 152). 1 drunk at the blue-flag healer's tent, early afternoon day 152. 1 drunk in the island 3 clearing, early afternoon day 152. 1 drunk mid-fight against the silver-rank steel spider, early afternoon day 153. +2 Hold the River Camp bonus (early afternoon day 153).",
+        "note": "From Jory Tillman, 4 iron each. Space them out; no mana potion while coin magic is still in you. 1 drunk at Osric's hut before the big frog fight (afternoon day 109). 1 drunk mid-fight against the marsh hydra (early afternoon day 114). +1 Waiting Downstream hidden (late morning day 152). 1 drunk in the island 3 relay clearing before the recall run (early afternoon day 152). 1 drunk at the blue-flag healer's tent, early afternoon day 152. 1 drunk in the island 3 clearing, early afternoon day 152. 1 drunk mid-fight against the silver-rank steel spider, early afternoon day 153. +2 Hold the River Camp bonus (early afternoon day 153). +1 from Danielle at the main camp, to drink on the far side of the last channel (morning day 154). 1 (Danielle's) drunk at the foot of the cove cliff, morning day 154.",
         "slot": ""
       },
       {
-        "qty": 14,
+        "qty": 15,
         "name": "Stamina potion (everyday, iron rank)",
-        "note": "From Jory Tillman, 4 iron each. Space them out; no mana potion while coin magic is still in you. +2 Word from the East Stream optional (afternoon day 152). +2 Behind the Treeline reward (early afternoon day 153).",
+        "note": "From Jory Tillman, 4 iron each. Space them out; no mana potion while coin magic is still in you. +2 Word from the East Stream optional (afternoon day 152). +2 Behind the Treeline reward (early afternoon day 153). +1 Word to Danielle reward (morning day 154).",
         "slot": ""
       },
       {
@@ -4879,12 +4879,6 @@
       },
       {
         "qty": "",
-        "name": "Emerald hooded cloak",
-        "note": "Trade hall arcade clothier, day 62.",
-        "slot": "Torso"
-      },
-      {
-        "qty": "",
         "name": "Blue embroidered pullover",
         "note": "Trade hall arcade clothier, day 62.",
         "slot": "Torso"
@@ -5000,6 +4994,12 @@
         "name": "Quiet-Step boot wraps (iron rank)",
         "note": "Soft grey wraps that bind over boots and dull footfalls on stone, wood and gravel. Behind the Treeline optional reward (proof delivered), early afternoon day 153. Worn over the river-lizard hide boots from early afternoon day 153.",
         "slot": "Shoes"
+      },
+      {
+        "qty": "",
+        "name": "Emerald hooded cloak",
+        "note": "Trade hall arcade clothier, day 62.",
+        "slot": "Torso"
       }
     ],
     "emptyLabels": {
@@ -5272,7 +5272,7 @@
   },
   "next": "The lamp (hired signaller, caught night 151): her crew was hired to hold the stone for a buyer; the payers seal in green wax, which Penhallow names as the Greenstone Waterworks office seal; the stone's owners want it back before the new moon (about 9 days, so around day 160). Bonus open: learn who made the circle-and-wave mark.\nTwin stone: in Pocket Space under Danielle's order (out only on her say). Orsell's ink binding is a siphon built to draw, keyed to the dark of the moon.\nLighthouse: main objectives done. Orsell escaped and is now Corvan's problem, with two silvers left at the wells. The cut is a slot canyon about 4 miles east with a cold firepit (Ashe and Farrah); what it's for is still unknown. The bonus (last line unwritten past the new moon) and the optional (what the cut is for) are still open.\nBag man: in Society custody under Danielle's guard (protection, not a pardon). Penhallow still wants to read the twin's binding.\nSympathetic residue: Nate carries a faint trace of the keyed anchor stone (smells like a well bucket); Penhallow says it fades in about a week, but the right ritual could track him. Danielle now calls him a lead, not bait.\nDry Wells: entered the astral space (a jungle) through a stable water aperture; two other apertures blinked out. Still to do: learn why the apertures and water are failing, and keep Team Kessler alive.\nDanielle has the anchor stone and has called the Magic Society ritualists; she's marked the delta tunnel, Mallow's Cup and the relay station on her map.\nCircle-with-a-wave maker: a polite, ink-fingered Greenstone man with two guards and a green-sealed 'Waterworks survey' paper went north, asking after outworlders. A light flashed twice in the north on night 149.\nMallow's Cup: the water aperture under the pool keeps it dense; it will spawn again in about a month without a ritualist.\nIdris is owed a daylight aiming lesson with the mirror he bought.\nAshe knows about Nate's loot ability and isn't asking yet; Kessler and the convoy know Nate is an outworlder.\nThe Reader (a robed sand-caster, likely silver+) knows Nate's name.\nSeven: dinner promise, and she'll tell him her real name.\nStill open in Greenstone: Rufus's private talk, Farrah's opportunity, Vance's book, Tobin and the watchers, Hollis and the Turning Millstone, the Lightning Essence decision, and waiting for Arella.\nFarrah's wake: Nate promised Gary food and drinks to honour her when he gets back (Nate brings the food, Gary the drink). Rufus and Gary went home through the portal.\nSweep the Chain: Team Kessler sweeps the islands for what the grey creatures left.",
   "about": "Nate Maray's campaign sheet. Edit this file after each scene and set rev to a new string. Equip, loadouts, and pinned tabs stay on the phone. See DATA_SCHEMA.md.",
-  "coins": "1 silver · 8952 iron · 330 lesser",
+  "coins": "1 silver · 9127 iron · 330 lesser",
   "racial": [
     {
       "name": "Relentless Momentum",
@@ -5362,18 +5362,18 @@
       "value": "100%"
     },
     {
-      "pct": 64,
-      "note": "Natural regen over the shore walk, cliff climb and run west. Star Mark 2% still on the boulder at the handler's hole.",
+      "pct": 70,
+      "note": "Stormveil dismissed; drank an iron mana potion (30% to 70%), ~10 min remnant blocks another potion or coin. Star Mark (2%) still on the boulder.",
       "tone": "mana",
       "label": "MANA",
-      "value": "64%"
+      "value": "70%"
     },
     {
-      "pct": 86,
-      "note": "Regen on the walk, minus the cliff climb and the run west across the second island with Tamsin. Momentum 0.",
+      "pct": 72,
+      "note": "Sprinted the first island, brief rest, now carrying Tamsin across the channel. Momentum 0.",
       "tone": "stamina",
       "label": "STAMINA",
-      "value": "86%"
+      "value": "72%"
     }
   ],
   "profile": [
@@ -5473,7 +5473,7 @@
     "kicker": "AETHER SYSTEM · OUTWORLDER",
     "essenceLine": "4 of 4 essences"
   },
-  "location": "On the second eastern island's west beach with Tamsin, beside the old drag groove and a fresh wet second groove running from the waterline into the trees, morning day 154.",
+  "location": "On the cliff top overlooking the cove on the second eastern island with Danielle and the silvers, Kessler being healed by Sabeline, morning day 154.",
   "missions": [
     {
       "kind": "SYSTEM",
@@ -5969,8 +5969,8 @@
     {
       "kind": "Mission",
       "name": "Word to Danielle",
-      "detail": "Landed morning day 154 when Nate agreed to run for Danielle from the cove's stone ring. Main: reach Danielle and report the pulsing stone ring and its missing twelfth stone (0/1). Bonus: Tamsin arrives with you (open). Rewards: 100 iron spirit coins, 1 Stamina potion. Bonus: 40 iron.",
-      "status": "ACTIVE"
+      "detail": "Landed and completed morning day 154. Main: reached Danielle at the main camp and reported the pulsing stone ring and its missing twelfth stone (1/1). Bonus: Tamsin arrived with Nate (met). Paid: 100 iron, 1 Stamina potion, bonus 40 iron, plus 35 iron unlisted.",
+      "status": "COMPLETE"
     }
   ],
   "abilities": [
@@ -6159,7 +6159,7 @@
   "worldTime": {
     "day": 154,
     "time": "Morning",
-    "detail": "Morning, day 154, walking the east shore of the second island of the eastern chain with Team Kessler.",
+    "detail": "Cliff top over the cove, second eastern island",
     "dayLabel": "154 days in this world"
   },
   "abilityMeta": {
