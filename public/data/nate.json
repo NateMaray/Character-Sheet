@@ -4113,7 +4113,7 @@
       }
     ]
   },
-  "rev": "2026-11-23-aether-1284",
+  "rev": "2026-11-23-aether-1285",
   "gear": {
     "doll": [
       [
@@ -4231,7 +4231,7 @@
         "slot": ""
       },
       {
-        "qty": 3,
+        "qty": 4,
         "name": "Monster Core (Iron)",
         "note": "Looted from the auraless grey stream creature, shallows below Danielle's river camp, early afternoon day 152.",
         "slot": ""
@@ -4336,6 +4336,24 @@
         "qty": 1,
         "name": "Sea snake venom sac",
         "note": "Iron rank, still full. From the channel sea snake, day 154. Alchemists buy these.",
+        "slot": ""
+      },
+      {
+        "qty": 4,
+        "name": "Shell-back shell plates",
+        "note": "Iron rank, dark grey, dinner-plate sized. From the shared-kill shell-back on the second eastern island's shore, morning day 154. Armour-crafting material.",
+        "slot": ""
+      },
+      {
+        "qty": 1,
+        "name": "Shell-back flipper hide",
+        "note": "Iron rank, thick and rubbery, waterproof. From the shared-kill shell-back, morning day 154. Crafting material.",
+        "slot": ""
+      },
+      {
+        "qty": 1,
+        "name": "Held for Tamsin: shell-back loot",
+        "note": "Tamsin's two iron-rank shell-back kills, morning day 154: 2 Monster Cores (Iron), 7 shell plates, 1 throat gland. Owed to her at the camp split, as the items or their value in coin.",
         "slot": ""
       }
     ],
@@ -5254,7 +5272,7 @@
   },
   "next": "The lamp (hired signaller, caught night 151): her crew was hired to hold the stone for a buyer; the payers seal in green wax, which Penhallow names as the Greenstone Waterworks office seal; the stone's owners want it back before the new moon (about 9 days, so around day 160). Bonus open: learn who made the circle-and-wave mark.\nTwin stone: in Pocket Space under Danielle's order (out only on her say). Orsell's ink binding is a siphon built to draw, keyed to the dark of the moon.\nLighthouse: main objectives done. Orsell escaped and is now Corvan's problem, with two silvers left at the wells. The cut is a slot canyon about 4 miles east with a cold firepit (Ashe and Farrah); what it's for is still unknown. The bonus (last line unwritten past the new moon) and the optional (what the cut is for) are still open.\nBag man: in Society custody under Danielle's guard (protection, not a pardon). Penhallow still wants to read the twin's binding.\nSympathetic residue: Nate carries a faint trace of the keyed anchor stone (smells like a well bucket); Penhallow says it fades in about a week, but the right ritual could track him. Danielle now calls him a lead, not bait.\nDry Wells: entered the astral space (a jungle) through a stable water aperture; two other apertures blinked out. Still to do: learn why the apertures and water are failing, and keep Team Kessler alive.\nDanielle has the anchor stone and has called the Magic Society ritualists; she's marked the delta tunnel, Mallow's Cup and the relay station on her map.\nCircle-with-a-wave maker: a polite, ink-fingered Greenstone man with two guards and a green-sealed 'Waterworks survey' paper went north, asking after outworlders. A light flashed twice in the north on night 149.\nMallow's Cup: the water aperture under the pool keeps it dense; it will spawn again in about a month without a ritualist.\nIdris is owed a daylight aiming lesson with the mirror he bought.\nAshe knows about Nate's loot ability and isn't asking yet; Kessler and the convoy know Nate is an outworlder.\nThe Reader (a robed sand-caster, likely silver+) knows Nate's name.\nSeven: dinner promise, and she'll tell him her real name.\nStill open in Greenstone: Rufus's private talk, Farrah's opportunity, Vance's book, Tobin and the watchers, Hollis and the Turning Millstone, the Lightning Essence decision, and waiting for Arella.\nFarrah's wake: Nate promised Gary food and drinks to honour her when he gets back (Nate brings the food, Gary the drink). Rufus and Gary went home through the portal.\nSweep the Chain: Team Kessler sweeps the islands for what the grey creatures left.",
   "about": "Nate Maray's campaign sheet. Edit this file after each scene and set rev to a new string. Equip, loadouts, and pinned tabs stay on the phone. See DATA_SCHEMA.md.",
-  "coins": "1 silver · 8946 iron · 330 lesser",
+  "coins": "1 silver · 8952 iron · 330 lesser",
   "racial": [
     {
       "name": "Relentless Momentum",
