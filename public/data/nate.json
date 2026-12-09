@@ -4113,7 +4113,7 @@
       }
     ]
   },
-  "rev": "2026-11-23-aether-1285",
+  "rev": "2026-11-23-aether-1290",
   "gear": {
     "doll": [
       [
@@ -4353,7 +4353,7 @@
       {
         "qty": 1,
         "name": "Held for Tamsin: shell-back loot",
-        "note": "Tamsin's two iron-rank shell-back kills, morning day 154: 2 Monster Cores (Iron), 7 shell plates, 1 throat gland. Owed to her at the camp split, as the items or their value in coin.",
+        "note": "Tamsin's two iron-rank shell-back kills, morning day 154: 2 Monster Cores (Iron), 7 shell plates, 1 throat gland. Owed to her at the camp split, as the items or their value in coin. Tamsin's wishes: sell the 7 plates, keep the gland; the cores are unspecified.",
         "slot": ""
       }
     ],
@@ -5362,18 +5362,18 @@
       "value": "100%"
     },
     {
-      "pct": 54,
-      "note": "Comet Strike throw (6%) at a charging shell-back on the second island's shore. Star Mark 2% still on the boulder at the handler's hole.",
+      "pct": 64,
+      "note": "Natural regen over the shore walk, cliff climb and run west. Star Mark 2% still on the boulder at the handler's hole.",
       "tone": "mana",
       "label": "MANA",
-      "value": "54%"
+      "value": "64%"
     },
     {
-      "pct": 84,
-      "note": "Comet Strike throw (5%), then five rapid Invictus throws at the shell-back. Momentum 0.",
+      "pct": 86,
+      "note": "Regen on the walk, minus the cliff climb and the run west across the second island with Tamsin. Momentum 0.",
       "tone": "stamina",
       "label": "STAMINA",
-      "value": "84%"
+      "value": "86%"
     }
   ],
   "profile": [
@@ -5473,7 +5473,7 @@
     "kicker": "AETHER SYSTEM · OUTWORLDER",
     "essenceLine": "4 of 4 essences"
   },
-  "location": "On the second eastern island's shore east of the black rock spur, three dead shell-backs on the shingle, Team Kessler regrouping, morning day 154.",
+  "location": "On the second eastern island's west beach with Tamsin, beside the old drag groove and a fresh wet second groove running from the waterline into the trees, morning day 154.",
   "missions": [
     {
       "kind": "SYSTEM",
@@ -5964,6 +5964,12 @@
       "kind": "SYSTEM",
       "name": "Sweep the Chain",
       "detail": "Landed early afternoon day 153 on the river camp beach when Nate stayed on Kessler's team (now a sweep team padded with Emir's people; Pell in the healers' tent) to sweep the islands end to end for whatever the grey puppet creatures left behind. The crossbow silver asked to join as the team's silver; Danielle gave them the eastern chain (where the scouting team lost the sword). Objectives: sweep the island chain with Team Kessler 0/1. Bonus: every member of the team comes back on their feet 0/1. Optional: find what the grey creatures left behind and get it to Danielle 1/1 (a swept workshop clearing on the first eastern island: scorched grey slab, a hollowed-out construct, many old human boot prints, and a half-burned grey rune-cut lump still faintly glowing; Kessler sent Idris and Danielle came to it, morning day 154). Hidden: ??? Rewards: 160 iron spirit coins, 2 Mana potions. Bonus: 50 iron spirit coins. Optional: 1 awakening stone. Unlisted spirit coins on completion.",
+      "status": "ACTIVE"
+    },
+    {
+      "kind": "Mission",
+      "name": "Word to Danielle",
+      "detail": "Landed morning day 154 when Nate agreed to run for Danielle from the cove's stone ring. Main: reach Danielle and report the pulsing stone ring and its missing twelfth stone (0/1). Bonus: Tamsin arrives with you (open). Rewards: 100 iron spirit coins, 1 Stamina potion. Bonus: 40 iron.",
       "status": "ACTIVE"
     }
   ],
