@@ -4113,7 +4113,7 @@
       }
     ]
   },
-  "rev": "2026-11-23-aether-1325",
+  "rev": "2026-11-23-aether-1328",
   "gear": {
     "doll": [
       [
@@ -5288,7 +5288,7 @@
       }
     ]
   },
-  "next": "The lamp (hired signaller, caught night 151): her crew was hired to hold the stone for a buyer; the payers seal in green wax, which Penhallow names as the Greenstone Waterworks office seal; the stone's owners want it back before the new moon (about 9 days, so around day 160). Bonus open: learn who made the circle-and-wave mark.\nTwin stone: in Pocket Space under Danielle's order (out only on her say). Orsell's ink binding is a siphon built to draw, keyed to the dark of the moon.\nLighthouse: main objectives done. Orsell escaped and is now Corvan's problem, with two silvers left at the wells. The cut is a slot canyon about 4 miles east with a cold firepit (Ashe and Farrah); what it's for is still unknown. The bonus (last line unwritten past the new moon) and the optional (what the cut is for) are still open.\nBag man: in Society custody under Danielle's guard (protection, not a pardon). Penhallow still wants to read the twin's binding.\nSympathetic residue: Nate carries a faint trace of the keyed anchor stone (smells like a well bucket); Penhallow says it fades in about a week, but the right ritual could track him. Danielle now calls him a lead, not bait.\nDry Wells: entered the astral space (a jungle) through a stable water aperture; two other apertures blinked out. Still to do: learn why the apertures and water are failing, and keep Team Kessler alive.\nDanielle has the anchor stone and has called the Magic Society ritualists; she's marked the delta tunnel, Mallow's Cup and the relay station on her map.\nCircle-with-a-wave maker: a polite, ink-fingered Greenstone man with two guards and a green-sealed 'Waterworks survey' paper went north, asking after outworlders. A light flashed twice in the north on night 149.\nMallow's Cup: the water aperture under the pool keeps it dense; it will spawn again in about a month without a ritualist.\nIdris is owed a daylight aiming lesson with the mirror he bought.\nAshe knows about Nate's loot ability and isn't asking yet; Kessler and the convoy know Nate is an outworlder.\nThe Reader (a robed sand-caster, likely silver+) knows Nate's name.\nSeven: dinner promise, and she'll tell him her real name.\nStill open in Greenstone: Rufus's private talk, Farrah's opportunity, Vance's book, Tobin and the watchers, Hollis and the Turning Millstone, the Lightning Essence decision, and waiting for Arella.\nFarrah's wake: Nate promised Gary food and drinks to honour her when he gets back (Nate brings the food, Gary the drink). Rufus and Gary went home through the portal.\nTwelfth stone: roped off on the south rock shelf at camp, watched from a distance; it flickers blue only when moved. Danielle has sent for a Society ritual-stone expert and says it's Nate's as much as hers.",
+  "next": "Portal to Greenstone with Emir, Jason, Rufus, and Gary for dinner at Emir's cloud palace.\nFarrah's wake: Nate promised Gary food and drinks to honour her back in Greenstone.\nAwakening Stone of Persistence in Pocket Space (4 open ability slots).\nDanielle's barges are hauling the twelfth stone back to Greenstone; twin stone remains in Pocket Space under her order.\nHunter's Road IV: 5/75 iron-rank kills.",
   "about": "Nate Maray's campaign sheet. Edit this file after each scene and set rev to a new string. Equip, loadouts, and pinned tabs stay on the phone. See DATA_SCHEMA.md.",
   "coins": "1 silver · 9396 iron · 330 lesser",
   "racial": [
@@ -5463,7 +5463,7 @@
     }
   ],
   "identity": {
-    "asOf": "Afternoon, day 154 in this world, approaching Boko aboard Emir's skimmer.",
+    "asOf": "Late afternoon, day 154 in this world, in Boko with Emir Bahadir.",
     "name": "Nate Maray",
     "rank": "Iron rank",
     "slots": [
@@ -5491,7 +5491,7 @@
     "kicker": "AETHER SYSTEM · OUTWORLDER",
     "essenceLine": "4 of 4 essences"
   },
-  "location": "Aboard Emir Bahadir's lead skimmer with Emir and Constance, approaching the red cliffs of Boko, afternoon day 154.",
+  "location": "In the shaded skimmer cabin at the Boko skimmer yard, drinking citrus juice as Emir returns with Jason, Rufus, and Gary, late afternoon day 154.",
   "missions": [
     {
       "kind": "SYSTEM",
@@ -6176,8 +6176,8 @@
   ],
   "worldTime": {
     "day": 154,
-    "time": "Afternoon",
-    "detail": "Approaching Boko aboard Emir's skimmer",
+    "time": "Late afternoon",
+    "detail": "Skimmer yard, Boko",
     "dayLabel": "154 days in this world"
   },
   "abilityMeta": {
