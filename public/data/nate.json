@@ -4113,7 +4113,7 @@
       }
     ]
   },
-  "rev": "2026-11-23-aether-1343",
+  "rev": "2026-11-23-aether-1350",
   "gear": {
     "doll": [
       [
@@ -4219,13 +4219,13 @@
         "slot": ""
       },
       {
-        "qty": 1,
+        "qty": 10,
         "name": "Wind Quintessence",
         "note": "Word from the East Stream reward, early afternoon day 152.",
         "slot": ""
       },
       {
-        "qty": 1,
+        "qty": 5,
         "name": "Fire Quintessence",
         "note": "Word from the East Stream bonus reward (delivered within half an hour), early afternoon day 152.",
         "slot": ""
@@ -4255,7 +4255,7 @@
         "slot": ""
       },
       {
-        "qty": 1,
+        "qty": 25,
         "name": "Earth Quintessence",
         "note": "Hold the River Camp optional reward, early afternoon day 153.",
         "slot": ""
@@ -4283,6 +4283,120 @@
         "name": "Awakening Stone of Persistence",
         "note": "Unranked, common. Sweep the Chain optional reward, morning day 154.",
         "slot": ""
+      },
+      {
+        "qty": 1,
+        "name": "Lightning Essence",
+        "note": "Unranked, uncommon. A 6-inch storm-blue cube pulled from the lightning upwelling crack under the Old City drains, night day 92. Nate already has 4/4 essences, so he can't absorb it. Options per Rufus: sell, trade, or keep for someone; mention it only to Director Arella. Left in the Geller chest, river camp supply tent (ledger: Nate Maray, Kessler's team), early afternoon day 152; returned when the team leaves the astral space.",
+        "slot": ""
+      },
+      {
+        "qty": 13,
+        "name": "Lightning Quintessence",
+        "note": "Iron rank, common. 2 prior + 1 from Something in the Cellar reward (midday day 107). +1 Sixteen Signatures reward (day 143). +1 A Quiet House main (day 144). +1 Eyes in the Dark bonus (past midnight day 147). +1 Abandon the Lead Barge optional (late morning day 148). +1 Clear the Shallows main, +1 hidden (early morning day 149). +1 Conspicuous main (night day 151). +1 Running Water bonus (night day 151). +1 Recall bonus (early afternoon day 152). Left in the Geller chest, river camp supply tent (ledger: Nate Maray, Kessler's team), early afternoon day 152; returned when the team leaves the astral space.",
+        "slot": ""
+      },
+      {
+        "qty": 36,
+        "name": "Water Quintessence",
+        "note": "Iron rank, common. Crafting material; also recharges the Desert-Walker's Cooling Band. 1 Odile's (day 94), 1 Cooling Band (day 105), 4 looted on day 106 (Bull Marsh Snatcher, 2 Whip-Fin Eels, Alpha Mangrove Snatcher), 1 from Mud and Teeth bonus (day 106). +1 from Under the Overhangs reward (mid-morning day 108). +1 from Something in the Reeds reward (mid-afternoon day 109). +1 looted from the thorny-tongue frog (mid-afternoon day 109). +1 Drum in the Tall Grass bonus (day 109). +2 Bigger Fish reward (mid-afternoon day 109). +2 looted from the huge thorny-tongue frog (day 109). +1 each looted from the Star-Marked low-iron and high-iron thorny-tongue frogs, north channel (afternoon day 109). +2 Up the Cut reward (sunset day 109). +1 What the Marsh Kept reward (early afternoon day 114). +1 Sixteen Signatures reward (day 143). +1 Call the Gap optional (late morning day 148). +1 Hold the Well main, +1 Hold the Well hidden (early morning day 149). +1 Bottom of the Cup main (early morning day 149). +1 Clear the Shallows optional (early morning day 149). +1 The Empty Tower optional (late afternoon day 149). +1 Follow the Line main (dusk day 151). +1 Running Water main (night day 151). Left in the Geller chest, river camp supply tent (ledger: Nate Maray, Kessler's team), early afternoon day 152; returned when the team leaves the astral space.",
+        "slot": ""
+      },
+      {
+        "qty": 2,
+        "name": "Monster Core (Bronze)",
+        "note": "From the Drowned Lantern (the Drowned Lamps creature), looted at the outer reef, end of dusk day 95. Nate's pick in the loot split; Gary says it could power a bronze-rank gauntlet (unusable until Nate is bronze). Nate is thinking it over. +1 looted from the bronze-rank pale drinker brood adult under Mallow's Cup (early morning day 149). Left in the Geller chest, river camp supply tent (ledger: Nate Maray, Kessler's team), early afternoon day 152; returned when the team leaves the astral space.",
+        "slot": ""
+      },
+      {
+        "qty": 1,
+        "name": "Herbal antiseptic salve",
+        "note": "Palm-sized tin from Jory Tillman (day 104). Left in the Geller chest, river camp supply tent (ledger: Nate Maray, Kessler's team), early afternoon day 152; returned when the team leaves the astral space.",
+        "slot": ""
+      },
+      {
+        "qty": 1,
+        "name": "Tobin's card",
+        "note": "Stiff cream paper printed only with an eye over an open book; no name or address. Show it to any Old City bookseller and ask for Tobin; bring something to trade. Given by Tobin at the Magic Society campus gates, afternoon day 110. Left in the Geller chest, river camp supply tent (ledger: Nate Maray, Kessler's team), early afternoon day 152; returned when the team leaves the astral space.",
+        "slot": ""
+      },
+      {
+        "qty": 3,
+        "name": "Monster Core (Iron)",
+        "note": "Iron rank. Looted from the many-legged steam-breathing desert monster, relay station east gap (dusk day 146). +1 looted from a canopy ambusher, stream below Danielle's camp (late morning day 152). Left in the Geller chest, river camp supply tent (ledger: Nate Maray, Kessler's team), early afternoon day 152; returned when the team leaves the astral space.",
+        "slot": ""
+      },
+      {
+        "qty": 4,
+        "name": "Dark Quintessence",
+        "note": "Iron rank, common. Crafting material: magic condensed into the essence of darkness. Eyes in the Dark reward (past midnight day 147). +1 Conspicuous hidden (night day 151). +1 looted from a canopy ambusher, stream below Danielle's camp (late morning day 152). +1 Recall hidden (early afternoon day 152). Left in the Geller chest, river camp supply tent (ledger: Nate Maray, Kessler's team), early afternoon day 152; returned when the team leaves the astral space.",
+        "slot": ""
+      },
+      {
+        "qty": 2,
+        "name": "Earth Quintessence (bronze rank)",
+        "note": "Bronze rank, common. Crafting material. Looted from the bronze-rank under-sand hunter beside the second barge, late morning day 148 (Ashe's terms: half of the haul to the lead barge master for runner repairs). Left in the Geller chest, river camp supply tent (ledger: Nate Maray, Kessler's team), early afternoon day 152; returned when the team leaves the astral space.",
+        "slot": ""
+      },
+      {
+        "qty": 1,
+        "name": "Awakening Stone of the Pursuit",
+        "note": "Unranked, common. Hunter's Road III reward, past midnight day 148. Theme: running prey down; chasing, closing distance, not letting go. Not absorbed. Left in the Geller chest, river camp supply tent (ledger: Nate Maray, Kessler's team), early afternoon day 152; returned when the team leaves the astral space.",
+        "slot": ""
+      },
+      {
+        "qty": 1,
+        "name": "Delver's Lightstone",
+        "note": "Iron rank, uncommon. A light stone whose glow can't be smothered or covered. Mallow's Cup reward, early morning day 149. Left in the Geller chest, river camp supply tent (ledger: Nate Maray, Kessler's team), early afternoon day 152; returned when the team leaves the astral space.",
+        "slot": ""
+      },
+      {
+        "qty": 2,
+        "name": "Shaftwalker's Chalk",
+        "note": "Iron rank, common. A pouch of pale grip chalk; hands dusted with it hold on wet, glassy or sheer rock for about an hour. Mallow's Cup hidden reward, early morning day 149. Gave 1 to Ashe (dropped down the shaft), early morning day 149. Left in the Geller chest, river camp supply tent (ledger: Nate Maray, Kessler's team), early afternoon day 152; returned when the team leaves the astral space.",
+        "slot": ""
+      },
+      {
+        "qty": 2,
+        "name": "Water Quintessence (bronze rank)",
+        "note": "Bronze rank, common. Crafting material. Looted from the pale drinker brood adult under Mallow's Cup, early morning day 149. Left in the Geller chest, river camp supply tent (ledger: Nate Maray, Kessler's team), early afternoon day 152; returned when the team leaves the astral space.",
+        "slot": ""
+      },
+      {
+        "qty": 1,
+        "name": "Deepwell Pearl",
+        "note": "Bronze rank, rare. A cold, milky pearl the size of a thumbnail that slowly draws water out of the air, about a cup an hour when held or worn against the skin. Looted from the pale drinker brood adult under Mallow's Cup, early morning day 149. Left in the Geller chest, river camp supply tent (ledger: Nate Maray, Kessler's team), early afternoon day 152; returned when the team leaves the astral space.",
+        "slot": ""
+      },
+      {
+        "qty": 1,
+        "name": "Waterseeker Charm",
+        "note": "Iron rank. A small blue-glass bead on a cord. It turns cold near water that magic has tampered with, and colder the stronger the magic. Left in the Geller chest, river camp supply tent (ledger: Nate Maray, Kessler's team), early afternoon day 152; returned when the team leaves the astral space.",
+        "slot": ""
+      },
+      {
+        "qty": "",
+        "name": "On Unsolicited Accords",
+        "note": "By Magister Corin. Borrowed from Magister Halen Vance, Room Four, East Annex, day 110. A loan; must be returned. Stowed in Pocket Space past midnight day 149. Left in the Geller chest, river camp supply tent (ledger: Nate Maray, Kessler's team), early afternoon day 152; returned when the team leaves the astral space.",
+        "slot": ""
+      },
+      {
+        "qty": 1,
+        "name": "Ember Salve",
+        "note": "Iron rank. A small tin of warm, waxy orange salve; rubbed into a wound it stops bleeding and eases pain quickly. Waiting Downstream main reward (late morning day 152). Left in the Geller chest, river camp supply tent (ledger: Nate Maray, Kessler's team), early afternoon day 152; returned when the team leaves the astral space.",
+        "slot": ""
+      },
+      {
+        "qty": 1,
+        "name": "Homing Compass",
+        "note": "Iron rank. A battered brass compass whose needle always points to the last place you slept. Waiting Downstream bonus reward (late morning day 152). Left in the Geller chest, river camp supply tent (ledger: Nate Maray, Kessler's team), early afternoon day 152; returned when the team leaves the astral space.",
+        "slot": ""
+      },
+      {
+        "qty": 1,
+        "name": "Mending salve (jar)",
+        "note": "Recall main reward, early afternoon day 152. Iron-rank salve; closes cuts and scrapes faster when rubbed in. Left in the Geller chest, river camp supply tent (ledger: Nate Maray, Kessler's team), early afternoon day 152; returned when the team leaves the astral space.",
+        "slot": ""
       }
     ],
     "stored": [
@@ -4290,62 +4404,8 @@
         "items": [
           {
             "qty": 1,
-            "name": "Lightning Essence",
-            "note": "Unranked, uncommon. A 6-inch storm-blue cube pulled from the lightning upwelling crack under the Old City drains, night day 92. Nate already has 4/4 essences, so he can't absorb it. Options per Rufus: sell, trade, or keep for someone; mention it only to Director Arella. Left in the Geller chest, river camp supply tent (ledger: Nate Maray, Kessler's team), early afternoon day 152; returned when the team leaves the astral space.",
-            "slot": ""
-          },
-          {
-            "qty": 24,
-            "name": "Earth Quintessence",
-            "note": "Iron rank, common. 4 prior + 1 from Something in the Cellar reward + 1 looted from the 7-foot Rat Gorger (midday day 107). +1 from Something in the Reeds bonus (mid-afternoon day 109). +1 Drum in the Tall Grass reward (day 109). +1 Bigger Fish bonus (mid-afternoon day 109). +1 looted from the high-iron thorny-tongue frog, north channel (afternoon day 109). +1 Up the Cut bonus (sunset day 109). +1 Loose in the Stables reward (dusk day 146). +1 Hold the Stern reward (late afternoon day 147). +1 Call the Gap main (late morning day 148). +1 Mallow's Cup main (early morning day 149). +1 Hold the Well optional (early morning day 149). +1 Conspicuous bonus (night day 151). +1 Follow the Stream main (late morning day 152). +1 looted from a canopy ambusher, stream below Danielle's camp (late morning day 152). +1 Recall main (early afternoon day 152). Left in the Geller chest, river camp supply tent (ledger: Nate Maray, Kessler's team), early afternoon day 152; returned when the team leaves the astral space.",
-            "slot": ""
-          },
-          {
-            "qty": 13,
-            "name": "Lightning Quintessence",
-            "note": "Iron rank, common. 2 prior + 1 from Something in the Cellar reward (midday day 107). +1 Sixteen Signatures reward (day 143). +1 A Quiet House main (day 144). +1 Eyes in the Dark bonus (past midnight day 147). +1 Abandon the Lead Barge optional (late morning day 148). +1 Clear the Shallows main, +1 hidden (early morning day 149). +1 Conspicuous main (night day 151). +1 Running Water bonus (night day 151). +1 Recall bonus (early afternoon day 152). Left in the Geller chest, river camp supply tent (ledger: Nate Maray, Kessler's team), early afternoon day 152; returned when the team leaves the astral space.",
-            "slot": ""
-          },
-          {
-            "qty": 36,
-            "name": "Water Quintessence",
-            "note": "Iron rank, common. Crafting material; also recharges the Desert-Walker's Cooling Band. 1 Odile's (day 94), 1 Cooling Band (day 105), 4 looted on day 106 (Bull Marsh Snatcher, 2 Whip-Fin Eels, Alpha Mangrove Snatcher), 1 from Mud and Teeth bonus (day 106). +1 from Under the Overhangs reward (mid-morning day 108). +1 from Something in the Reeds reward (mid-afternoon day 109). +1 looted from the thorny-tongue frog (mid-afternoon day 109). +1 Drum in the Tall Grass bonus (day 109). +2 Bigger Fish reward (mid-afternoon day 109). +2 looted from the huge thorny-tongue frog (day 109). +1 each looted from the Star-Marked low-iron and high-iron thorny-tongue frogs, north channel (afternoon day 109). +2 Up the Cut reward (sunset day 109). +1 What the Marsh Kept reward (early afternoon day 114). +1 Sixteen Signatures reward (day 143). +1 Call the Gap optional (late morning day 148). +1 Hold the Well main, +1 Hold the Well hidden (early morning day 149). +1 Bottom of the Cup main (early morning day 149). +1 Clear the Shallows optional (early morning day 149). +1 The Empty Tower optional (late afternoon day 149). +1 Follow the Line main (dusk day 151). +1 Running Water main (night day 151). Left in the Geller chest, river camp supply tent (ledger: Nate Maray, Kessler's team), early afternoon day 152; returned when the team leaves the astral space.",
-            "slot": ""
-          },
-          {
-            "qty": 2,
-            "name": "Monster Core (Bronze)",
-            "note": "From the Drowned Lantern (the Drowned Lamps creature), looted at the outer reef, end of dusk day 95. Nate's pick in the loot split; Gary says it could power a bronze-rank gauntlet (unusable until Nate is bronze). Nate is thinking it over. +1 looted from the bronze-rank pale drinker brood adult under Mallow's Cup (early morning day 149). Left in the Geller chest, river camp supply tent (ledger: Nate Maray, Kessler's team), early afternoon day 152; returned when the team leaves the astral space.",
-            "slot": ""
-          },
-          {
-            "qty": "9",
-            "name": "Wind Quintessence",
-            "note": "Iron rank, common. Crafting material: magic condensed into the essence of wind; a component for ritual magic, alchemy, and forging. Reward from Rearranged Furniture, morning day 104. +1 A Quiet House optional (day 144). +1 Hold the Stern bonus (late afternoon day 147). +1 Call the Gap bonus (late morning day 148). +1 Follow the Line optional (dusk day 151). +1 Conspicuous optional (night day 151). +1 Running Water optional (night day 151). Left in the Geller chest, river camp supply tent (ledger: Nate Maray, Kessler's team), early afternoon day 152; returned when the team leaves the astral space.",
-            "slot": ""
-          },
-          {
-            "qty": 1,
-            "name": "Herbal antiseptic salve",
-            "note": "Palm-sized tin from Jory Tillman (day 104). Left in the Geller chest, river camp supply tent (ledger: Nate Maray, Kessler's team), early afternoon day 152; returned when the team leaves the astral space.",
-            "slot": ""
-          },
-          {
-            "qty": 1,
             "name": "Thorny-tongue frog hide (high iron)",
             "note": "Iron rank (high), uncommon crafting material. A folded slab of thick warty brown-green hide that shrugged off thrown hammers; good for armour patches or boots. Looted from the high-iron frog spawned in the haze dip, north channel, afternoon day 109. Left in the Geller chest, river camp supply tent (ledger: Nate Maray, Kessler's team), early afternoon day 152; returned when the team leaves the astral space.",
-            "slot": ""
-          },
-          {
-            "qty": 1,
-            "name": "Tobin's card",
-            "note": "Stiff cream paper printed only with an eye over an open book; no name or address. Show it to any Old City bookseller and ask for Tobin; bring something to trade. Given by Tobin at the Magic Society campus gates, afternoon day 110. Left in the Geller chest, river camp supply tent (ledger: Nate Maray, Kessler's team), early afternoon day 152; returned when the team leaves the astral space.",
-            "slot": ""
-          },
-          {
-            "qty": 3,
-            "name": "Monster Core (Iron)",
-            "note": "Iron rank. Looted from the many-legged steam-breathing desert monster, relay station east gap (dusk day 146). +1 looted from a canopy ambusher, stream below Danielle's camp (late morning day 152). Left in the Geller chest, river camp supply tent (ledger: Nate Maray, Kessler's team), early afternoon day 152; returned when the team leaves the astral space.",
             "slot": ""
           },
           {
@@ -4355,33 +4415,9 @@
             "slot": ""
           },
           {
-            "qty": 4,
-            "name": "Fire Quintessence",
-            "note": "Iron rank, common. Crafting material: magic condensed into the essence of fire. Looted from the many-legged steam-breathing desert monster, relay station east gap (dusk day 146). +1 Running Water hidden (night day 151). +1 Waiting Downstream optional (late morning day 152). Left in the Geller chest, river camp supply tent (ledger: Nate Maray, Kessler's team), early afternoon day 152; returned when the team leaves the astral space.",
-            "slot": ""
-          },
-          {
-            "qty": 4,
-            "name": "Dark Quintessence",
-            "note": "Iron rank, common. Crafting material: magic condensed into the essence of darkness. Eyes in the Dark reward (past midnight day 147). +1 Conspicuous hidden (night day 151). +1 looted from a canopy ambusher, stream below Danielle's camp (late morning day 152). +1 Recall hidden (early afternoon day 152). Left in the Geller chest, river camp supply tent (ledger: Nate Maray, Kessler's team), early afternoon day 152; returned when the team leaves the astral space.",
-            "slot": ""
-          },
-          {
-            "qty": 2,
-            "name": "Earth Quintessence (bronze rank)",
-            "note": "Bronze rank, common. Crafting material. Looted from the bronze-rank under-sand hunter beside the second barge, late morning day 148 (Ashe's terms: half of the haul to the lead barge master for runner repairs). Left in the Geller chest, river camp supply tent (ledger: Nate Maray, Kessler's team), early afternoon day 152; returned when the team leaves the astral space.",
-            "slot": ""
-          },
-          {
             "qty": 2,
             "name": "Under-sand hunter fangs",
             "note": "Bronze-rank crafting material: forearm-length fangs, still razor-edged; weapon or tool work. Looted from the bronze-rank under-sand hunter beside the second barge, late morning day 148 (Ashe's terms: half of the haul to the lead barge master for runner repairs). Left in the Geller chest, river camp supply tent (ledger: Nate Maray, Kessler's team), early afternoon day 152; returned when the team leaves the astral space.",
-            "slot": ""
-          },
-          {
-            "qty": 1,
-            "name": "Awakening Stone of the Pursuit",
-            "note": "Unranked, common. Hunter's Road III reward, past midnight day 148. Theme: running prey down; chasing, closing distance, not letting go. Not absorbed. Left in the Geller chest, river camp supply tent (ledger: Nate Maray, Kessler's team), early afternoon day 152; returned when the team leaves the astral space.",
             "slot": ""
           },
           {
@@ -4397,45 +4433,9 @@
             "slot": ""
           },
           {
-            "qty": 1,
-            "name": "Delver's Lightstone",
-            "note": "Iron rank, uncommon. A light stone whose glow can't be smothered or covered. Mallow's Cup reward, early morning day 149. Left in the Geller chest, river camp supply tent (ledger: Nate Maray, Kessler's team), early afternoon day 152; returned when the team leaves the astral space.",
-            "slot": ""
-          },
-          {
-            "qty": 2,
-            "name": "Shaftwalker's Chalk",
-            "note": "Iron rank, common. A pouch of pale grip chalk; hands dusted with it hold on wet, glassy or sheer rock for about an hour. Mallow's Cup hidden reward, early morning day 149. Gave 1 to Ashe (dropped down the shaft), early morning day 149. Left in the Geller chest, river camp supply tent (ledger: Nate Maray, Kessler's team), early afternoon day 152; returned when the team leaves the astral space.",
-            "slot": ""
-          },
-          {
-            "qty": 2,
-            "name": "Water Quintessence (bronze rank)",
-            "note": "Bronze rank, common. Crafting material. Looted from the pale drinker brood adult under Mallow's Cup, early morning day 149. Left in the Geller chest, river camp supply tent (ledger: Nate Maray, Kessler's team), early afternoon day 152; returned when the team leaves the astral space.",
-            "slot": ""
-          },
-          {
-            "qty": 1,
-            "name": "Deepwell Pearl",
-            "note": "Bronze rank, rare. A cold, milky pearl the size of a thumbnail that slowly draws water out of the air, about a cup an hour when held or worn against the skin. Looted from the pale drinker brood adult under Mallow's Cup, early morning day 149. Left in the Geller chest, river camp supply tent (ledger: Nate Maray, Kessler's team), early afternoon day 152; returned when the team leaves the astral space.",
-            "slot": ""
-          },
-          {
-            "qty": 1,
-            "name": "Waterseeker Charm",
-            "note": "Iron rank. A small blue-glass bead on a cord. It turns cold near water that magic has tampered with, and colder the stronger the magic. Left in the Geller chest, river camp supply tent (ledger: Nate Maray, Kessler's team), early afternoon day 152; returned when the team leaves the astral space.",
-            "slot": null
-          },
-          {
             "qty": "",
             "name": "Light stone lantern",
             "note": "Brass; twist the top to brighten or dim. Gift from Rufus. Back in Pocket Space past midnight day 149. Left in the Geller chest, river camp supply tent (ledger: Nate Maray, Kessler's team), early afternoon day 152; returned when the team leaves the astral space.",
-            "slot": null
-          },
-          {
-            "qty": "",
-            "name": "On Unsolicited Accords",
-            "note": "By Magister Corin. Borrowed from Magister Halen Vance, Room Four, East Annex, day 110. A loan; must be returned. Stowed in Pocket Space past midnight day 149. Left in the Geller chest, river camp supply tent (ledger: Nate Maray, Kessler's team), early afternoon day 152; returned when the team leaves the astral space.",
             "slot": null
           },
           {
@@ -4457,31 +4457,13 @@
             "slot": ""
           },
           {
-            "qty": 1,
-            "name": "Ember Salve",
-            "note": "Iron rank. A small tin of warm, waxy orange salve; rubbed into a wound it stops bleeding and eases pain quickly. Waiting Downstream main reward (late morning day 152). Left in the Geller chest, river camp supply tent (ledger: Nate Maray, Kessler's team), early afternoon day 152; returned when the team leaves the astral space.",
-            "slot": ""
-          },
-          {
             "qty": 3,
             "name": "Canopy ambusher claws",
             "note": "Iron rank. Hooked claws about a forearm long, from the moss-hided canopy ambushers on the stream below Danielle's camp (late morning day 152). Crafting material. Left in the Geller chest, river camp supply tent (ledger: Nate Maray, Kessler's team), early afternoon day 152; returned when the team leaves the astral space.",
             "slot": ""
-          },
-          {
-            "qty": 1,
-            "name": "Homing Compass",
-            "note": "Iron rank. A battered brass compass whose needle always points to the last place you slept. Waiting Downstream bonus reward (late morning day 152). Left in the Geller chest, river camp supply tent (ledger: Nate Maray, Kessler's team), early afternoon day 152; returned when the team leaves the astral space.",
-            "slot": ""
-          },
-          {
-            "qty": 1,
-            "name": "Mending salve (jar)",
-            "note": "Recall main reward, early afternoon day 152. Iron-rank salve; closes cuts and scrapes faster when rubbed in. Left in the Geller chest, river camp supply tent (ledger: Nate Maray, Kessler's team), early afternoon day 152; returned when the team leaves the astral space.",
-            "slot": ""
           }
         ],
-        "place": "Geller chest, Danielle's river camp supply tent (island 1)"
+        "place": "Carried wooden crate (on hand, transferred from Geller strongbox at marshalling yard)"
       }
     ],
     "outfits": [
@@ -5219,7 +5201,7 @@
       }
     ]
   },
-  "next": "Morning meeting with Jason, Sophie Wexler, and Belinda at Emir's cloud palace; courthouse later for Sophie's indenture.\nFarrah's wake: Nate promised Gary food and drinks to honour her back in Greenstone.\nAwakening Stone of Persistence in Pocket Space (4 open ability slots).\nDanielle's barges are hauling the twelfth stone back to Greenstone; twin stone remains in Pocket Space under her order.\nHunter's Road IV: 5/75 iron-rank kills.",
+  "next": "Joined Humphrey's iron-rank team for Emir Bahadir's competition (Jason also on the list).\nFarrah's wake: Nate promised Gary food and drinks to honour her back in Greenstone.\nAwakening Stone of Persistence and Awakening Stone of the Pursuit in Pocket Space (4 open ability slots).\nTwin stone remains sealed in Pocket Space until Clive Standish checks it at the Magic Society.\nHunter's Road IV: 5/75 iron-rank kills.",
   "about": "Nate Maray's campaign sheet. Edit this file after each scene and set rev to a new string. Equip, loadouts, and pinned tabs stay on the phone. See DATA_SCHEMA.md.",
   "coins": "1 silver · 9814 iron · 330 lesser",
   "racial": [
@@ -5394,7 +5376,7 @@
     }
   ],
   "identity": {
-    "asOf": "Midday, day 155 in this world, Greenstone Courthouse",
+    "asOf": "Early afternoon, day 155 in this world, Island Trade Hall",
     "name": "Nate Maray",
     "rank": "Iron rank",
     "slots": [
@@ -5422,7 +5404,7 @@
     "kicker": "AETHER SYSTEM · OUTWORLDER",
     "essenceLine": "4 of 4 essences"
   },
-  "location": "Upstairs outside the courtroom at the Greenstone Courthouse with Jason, Rufus, Vincent, and Adventure Society advocate Rupert Cline for Sophie Wexler’s sentence-dispensation hearing, midday day 155.",
+  "location": "At the Island Trade Hall (main floor, iron-rank goods) in Greenstone with his wooden crate at clerk Corban's counter, early afternoon day 155.",
   "missions": [
     {
       "kind": "SYSTEM",
@@ -6107,8 +6089,8 @@
   ],
   "worldTime": {
     "day": 155,
-    "time": "Midday",
-    "detail": "Greenstone Courthouse, outside the courtroom",
+    "time": "Early afternoon",
+    "detail": "Island Trade Hall, Greenstone",
     "dayLabel": "155 days in this world"
   },
   "abilityMeta": {
