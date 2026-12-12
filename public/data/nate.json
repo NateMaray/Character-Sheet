@@ -4113,7 +4113,7 @@
       }
     ]
   },
-  "rev": "2026-11-23-aether-1334-pa1797041243",
+  "rev": "2026-11-23-aether-1339",
   "gear": {
     "doll": [
       [
@@ -5402,7 +5402,7 @@
     },
     {
       "pct": 100,
-      "note": "Fully recovered during the skimmer ride to Boko.",
+      "note": "Fully recovered.",
       "tone": "mana",
       "label": "MANA",
       "value": "100%"
@@ -5512,7 +5512,7 @@
     "kicker": "AETHER SYSTEM · OUTWORLDER",
     "essenceLine": "4 of 4 essences"
   },
-  "location": "At Sophie Wexler's guest suite in the east wing of Emir Bahadir's cloud palace with Jason, morning day 155.",
+  "location": "At the doorway of Director Elspeth Arella’s office in the Adventure Society administration building on the Island with Jason, morning day 155.",
   "missions": [
     {
       "kind": "SYSTEM",
@@ -6198,7 +6198,7 @@
   "worldTime": {
     "day": 155,
     "time": "Morning",
-    "detail": "East-wing guest suite, Emir's cloud palace",
+    "detail": "Adventure Society administration building, the Island",
     "dayLabel": "155 days in this world"
   },
   "abilityMeta": {
