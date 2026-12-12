@@ -4113,7 +4113,7 @@
       }
     ]
   },
-  "rev": "2026-11-23-aether-1364",
+  "rev": "2026-11-23-aether-1368",
   "gear": {
     "doll": [
       [
@@ -5262,7 +5262,7 @@
     }
   ],
   "identity": {
-    "asOf": "Morning, day 156 in this world, Emir Bahadir's cloud palace",
+    "asOf": "Noon, day 156 in this world, Adventure Society plaza, Greenstone Island",
     "name": "Nate Maray",
     "rank": "Iron rank",
     "slots": [
@@ -5290,7 +5290,7 @@
     "kicker": "AETHER SYSTEM · OUTWORLDER",
     "essenceLine": "4 of 4 essences"
   },
-  "location": "In a ritual room in Emir Bahadir's cloud palace with Jason, Clive Standish, Sophie Wexler, and Belinda Callahan for Sophie's essence ritual, morning day 156.",
+  "location": "At an open-air eatery across the Adventure Society plaza on Greenstone Island with Humphrey Geller for lunch, about 20 ft from where Rick Geller sits alone, noon day 156.",
   "missions": [
     {
       "kind": "SYSTEM",
@@ -5975,8 +5975,8 @@
   ],
   "worldTime": {
     "day": 156,
-    "time": "Morning",
-    "detail": "Emir Bahadir's cloud palace, Greenstone coast",
+    "time": "Noon",
+    "detail": "Open-air eatery, Adventure Society plaza, Greenstone Island",
     "dayLabel": "156 days in this world"
   },
   "abilityMeta": {
