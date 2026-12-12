@@ -4113,7 +4113,7 @@
       }
     ]
   },
-  "rev": "2026-11-23-aether-1339",
+  "rev": "2026-11-23-aether-1343",
   "gear": {
     "doll": [
       [
@@ -4220,36 +4220,6 @@
       },
       {
         "qty": 1,
-        "name": "Waxed-cord hammock",
-        "note": "Mundane, well made, no enchantment. Thick beeswax-rubbed cord in a diamond mesh about 8 feet long, hardwood spreader bar at each end, cord loops for tying off. Rolls to about loaf size. Waxed against damp. Recall optional reward (early afternoon day 152).",
-        "slot": ""
-      },
-      {
-        "qty": 1,
-        "name": "Water Quintessence",
-        "note": "Looted from the auraless grey stream creature, shallows below Danielle's river camp, early afternoon day 152.",
-        "slot": ""
-      },
-      {
-        "qty": 5,
-        "name": "Monster Core (Iron)",
-        "note": "Looted from the auraless grey stream creature, shallows below Danielle's river camp, early afternoon day 152. +1 looted from the iron-rank swimmer in the cove shallows, second eastern island, morning day 154.",
-        "slot": ""
-      },
-      {
-        "qty": 2,
-        "name": "Grey stream-hide",
-        "note": "A rolled sheet of slick, eyeless-grey hide about 6 feet long, still faintly wet to the touch however long it sits. Iron-rank crafting material. Looted from the auraless grey stream creature, shallows below Danielle's river camp, early afternoon day 152.",
-        "slot": ""
-      },
-      {
-        "qty": 7,
-        "name": "Hooked teeth",
-        "note": "Curved, backward-hooked teeth about 2 inches long, glassy and pale. Looted from the auraless grey stream creature, shallows below Danielle's river camp, early afternoon day 152.",
-        "slot": ""
-      },
-      {
-        "qty": 1,
         "name": "Wind Quintessence",
         "note": "Word from the East Stream reward, early afternoon day 152.",
         "slot": ""
@@ -4258,12 +4228,6 @@
         "qty": 1,
         "name": "Fire Quintessence",
         "note": "Word from the East Stream bonus reward (delivered within half an hour), early afternoon day 152.",
-        "slot": ""
-      },
-      {
-        "qty": 1,
-        "name": "Waxed-canvas map case",
-        "note": "Mundane. A tube of stiff waxed canvas about 18 inches long with a leather end cap and shoulder strap; keeps rolled maps and papers dry. Word from the East Stream reward, early afternoon day 152.",
         "slot": ""
       },
       {
@@ -4279,21 +4243,9 @@
         "slot": ""
       },
       {
-        "qty": 3,
-        "name": "Animated stone plate",
-        "note": "Bronze rank, crafting material. Dense grey stone slabs still faintly holding animation magic; a golem-maker or smith could use them. Looted from the bronze stone golem, river camp attack, early afternoon day 153.",
-        "slot": ""
-      },
-      {
         "qty": 1,
         "name": "Cracked animation lens",
         "note": "Bronze rank, damaged. A fist-sized lens of cloudy crystal, split down the middle, that sat at the stone golem's centre. Looted from the bronze stone golem, river camp attack, early afternoon day 153.",
-        "slot": ""
-      },
-      {
-        "qty": 18,
-        "name": "Enchanted puppet wire",
-        "note": "Iron rank, crafting material. Coils of fine, springy wire from the wooden puppets' joints. Looted from four puppets, river camp attack, early afternoon day 153. +6 from the two puppets on the grassy slope below the treeline (headless; sprinter), early afternoon day 153.",
         "slot": ""
       },
       {
@@ -4321,51 +4273,9 @@
         "slot": ""
       },
       {
-        "qty": 3,
-        "name": "Dimming Stones",
-        "note": "Iron rank. Crush one to swallow all light in about a 10 ft radius for half a minute. Between the Teams bonus reward, day 153.",
-        "slot": ""
-      },
-      {
-        "qty": 8,
-        "name": "Sea snake scales",
-        "note": "Grey-green, palm-sized, iron rank. From the channel sea snake, second eastern island, day 154. Crafting material.",
-        "slot": ""
-      },
-      {
-        "qty": 1,
-        "name": "Sea snake venom sac",
-        "note": "Iron rank, still full. From the channel sea snake, day 154. Alchemists buy these.",
-        "slot": ""
-      },
-      {
-        "qty": 4,
-        "name": "Shell-back shell plates",
-        "note": "Iron rank, dark grey, dinner-plate sized. From the shared-kill shell-back on the second eastern island's shore, morning day 154. Armour-crafting material.",
-        "slot": ""
-      },
-      {
-        "qty": 1,
-        "name": "Shell-back flipper hide",
-        "note": "Iron rank, thick and rubbery, waterproof. From the shared-kill shell-back, morning day 154. Crafting material.",
-        "slot": ""
-      },
-      {
         "qty": "",
         "name": "Invictus",
         "note": "Stored after the cove swimmer kill, morning day 154.",
-        "slot": ""
-      },
-      {
-        "qty": 2,
-        "name": "Swimmer hide",
-        "note": "Mottled dark green, slick and tough, about 6 ft per sheet. Iron rank. From the cove swimmer, second eastern island, morning day 154. Crafting material.",
-        "slot": ""
-      },
-      {
-        "qty": 12,
-        "name": "Swimmer needle teeth",
-        "note": "Finger-length, glassy, still sharp. Iron rank. From the cove swimmer, morning day 154. Alchemists and crafters buy these.",
         "slot": ""
       },
       {
@@ -5311,7 +5221,7 @@
   },
   "next": "Morning meeting with Jason, Sophie Wexler, and Belinda at Emir's cloud palace; courthouse later for Sophie's indenture.\nFarrah's wake: Nate promised Gary food and drinks to honour her back in Greenstone.\nAwakening Stone of Persistence in Pocket Space (4 open ability slots).\nDanielle's barges are hauling the twelfth stone back to Greenstone; twin stone remains in Pocket Space under her order.\nHunter's Road IV: 5/75 iron-rank kills.",
   "about": "Nate Maray's campaign sheet. Edit this file after each scene and set rev to a new string. Equip, loadouts, and pinned tabs stay on the phone. See DATA_SCHEMA.md.",
-  "coins": "1 silver · 9396 iron · 330 lesser",
+  "coins": "1 silver · 9814 iron · 330 lesser",
   "racial": [
     {
       "name": "Relentless Momentum",
@@ -5484,7 +5394,7 @@
     }
   ],
   "identity": {
-    "asOf": "Morning, day 155 in this world, Emir's cloud palace (Greenstone coast)",
+    "asOf": "Midday, day 155 in this world, Greenstone Courthouse",
     "name": "Nate Maray",
     "rank": "Iron rank",
     "slots": [
@@ -5512,7 +5422,7 @@
     "kicker": "AETHER SYSTEM · OUTWORLDER",
     "essenceLine": "4 of 4 essences"
   },
-  "location": "At the doorway of Director Elspeth Arella’s office in the Adventure Society administration building on the Island with Jason, morning day 155.",
+  "location": "Upstairs outside the courtroom at the Greenstone Courthouse with Jason, Rufus, Vincent, and Adventure Society advocate Rupert Cline for Sophie Wexler’s sentence-dispensation hearing, midday day 155.",
   "missions": [
     {
       "kind": "SYSTEM",
@@ -6197,8 +6107,8 @@
   ],
   "worldTime": {
     "day": 155,
-    "time": "Morning",
-    "detail": "Adventure Society administration building, the Island",
+    "time": "Midday",
+    "detail": "Greenstone Courthouse, outside the courtroom",
     "dayLabel": "155 days in this world"
   },
   "abilityMeta": {
