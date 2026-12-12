@@ -4113,7 +4113,7 @@
       }
     ]
   },
-  "rev": "2026-11-23-aether-1368",
+  "rev": "2026-11-23-aether-1373",
   "gear": {
     "doll": [
       [
@@ -5087,9 +5087,9 @@
       }
     ]
   },
-  "next": "Joined Humphrey's iron-rank team for Emir Bahadir's competition (Humphrey, Jason, Clive, Nate; Humphrey went to recruit Neil Davone).\nFarrah's wake: Nate promised Gary food and drinks to honour her back in Greenstone.\nAwakening Stone of Persistence and Awakening Stone of the Pursuit in Pocket Space (4 open ability slots).\nTwin stone remains sealed in Pocket Space until Clive Standish checks it at the Magic Society.\nHunter's Road IV: 5/75 iron-rank kills.",
+  "next": "Humphrey's iron-rank team (Humphrey, Jason, Clive, Sophie, Nate; Neil Davone agreed to meet them at Emir's cloud palace this afternoon to lay out abilities and build a tactical playbook).\nFarrah's wake: Nate promised Gary food and drinks to honour her back in Greenstone.\nAwakening Stone of Persistence and Awakening Stone of the Pursuit in Pocket Space (4 open ability slots).\nTwin stone remains sealed in Pocket Space until Clive Standish checks it at the Magic Society.\nHunter's Road IV: 5/75 iron-rank kills.",
   "about": "Nate Maray's campaign sheet. Edit this file after each scene and set rev to a new string. Equip, loadouts, and pinned tabs stay on the phone. See DATA_SCHEMA.md.",
-  "coins": "1 silver · 10675 iron · 330 lesser",
+  "coins": "1 silver · 10674 iron · 330 lesser",
   "racial": [
     {
       "name": "Relentless Momentum",
@@ -5262,7 +5262,7 @@
     }
   ],
   "identity": {
-    "asOf": "Noon, day 156 in this world, Adventure Society plaza, Greenstone Island",
+    "asOf": "Afternoon, day 156 in this world, Emir Bahadir's cloud palace, Greenstone Island",
     "name": "Nate Maray",
     "rank": "Iron rank",
     "slots": [
@@ -5290,7 +5290,7 @@
     "kicker": "AETHER SYSTEM · OUTWORLDER",
     "essenceLine": "4 of 4 essences"
   },
-  "location": "At an open-air eatery across the Adventure Society plaza on Greenstone Island with Humphrey Geller for lunch, about 20 ft from where Rick Geller sits alone, noon day 156.",
+  "location": "Guest-wing meeting room inside Emir Bahadir's cloud palace on Greenstone Island for the team's first full ability-review and strategy session with Humphrey, Jason, Clive, Sophie, Belinda, and Neil Davone, afternoon day 156.",
   "missions": [
     {
       "kind": "SYSTEM",
@@ -5975,8 +5975,8 @@
   ],
   "worldTime": {
     "day": 156,
-    "time": "Noon",
-    "detail": "Open-air eatery, Adventure Society plaza, Greenstone Island",
+    "time": "Afternoon",
+    "detail": "Guest-wing meeting room, Emir Bahadir's cloud palace, Greenstone Island",
     "dayLabel": "156 days in this world"
   },
   "abilityMeta": {
