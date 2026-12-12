@@ -4113,7 +4113,7 @@
       }
     ]
   },
-  "rev": "2026-11-23-aether-1354",
+  "rev": "2026-11-23-aether-1364",
   "gear": {
     "doll": [
       [
@@ -5087,7 +5087,7 @@
       }
     ]
   },
-  "next": "Joined Humphrey's iron-rank team for Emir Bahadir's competition (Jason also on the list).\nFarrah's wake: Nate promised Gary food and drinks to honour her back in Greenstone.\nAwakening Stone of Persistence and Awakening Stone of the Pursuit in Pocket Space (4 open ability slots).\nTwin stone remains sealed in Pocket Space until Clive Standish checks it at the Magic Society.\nHunter's Road IV: 5/75 iron-rank kills.",
+  "next": "Joined Humphrey's iron-rank team for Emir Bahadir's competition (Humphrey, Jason, Clive, Nate; Humphrey went to recruit Neil Davone).\nFarrah's wake: Nate promised Gary food and drinks to honour her back in Greenstone.\nAwakening Stone of Persistence and Awakening Stone of the Pursuit in Pocket Space (4 open ability slots).\nTwin stone remains sealed in Pocket Space until Clive Standish checks it at the Magic Society.\nHunter's Road IV: 5/75 iron-rank kills.",
   "about": "Nate Maray's campaign sheet. Edit this file after each scene and set rev to a new string. Equip, loadouts, and pinned tabs stay on the phone. See DATA_SCHEMA.md.",
   "coins": "1 silver · 10675 iron · 330 lesser",
   "racial": [
@@ -5262,7 +5262,7 @@
     }
   ],
   "identity": {
-    "asOf": "Early afternoon, day 155 in this world, Magic Society campus",
+    "asOf": "Morning, day 156 in this world, Emir Bahadir's cloud palace",
     "name": "Nate Maray",
     "rank": "Iron rank",
     "slots": [
@@ -5290,7 +5290,7 @@
     "kicker": "AETHER SYSTEM · OUTWORLDER",
     "essenceLine": "4 of 4 essences"
   },
-  "location": "Outside Clive Standish's half-open office door at the Magic Society campus in Greenstone, where Humphrey Geller and Clive Standish are talking, early afternoon day 155.",
+  "location": "In a ritual room in Emir Bahadir's cloud palace with Jason, Clive Standish, Sophie Wexler, and Belinda Callahan for Sophie's essence ritual, morning day 156.",
   "missions": [
     {
       "kind": "SYSTEM",
@@ -5974,10 +5974,10 @@
     }
   ],
   "worldTime": {
-    "day": 155,
-    "time": "Early afternoon",
-    "detail": "Magic Society campus, Greenstone",
-    "dayLabel": "155 days in this world"
+    "day": 156,
+    "time": "Morning",
+    "detail": "Emir Bahadir's cloud palace, Greenstone coast",
+    "dayLabel": "156 days in this world"
   },
   "abilityMeta": {
     "slotsLabel": "LIGHTNING 4/5 · STAR 4/5 · WIND 4/5 · COMET 4/5 AWAKENED",
