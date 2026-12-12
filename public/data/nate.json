@@ -4113,7 +4113,7 @@
       }
     ]
   },
-  "rev": "2026-11-23-aether-1330",
+  "rev": "2026-11-23-aether-1334-pa1797041243",
   "gear": {
     "doll": [
       [
@@ -4578,48 +4578,66 @@
       {
         "name": "First look",
         "items": [
+          "Gilbert's bespoke armour set",
+          "Tracker's Fang Pendant",
+          "Hushweave Scarf",
+          "Undertow Charm",
           "Slate-blue shirt with silver vine embroidery",
-          "Red sash",
-          "Sky blue wrap trousers",
-          "Socks",
-          "Honey-brown pebble-buck running shoes",
-          "Leather travel pack",
-          "Invictus"
+          "Desert-Walker's Cooling Band",
+          "Crimson wrap trousers",
+          "Quiet-Step boot wraps (iron rank)",
+          "Sea-blue woven-thong sandals",
+          "Waterskin (cold pool water)"
         ],
         "pieces": [
+          {
+            "name": "Gilbert's bespoke armour set",
+            "slot": "Armour",
+            "source": "gear"
+          },
+          {
+            "name": "Tracker's Fang Pendant",
+            "slot": "Body",
+            "source": "wardrobe"
+          },
+          {
+            "name": "Hushweave Scarf",
+            "slot": "Body",
+            "source": "wardrobe"
+          },
+          {
+            "name": "Undertow Charm",
+            "slot": "Body",
+            "source": "wardrobe"
+          },
           {
             "name": "Slate-blue shirt with silver vine embroidery",
             "slot": "Body",
             "source": "wardrobe"
           },
           {
-            "name": "Red sash",
+            "name": "Desert-Walker's Cooling Band",
             "slot": "Body",
             "source": "wardrobe"
           },
           {
-            "name": "Sky blue wrap trousers",
+            "name": "Crimson wrap trousers",
             "slot": "Body",
             "source": "wardrobe"
           },
           {
-            "name": "Socks",
+            "name": "Quiet-Step boot wraps (iron rank)",
             "slot": "Body",
             "source": "wardrobe"
           },
           {
-            "name": "Honey-brown pebble-buck running shoes",
+            "name": "Sea-blue woven-thong sandals",
             "slot": "Body",
             "source": "wardrobe"
           },
           {
-            "name": "Leather travel pack",
-            "slot": "Back",
-            "source": "gear"
-          },
-          {
-            "name": "Invictus",
-            "slot": "Main hand",
+            "name": "Waterskin (cold pool water)",
+            "slot": "Belt / sheath",
             "source": "gear"
           }
         ]
@@ -4661,52 +4679,43 @@
         "empty": "empty",
         "clothes": [
           {
-            "name": "Socks",
-            "note": "Put back on before dawn day 147, relay bunkhouse.",
-            "slot": "Shoes"
+            "name": "Tracker's Fang Pendant",
+            "slot": "Neck"
           },
           {
-            "name": "Midnight-blue river-lizard hide boots",
-            "note": "Worn from midday day 145; put back on before dawn day 147, relay bunkhouse.",
-            "slot": "Shoes"
+            "name": "Hushweave Scarf",
+            "slot": "Neck"
+          },
+          {
+            "name": "Penhallow's seeker vial",
+            "slot": "Neck"
+          },
+          {
+            "name": "Undertow Charm",
+            "slot": "Neck"
+          },
+          {
+            "name": "Strider's Pin",
+            "slot": "Torso"
+          },
+          {
+            "name": "Slate-blue shirt with silver vine embroidery",
+            "slot": "Torso"
           },
           {
             "name": "Desert-Walker's Cooling Band",
             "slot": "Wrist"
           },
           {
-            "name": "Mirehide Wraps",
-            "note": "Iron rank, uncommon equipment (hands). Hand wraps of dark, oiled marsh leather. Effect: reduces the damage the wearer's hands take from their own unarmed strikes. Effect: unarmed strikes inflict [Marsh Venom] (poison damage over time; stacks). What the Marsh Kept reward, early afternoon day 114. Worn from evening day 114. Wrapped tight over the fists, dawn day 146.",
-            "slot": "Hands"
-          },
-          {
-            "name": "Tracker's Fang Pendant",
-            "note": "Worn from evening day 149.",
-            "slot": "Neck"
-          },
-          {
-            "name": "Hushweave Scarf",
-            "note": "Iron rank, uncommon. Dampens the edges of the aura. Worn over the Tracker's Fang Pendant from morning day 151, Dry Wells command tent.",
-            "slot": "Neck"
-          },
-          {
-            "name": "Penhallow's seeker vial",
-            "note": "Borrowed from Mr Penhallow (Magic Society ritualist), morning day 151. Glass vial on a cord holding a flake of the anchor stone; the flake sits against the north side, toward the twin. Spinning means close; dripping means far too close. Night day 151: after the raid found the mesa empty, the flake swung from north to north-east and keeps drifting; the twin is on the move. When Nate stored the twin in Pocket Space, the flake stopped dead and sank to the bottom of the glass. Once the twin was out on the command-tent table, the flake lifted and pointed straight at it, quivering.",
-            "slot": "Neck"
-          },
-          {
-            "name": "Undertow Charm",
-            "note": "Iron rank, uncommon. Slightly increases mana regeneration and gives some resistance to heat. Worn from night day 151, dune hollow north-east of Dry Wells.",
-            "slot": "Neck"
-          },
-          {
-            "name": "Strider's Pin",
-            "note": "Iron rank, uncommon equipment (accessory; pins to a collar or strap). A plain bronze-coloured pin shaped like a bent reed. Effect: slightly reduces the stamina you spend running. Word from the East Stream hidden reward (replaced the core), early afternoon day 152. Pinned to the collar of Gilbert's bespoke armour, island 3 clearing, early afternoon day 152.",
-            "slot": "Torso"
+            "name": "Crimson wrap trousers",
+            "slot": "Legs"
           },
           {
             "name": "Quiet-Step boot wraps (iron rank)",
-            "note": "Bound over the river-lizard hide boots at the command tent, early afternoon day 153.",
+            "slot": "Shoes"
+          },
+          {
+            "name": "Sea-blue woven-thong sandals",
             "slot": "Shoes"
           }
         ]
@@ -5175,7 +5184,19 @@
       "a9a27b5c-5840-43f6-a941-53712b7354c4",
       "be4494e4-c690-4363-a1f5-02c89ecf831a",
       "e3ccb72a-e09c-450c-a542-c413406770b9",
-      "c0460208-d8de-4423-9cdd-b1c03000e190"
+      "c0460208-d8de-4423-9cdd-b1c03000e190",
+      "ea3bc393-e5f7-451c-90b0-d5ce5b811b47",
+      "57ab687b-ac01-4abe-81be-a5f89560cd6b",
+      "e1483fcf-efed-4650-8163-40ef90a4b379",
+      "ddfc8233-6a2c-498f-84b3-302033a31dca",
+      "1c6f2530-4e8f-48ae-8733-dce09a47fe4a",
+      "5e960571-11be-40d9-bf19-9553c44d02f0",
+      "a9010625-00e4-47f8-b54c-93b0bfd62a3c",
+      "6d1fef3d-56c7-497d-b3e0-8bf7260b06aa",
+      "bc21b418-7ed6-4528-8b77-be8550c3e54b",
+      "1ba93b8c-a078-4d9e-b1c8-a43af581bb8e",
+      "183948a4-1177-460f-9dc4-bb02393748f4",
+      "4e8628f0-43ea-4ceb-b7c3-baf17b04e8dd"
     ],
     "defaultLoadouts": [
       {
@@ -5288,7 +5309,7 @@
       }
     ]
   },
-  "next": "Dinner at Emir Bahadir's cloud palace on the Greenstone coast with Emir, Jason, Rufus, and Gary.\nFarrah's wake: Nate promised Gary food and drinks to honour her back in Greenstone.\nAwakening Stone of Persistence in Pocket Space (4 open ability slots).\nDanielle's barges are hauling the twelfth stone back to Greenstone; twin stone remains in Pocket Space under her order.\nHunter's Road IV: 5/75 iron-rank kills.",
+  "next": "Morning meeting with Jason, Sophie Wexler, and Belinda at Emir's cloud palace; courthouse later for Sophie's indenture.\nFarrah's wake: Nate promised Gary food and drinks to honour her back in Greenstone.\nAwakening Stone of Persistence in Pocket Space (4 open ability slots).\nDanielle's barges are hauling the twelfth stone back to Greenstone; twin stone remains in Pocket Space under her order.\nHunter's Road IV: 5/75 iron-rank kills.",
   "about": "Nate Maray's campaign sheet. Edit this file after each scene and set rev to a new string. Equip, loadouts, and pinned tabs stay on the phone. See DATA_SCHEMA.md.",
   "coins": "1 silver · 9396 iron · 330 lesser",
   "racial": [
@@ -5463,7 +5484,7 @@
     }
   ],
   "identity": {
-    "asOf": "Evening, day 154 in this world, Emir's cloud palace (Greenstone coast)",
+    "asOf": "Morning, day 155 in this world, Emir's cloud palace (Greenstone coast)",
     "name": "Nate Maray",
     "rank": "Iron rank",
     "slots": [
@@ -5491,7 +5512,7 @@
     "kicker": "AETHER SYSTEM · OUTWORLDER",
     "essenceLine": "4 of 4 essences"
   },
-  "location": "At the sunset dining terrace of Emir Bahadir's cloud palace overlooking the Greenstone coast with Emir, Constance, Jason, Gary, and Rufus, sunset day 154.",
+  "location": "At Sophie Wexler's guest suite in the east wing of Emir Bahadir's cloud palace with Jason, morning day 155.",
   "missions": [
     {
       "kind": "SYSTEM",
@@ -6001,7 +6022,7 @@
       },
       "detail": "Dissolve into lightning and reappear at a point in line of sight up to about 60 ft away. Enemies in the path take lightning damage and gain [Static Charge]. Each use grants an instance of [Momentum]. Cannot carry passengers. Cost: Low mana [4%]. Cooldown: None.",
       "essence": "Lightning",
-      "progress": 10
+      "progress": 12
     },
     {
       "tag": "Star · Special ability (star, mark, tracking)",
@@ -6012,7 +6033,7 @@
       },
       "detail": "Mark a creature or object you can see with [Starlit]. You always sense its direction and distance through obstacles, out to about 3,300 ft. One mark at a time. Weapons you throw at it curve toward it, and each thrown hit inflicts [Starweight]. Cost: Very low mana [2%]. Cooldown: None.",
       "essence": "Star",
-      "progress": 39
+      "progress": 41
     },
     {
       "tag": "Wind · Special attack (wind, area)",
@@ -6034,7 +6055,7 @@
       },
       "detail": "Your weapon, fist or thrown weapon ignites with a comet trail. The strike consumes all your [Momentum], dealing extra damage for each, and inflicts [Comet Burn]. Cost: Low mana [6%] and low stamina [5%]. Cooldown: 6 seconds.",
       "essence": "Comet",
-      "progress": 44
+      "progress": 48
     },
     {
       "tag": "Star · Conjuration (star, light, healing)",
@@ -6057,7 +6078,7 @@
       },
       "detail": "Pull the thin, fast wind of the open sky down into a roaring column about 30 ft across over a point within about 60 ft; you can move it at walking pace with focus. Within it you gain [Momentum] twice as fast, and enemies fight shearing gusts that spoil their footing and ranged attacks. Clear air, no cloud or rain. Cost: Moderate mana [10%], then very low mana [1%] every 10 seconds. Cooldown: 30 seconds after it ends.",
       "essence": "Wind",
-      "progress": 29
+      "progress": 32
     },
     {
       "tag": "Wind · Conjuration (wind, storm, lightning, movement)",
@@ -6069,7 +6090,7 @@
       },
       "detail": "Conjure a scarf of storm cloud threaded with lightning. Worn, it deflects projectiles and blunts blows, more for each [Momentum] you hold, lets you fall slowly and glide down safely, and lets you run across water as long as you keep your speed. Shed it and the lightning crawls over your body, sharply raising your speed until it reweaves. Cost: Low mana [5%] to conjure, then very low mana [1%] per minute; Shed costs low mana [2%] per second. Cooldown: None; 10 seconds to reweave after a Shed.",
       "essence": "Wind",
-      "progress": 41
+      "progress": 48
     },
     {
       "tag": "Comet · Aura (omen)",
@@ -6124,7 +6145,7 @@
       },
       "detail": "You move faster while moving toward your [Starlit] target, and your [Momentum] doesn't fade while you do. Each thrown weapon that hits your [Starlit] target grants [Momentum]. Cost: None. Cooldown: None.",
       "essence": "Comet",
-      "progress": 26
+      "progress": 28
     },
     {
       "tag": "Comet · Spell (fire, light, execute)",
@@ -6138,7 +6159,7 @@
       },
       "detail": "Speak the incantation to ignite every [Comet Burn] on a target within about 30 ft in one flare, consuming them all. Deals radiant fire damage that scales with the instances consumed and restores health, stamina and mana for each. Cost: Low mana [5%]. Cooldown: 15 seconds.",
       "essence": "Comet",
-      "progress": 18
+      "progress": 20
     },
     {
       "tag": "Star · Conjuration (star, gravity, darkness)",
@@ -6175,10 +6196,10 @@
     }
   ],
   "worldTime": {
-    "day": 154,
-    "time": "Evening",
-    "detail": "Sunset terrace, Emir's cloud palace",
-    "dayLabel": "154 days in this world"
+    "day": 155,
+    "time": "Morning",
+    "detail": "East-wing guest suite, Emir's cloud palace",
+    "dayLabel": "155 days in this world"
   },
   "abilityMeta": {
     "slotsLabel": "LIGHTNING 4/5 · STAR 4/5 · WIND 4/5 · COMET 4/5 AWAKENED",
