@@ -4113,7 +4113,7 @@
       }
     ]
   },
-  "rev": "2026-11-23-aether-1386",
+  "rev": "2026-11-23-aether-1392",
   "gear": {
     "doll": [
       [
@@ -4241,6 +4241,12 @@
         "name": "Spidersilk Climbing Rope",
         "note": "Iron rank, 200 ft. Bonus reward, Bottom of the Cup, early morning day 149. Back in Pocket Space at dawn day 150. Left in the Geller chest, river camp supply tent (ledger: Nate Maray, Kessler's team), early afternoon day 152; returned when the team leaves the astral space.",
         "slot": ""
+      },
+      {
+        "qty": "",
+        "name": "Invictus",
+        "note": "Stored after the cove swimmer kill, morning day 154.",
+        "slot": ""
       }
     ],
     "stored": [
@@ -4268,12 +4274,6 @@
             "qty": 25,
             "name": "Earth Quintessence",
             "note": "Hold the River Camp optional reward, early afternoon day 153.",
-            "slot": ""
-          },
-          {
-            "qty": "",
-            "name": "Invictus",
-            "note": "Stored after the cove swimmer kill, morning day 154.",
             "slot": ""
           },
           {
@@ -5327,7 +5327,7 @@
     }
   ],
   "identity": {
-    "asOf": "Morning, day 157 in this world, Emir Bahadir's cloud palace, Greenstone Island",
+    "asOf": "Morning, day 157 in this world, Geller family estate, outside Greenstone",
     "name": "Nate Maray",
     "rank": "Iron rank",
     "slots": [
@@ -5355,7 +5355,7 @@
     "kicker": "AETHER SYSTEM · OUTWORLDER",
     "essenceLine": "4 of 4 essences"
   },
-  "location": "Front courtyard of Emir Bahadir's cloud palace on Greenstone Island, mustering with Humphrey's team ahead of the ride to the Geller estate, morning day 157.",
+  "location": "Projected inside the Geller estate mirage chamber (flat packed-earth track with stone target pillars) with Humphrey, Jason, Sophie, Belinda, and Neil, starting the Momentum test under Clive's observation, morning day 157.",
   "missions": [
     {
       "kind": "SYSTEM",
@@ -6041,7 +6041,7 @@
   "worldTime": {
     "day": 157,
     "time": "Morning",
-    "detail": "Front courtyard, Emir Bahadir's cloud palace, Greenstone Island",
+    "detail": "Mirage chamber (projected), Geller family estate",
     "dayLabel": "157 days in this world"
   },
   "abilityMeta": {
