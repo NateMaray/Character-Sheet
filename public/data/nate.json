@@ -4113,7 +4113,7 @@
       }
     ]
   },
-  "rev": "2026-11-23-aether-1328",
+  "rev": "2026-11-23-aether-1330",
   "gear": {
     "doll": [
       [
@@ -5288,7 +5288,7 @@
       }
     ]
   },
-  "next": "Portal to Greenstone with Emir, Jason, Rufus, and Gary for dinner at Emir's cloud palace.\nFarrah's wake: Nate promised Gary food and drinks to honour her back in Greenstone.\nAwakening Stone of Persistence in Pocket Space (4 open ability slots).\nDanielle's barges are hauling the twelfth stone back to Greenstone; twin stone remains in Pocket Space under her order.\nHunter's Road IV: 5/75 iron-rank kills.",
+  "next": "Dinner at Emir Bahadir's cloud palace on the Greenstone coast with Emir, Jason, Rufus, and Gary.\nFarrah's wake: Nate promised Gary food and drinks to honour her back in Greenstone.\nAwakening Stone of Persistence in Pocket Space (4 open ability slots).\nDanielle's barges are hauling the twelfth stone back to Greenstone; twin stone remains in Pocket Space under her order.\nHunter's Road IV: 5/75 iron-rank kills.",
   "about": "Nate Maray's campaign sheet. Edit this file after each scene and set rev to a new string. Equip, loadouts, and pinned tabs stay on the phone. See DATA_SCHEMA.md.",
   "coins": "1 silver · 9396 iron · 330 lesser",
   "racial": [
@@ -5463,7 +5463,7 @@
     }
   ],
   "identity": {
-    "asOf": "Late afternoon, day 154 in this world, in Boko with Emir Bahadir.",
+    "asOf": "Evening, day 154 in this world, Emir's cloud palace (Greenstone coast)",
     "name": "Nate Maray",
     "rank": "Iron rank",
     "slots": [
@@ -5491,7 +5491,7 @@
     "kicker": "AETHER SYSTEM · OUTWORLDER",
     "essenceLine": "4 of 4 essences"
   },
-  "location": "In the shaded skimmer cabin at the Boko skimmer yard, drinking citrus juice as Emir returns with Jason, Rufus, and Gary, late afternoon day 154.",
+  "location": "At the sunset dining terrace of Emir Bahadir's cloud palace overlooking the Greenstone coast with Emir, Constance, Jason, Gary, and Rufus, sunset day 154.",
   "missions": [
     {
       "kind": "SYSTEM",
@@ -6176,8 +6176,8 @@
   ],
   "worldTime": {
     "day": 154,
-    "time": "Late afternoon",
-    "detail": "Skimmer yard, Boko",
+    "time": "Evening",
+    "detail": "Sunset terrace, Emir's cloud palace",
     "dayLabel": "154 days in this world"
   },
   "abilityMeta": {
