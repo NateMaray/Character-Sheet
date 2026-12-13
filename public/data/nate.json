@@ -4113,7 +4113,7 @@
       }
     ]
   },
-  "rev": "2026-11-23-aether-1396",
+  "rev": "2026-11-23-aether-1400",
   "gear": {
     "doll": [
       [
@@ -5152,7 +5152,7 @@
       }
     ]
   },
-  "next": "Humphrey's iron-rank team (Humphrey, Jason, Clive, Sophie, Neil, Nate): mirage-chamber drills at the Geller estate this morning (day 157), then contracts in the delta.\nFarrah's wake: Nate promised Gary food and drinks to honour her back in Greenstone.\nAwakening Stone of Persistence and Awakening Stone of the Pursuit in the guest-suite chest (4 open ability slots).\nHunter's Road IV: 5/75 iron-rank kills.",
+  "next": "Humphrey’s team (Humphrey, Jason, Clive, Sophie, Neil, Nate): drop Belinda at Emir’s cloud palace for her essences, then pull their first iron-rank delta contract at the Adventure Society this afternoon (day 157).\nFarrah’s wake: Nate promised Gary food and drinks to honour her back in Greenstone.\nAwakening Stone of Persistence and Awakening Stone of the Pursuit in the guest-suite chest (4 open ability slots, holding until Emir’s next venture).\nHunter’s Road IV: 5/75 iron-rank kills.",
   "about": "Nate Maray's campaign sheet. Edit this file after each scene and set rev to a new string. Equip, loadouts, and pinned tabs stay on the phone. See DATA_SCHEMA.md.",
   "coins": "1 silver · 10674 iron · 330 lesser",
   "racial": [
@@ -5238,21 +5238,21 @@
   "vitals": [
     {
       "pct": 100,
-      "note": "Full health; 3v3 mirage-chamber simulation ended and reset (real body untouched on the projection platform).",
+      "note": "Full health; morning mirage-chamber session finished.",
       "tone": "health",
       "label": "HEALTH",
       "value": "100%"
     },
     {
       "pct": 100,
-      "note": "Full mana; simulation ended and reset.",
+      "note": "Full mana.",
       "tone": "mana",
       "label": "MANA",
       "value": "100%"
     },
     {
       "pct": 100,
-      "note": "Full stamina; simulation ended and reset. Momentum 0.",
+      "note": "Full stamina. Momentum 0.",
       "tone": "stamina",
       "label": "STAMINA",
       "value": "100%"
@@ -5327,7 +5327,7 @@
     }
   ],
   "identity": {
-    "asOf": "Morning, day 157 in this world, Geller family estate, outside Greenstone",
+    "asOf": "Afternoon, day 157 in this world, road to Greenstone",
     "name": "Nate Maray",
     "rank": "Iron rank",
     "slots": [
@@ -5355,7 +5355,7 @@
     "kicker": "AETHER SYSTEM · OUTWORLDER",
     "essenceLine": "4 of 4 essences"
   },
-  "location": "Projected inside the Geller estate mirage chamber on the sunlit chamber floor after winning the 3v3 spar (Nate, Jason, Sophie over Humphrey, Clive, Neil; Rick and Belinda at the controls), morning day 157.",
+  "location": "Riding in the Geller carriage with Humphrey, Jason, Sophie, Belinda, Clive, and Neil along the road back toward Greenstone’s northern gates, afternoon day 157.",
   "missions": [
     {
       "kind": "SYSTEM",
@@ -6040,8 +6040,8 @@
   ],
   "worldTime": {
     "day": 157,
-    "time": "Morning",
-    "detail": "Mirage chamber (projected), Geller family estate",
+    "time": "Afternoon",
+    "detail": "Geller carriage on the road to Greenstone",
     "dayLabel": "157 days in this world"
   },
   "abilityMeta": {
