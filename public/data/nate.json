@@ -4113,7 +4113,7 @@
       }
     ]
   },
-  "rev": "2026-11-23-aether-1400",
+  "rev": "2026-11-23-aether-1401",
   "gear": {
     "doll": [
       [
@@ -5152,7 +5152,7 @@
       }
     ]
   },
-  "next": "Humphrey’s team (Humphrey, Jason, Clive, Sophie, Neil, Nate): drop Belinda at Emir’s cloud palace for her essences, then pull their first iron-rank delta contract at the Adventure Society this afternoon (day 157).\nFarrah’s wake: Nate promised Gary food and drinks to honour her back in Greenstone.\nAwakening Stone of Persistence and Awakening Stone of the Pursuit in the guest-suite chest (4 open ability slots, holding until Emir’s next venture).\nHunter’s Road IV: 5/75 iron-rank kills.",
+  "next": "Humphrey’s team (Humphrey, Jason, Clive, Sophie, Neil, Nate): drop Belinda at Emir’s cloud palace, then pull their first iron-rank delta contract at the Adventure Society this afternoon (day 157).\nFarrah’s wake: Nate promised Gary food and drinks to honour her back in Greenstone.\nAwakening Stone of Persistence and Awakening Stone of the Pursuit in the guest-suite chest (4 open ability slots, holding until Emir’s next venture).\nHunter’s Road IV: 5/75 iron-rank kills.",
   "about": "Nate Maray's campaign sheet. Edit this file after each scene and set rev to a new string. Equip, loadouts, and pinned tabs stay on the phone. See DATA_SCHEMA.md.",
   "coins": "1 silver · 10674 iron · 330 lesser",
   "racial": [
