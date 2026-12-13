@@ -4113,7 +4113,7 @@
       }
     ]
   },
-  "rev": "2026-11-23-aether-1401",
+  "rev": "2026-11-23-aether-1405",
   "gear": {
     "doll": [
       [
@@ -5152,7 +5152,7 @@
       }
     ]
   },
-  "next": "Humphrey’s team (Humphrey, Jason, Clive, Sophie, Neil, Nate): drop Belinda at Emir’s cloud palace, then pull their first iron-rank delta contract at the Adventure Society this afternoon (day 157).\nFarrah’s wake: Nate promised Gary food and drinks to honour her back in Greenstone.\nAwakening Stone of Persistence and Awakening Stone of the Pursuit in the guest-suite chest (4 open ability slots, holding until Emir’s next venture).\nHunter’s Road IV: 5/75 iron-rank kills.",
+  "next": "Humphrey’s team (Humphrey, Jason, Clive, Sophie, Neil, Nate): pull their first iron-rank delta contract at the Adventure Society this afternoon (day 157).\nFarrah’s wake: Nate promised Gary food and drinks to honour her back in Greenstone.\nAwakening Stone of Persistence and Awakening Stone of the Pursuit in the guest-suite chest (4 open ability slots, holding until Emir’s next venture).\nHunter’s Road IV: 5/75 iron-rank kills.",
   "about": "Nate Maray's campaign sheet. Edit this file after each scene and set rev to a new string. Equip, loadouts, and pinned tabs stay on the phone. See DATA_SCHEMA.md.",
   "coins": "1 silver · 10674 iron · 330 lesser",
   "racial": [
@@ -5327,7 +5327,7 @@
     }
   ],
   "identity": {
-    "asOf": "Afternoon, day 157 in this world, road to Greenstone",
+    "asOf": "Afternoon, day 157 in this world, outside the Greenstone Adventure Society",
     "name": "Nate Maray",
     "rank": "Iron rank",
     "slots": [
@@ -5355,7 +5355,7 @@
     "kicker": "AETHER SYSTEM · OUTWORLDER",
     "essenceLine": "4 of 4 essences"
   },
-  "location": "Riding in the Geller carriage with Humphrey, Jason, Sophie, Belinda, Clive, and Neil along the road back toward Greenstone’s northern gates, afternoon day 157.",
+  "location": "Just outside the Adventure Society building in Greenstone with Humphrey, Jason, Sophie, Clive, and Neil, about to check the delta contract board, afternoon day 157.",
   "missions": [
     {
       "kind": "SYSTEM",
@@ -6041,7 +6041,7 @@
   "worldTime": {
     "day": 157,
     "time": "Afternoon",
-    "detail": "Geller carriage on the road to Greenstone",
+    "detail": "Outside the Adventure Society, Greenstone",
     "dayLabel": "157 days in this world"
   },
   "abilityMeta": {
