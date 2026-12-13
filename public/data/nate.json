@@ -4113,7 +4113,7 @@
       }
     ]
   },
-  "rev": "2026-11-23-aether-1393",
+  "rev": "2026-11-23-aether-1396",
   "gear": {
     "doll": [
       [
@@ -5238,21 +5238,21 @@
   "vitals": [
     {
       "pct": 100,
-      "note": "Fully recovered after sleeping through to the next shift; the bruised shoulder has healed.",
+      "note": "Full health; 3v3 mirage-chamber simulation ended and reset (real body untouched on the projection platform).",
       "tone": "health",
       "label": "HEALTH",
       "value": "100%"
     },
     {
       "pct": 100,
-      "note": "Fully recovered.",
+      "note": "Full mana; simulation ended and reset.",
       "tone": "mana",
       "label": "MANA",
       "value": "100%"
     },
     {
       "pct": 100,
-      "note": "Fully recovered while resting in the shaded cabin aboard Emir's skimmer. Momentum 0.",
+      "note": "Full stamina; simulation ended and reset. Momentum 0.",
       "tone": "stamina",
       "label": "STAMINA",
       "value": "100%"
@@ -5355,7 +5355,7 @@
     "kicker": "AETHER SYSTEM · OUTWORLDER",
     "essenceLine": "4 of 4 essences"
   },
-  "location": "Projected inside the Geller estate mirage chamber running a simulated river-delta team drill with Humphrey, Jason, Sophie, Clive, and Neil (Rick and Belinda at the controls), morning day 157.",
+  "location": "Projected inside the Geller estate mirage chamber on the sunlit chamber floor after winning the 3v3 spar (Nate, Jason, Sophie over Humphrey, Clive, Neil; Rick and Belinda at the controls), morning day 157.",
   "missions": [
     {
       "kind": "SYSTEM",
