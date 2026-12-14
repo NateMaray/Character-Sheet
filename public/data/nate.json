@@ -4113,7 +4113,7 @@
       }
     ]
   },
-  "rev": "2026-11-23-aether-1409",
+  "rev": "2026-11-23-aether-1428",
   "gear": {
     "doll": [
       [
@@ -4171,7 +4171,7 @@
         "slot": ""
       },
       {
-        "qty": 15,
+        "qty": "17",
         "name": "Stamina potion (everyday, iron rank)",
         "note": "From Jory Tillman, 4 iron each. Space them out; no mana potion while coin magic is still in you. +2 Word from the East Stream optional (afternoon day 152). +2 Behind the Treeline reward (early afternoon day 153). +1 Word to Danielle reward (morning day 154).",
         "slot": ""
@@ -4213,10 +4213,15 @@
         "slot": ""
       },
       {
-        "qty": 36,
+        "qty": "37",
         "name": "Water Quintessence",
         "note": "Iron rank, common. Crafting material; also recharges the Desert-Walker's Cooling Band. 1 Odile's (day 94), 1 Cooling Band (day 105), 4 looted on day 106 (Bull Marsh Snatcher, 2 Whip-Fin Eels, Alpha Mangrove Snatcher), 1 from Mud and Teeth bonus (day 106). +1 from Under the Overhangs reward (mid-morning day 108). +1 from Something in the Reeds reward (mid-afternoon day 109). +1 looted from the thorny-tongue frog (mid-afternoon day 109). +1 Drum in the Tall Grass bonus (day 109). +2 Bigger Fish reward (mid-afternoon day 109). +2 looted from the huge thorny-tongue frog (day 109). +1 each looted from the Star-Marked low-iron and high-iron thorny-tongue frogs, north channel (afternoon day 109). +2 Up the Cut reward (sunset day 109). +1 What the Marsh Kept reward (early afternoon day 114). +1 Sixteen Signatures reward (day 143). +1 Call the Gap optional (late morning day 148). +1 Hold the Well main, +1 Hold the Well hidden (early morning day 149). +1 Bottom of the Cup main (early morning day 149). +1 Clear the Shallows optional (early morning day 149). +1 The Empty Tower optional (late afternoon day 149). +1 Follow the Line main (dusk day 151). +1 Running Water main (night day 151). Left in the Geller chest, river camp supply tent (ledger: Nate Maray, Kessler's team), early afternoon day 152; returned when the team leaves the astral space.",
         "slot": ""
+      },
+      {
+        "qty": "2",
+        "name": "Earth Quintessence",
+        "note": "Turned Earth bonus reward, late afternoon day 157."
       },
       {
         "qty": 2,
@@ -4235,6 +4240,31 @@
         "name": "Pale drinker hooked leg tips",
         "note": "Hooked, chalk-white leg tips, iron rank. Looted at Mallow's Cup, past midnight day 148. Left in the Geller chest, river camp supply tent (ledger: Nate Maray, Kessler's team), early afternoon day 152; returned when the team leaves the astral space.",
         "slot": ""
+      },
+      {
+        "qty": "4",
+        "name": "Iron-rank monster cores",
+        "note": "Looted from Nate’s four tusk-boar kills (three plus the pack leader), Turned Earth farmstead orchard, late afternoon day 157."
+      },
+      {
+        "qty": "8",
+        "name": "Tusk-boar tusks",
+        "note": "Looted from Nate’s four tusk-boar kills (three plus the pack leader), Turned Earth farmstead orchard, late afternoon day 157."
+      },
+      {
+        "qty": "2",
+        "name": "Tusk-boar hides",
+        "note": "Looted from Nate’s four tusk-boar kills (three plus the pack leader), Turned Earth farmstead orchard, late afternoon day 157."
+      },
+      {
+        "qty": "5",
+        "name": "Tusk-boar haunches",
+        "note": "Looted from Nate’s four tusk-boar kills (three plus the pack leader), Turned Earth farmstead orchard, late afternoon day 157."
+      },
+      {
+        "qty": "1",
+        "name": "Tusk-boar bristle bundle",
+        "note": "Looted from Nate’s four tusk-boar kills (three plus the pack leader), Turned Earth farmstead orchard, late afternoon day 157."
       },
       {
         "qty": "",
@@ -5152,9 +5182,9 @@
       }
     ]
   },
-  "next": "Turned Earth: clear the tusk-boar pack at the farmstead half a day east of Greenstone with Humphrey’s team (contract taken day 157).\nFarrah’s wake: Nate promised Gary food and drinks to honour her back in Greenstone.\nAwakening Stone of Persistence and Awakening Stone of the Pursuit in the guest-suite chest (4 open ability slots, holding until Emir’s next venture).\nHunter’s Road IV: 5/75 iron-rank kills.",
+  "next": "Turned Earth complete; Nate’s four tusk-boars looted.\nFarrah’s wake: Nate promised Gary food and drinks to honour her back in Greenstone.\nAwakening Stone of Persistence and Awakening Stone of the Pursuit in the guest-suite chest (4 open ability slots, holding until Emir’s next venture).\nHunter’s Road IV: 9/75 iron-rank kills.",
   "about": "Nate Maray's campaign sheet. Edit this file after each scene and set rev to a new string. Equip, loadouts, and pinned tabs stay on the phone. See DATA_SCHEMA.md.",
-  "coins": "1 silver · 10674 iron · 330 lesser",
+  "coins": "1 silver · 10824 iron · 330 lesser",
   "racial": [
     {
       "name": "Relentless Momentum",
@@ -5239,24 +5269,24 @@
   "vitals": [
     {
       "pct": 100,
-      "note": "Full health; morning mirage-chamber session finished.",
+      "note": "Unhurt after the tusk-boar fight in the farmstead orchard.",
       "tone": "health",
       "label": "HEALTH",
       "value": "100%"
     },
     {
-      "pct": 100,
-      "note": "Full mana.",
+      "pct": 97,
+      "note": "Second Wind refilled it after the Comet Strike; Overcharge ended (on 30 s cooldown).",
       "tone": "mana",
       "label": "MANA",
-      "value": "100%"
+      "value": "97%"
     },
     {
-      "pct": 100,
-      "note": "Full stamina. Momentum 0.",
+      "pct": 98,
+      "note": "Momentum 0 after Comet Strike; Overcharge ended.",
       "tone": "stamina",
       "label": "STAMINA",
-      "value": "100%"
+      "value": "98%"
     }
   ],
   "profile": [
@@ -5328,7 +5358,7 @@
     }
   ],
   "identity": {
-    "asOf": "Mid-afternoon, day 157 in this world, east road out of Greenstone",
+    "asOf": "Late afternoon, day 157 in this world, tusk-boar farmstead orchard",
     "name": "Nate Maray",
     "rank": "Iron rank",
     "slots": [
@@ -5356,13 +5386,13 @@
     "kicker": "AETHER SYSTEM · OUTWORLDER",
     "essenceLine": "4 of 4 essences"
   },
-  "location": "Riding a Society heidel with Humphrey, Jason, Sophie, Clive, and Neil on the east road, about an hour past Greenstone’s east gate, bound for the tusk-boar farmstead, mid-afternoon day 157.",
+  "location": "Standing over the dead tusk-boar pack leader in the wrecked farmstead orchard with Humphrey’s team, all six boars down; late afternoon day 157.",
   "missions": [
     {
       "kind": "SYSTEM",
       "name": "Turned Earth",
-      "detail": "Landed afternoon day 157 at the Greenstone Adventure Society when Humphrey took the delta contract on an iron-rank tusk-boar pack wrecking a farmstead half a day east (team: Humphrey, Jason, Sophie, Clive, Neil, Nate). Main: clear the tusk-boar pack 0/1. Optional: no one at the farmstead is hurt 0/1. Bonus: the farmhouse and barn stay standing 0/1. Hidden (not shown): find what drove the pack onto the farm 0/1. Rewards: main 90 iron, 1 Water Quintessence; optional 30 iron, 2 stamina potions (everyday, iron rank); bonus 1 Earth Quintessence; hidden a self-cleaning iron-rank bedroll. Plus unlisted spirit coins. Boar kills also count toward Hunter’s Road IV.",
-      "status": "ACTIVE"
+      "detail": "Landed afternoon day 157 at the Greenstone Adventure Society when Humphrey took the delta contract on an iron-rank tusk-boar pack wrecking a farmstead half a day east (team: Humphrey, Jason, Sophie, Clive, Neil, Nate). Main: clear the tusk-boar pack 1/1 (six boars: Nate 4 including the six-foot leader, Jason 1, Humphrey/Sophie/Clive 1). Optional: no one at the farmstead is hurt 1/1 (farmer stayed on the barn roof). Bonus: the farmhouse and barn stay standing 1/1. Hidden objective still open while Nate is at the farmstead. MISSION COMPLETE late afternoon day 157. Paid: 90 iron + 30 iron + 30 iron unlisted, 1 Water Quintessence, 2 stamina potions (everyday, iron rank), 1 Earth Quintessence.",
+      "status": "COMPLETE"
     },
     {
       "kind": "SYSTEM",
@@ -5397,7 +5427,7 @@
     {
       "kind": "SYSTEM",
       "name": "Hunter's Road IV",
-      "detail": "Landed late morning day 152 at the leaning tree on the stream below Danielle's camp. Objective: slay one-star monsters 5/75 (5: iron-rank 18 ft eel-like swimmer wearing a wire band, thrown Comet Strike and Gatling Hammer from the cliff top, then Arc Step through it and an Invictus smash to the head, cove shallows on the second eastern island, morning day 154; 4: iron-rank shell-back on the second eastern island's shore east of the black rock spur, thrown Comet Strike and Gatling Hammer cracked its shell, finished bleeding out from Kessler's neck cut, morning day 154; 3: iron-rank sea snake in the channel between the first and second eastern islands, Constellation, Thunderhead and a thrown Comet Strike, then Arc Step and a downward Invictus throw, morning day 154; 2: auraless grey stream creature at the dead-tree pool, Arc Step plus Comet Strike to the skull, then Starfall Feast and a downward Invictus swing, beside Harl, dawn day 153; 1: auraless grey eyeless stream creature, rowboat-long, thrown Comet Strike then three thrown Invictus hits, shallows below Danielle's river camp, early afternoon day 152). Rewards on completion: 750 iron spirit coins, 2 Lightning Quintessence, 1 Wind Quintessence, 1 Awakening Stone, and an iron-rank equipment item.",
+      "detail": "Landed late morning day 152 at the leaning tree on the stream below Danielle's camp. Objective: slay one-star monsters 9/75 (9: iron-rank tusk-boar pack leader, six feet at the shoulder, farmstead orchard, day 157, Star Mark, Arc Step through it, six Invictus hits while circling, then Overcharge and a thrown Comet Strike on 29 Momentum; 8: third iron-rank tusk-boar in the farmstead orchard, day 157, Star Mark and five Invictus throws while slow-falling under Stormveil; 7: second iron-rank tusk-boar in the farmstead orchard, day 157, Constellation motes and Invictus throws, then a Stormveil flip and an Invictus skull-crush from above; 6: iron-rank tusk-boar in the farmstead orchard, day 157, Star Mark, two Arc Steps and five thrown Invictus hits; 5: iron-rank 18 ft eel-like swimmer wearing a wire band, thrown Comet Strike and Gatling Hammer from the cliff top, then Arc Step through it and an Invictus smash to the head, cove shallows on the second eastern island, morning day 154; 4: iron-rank shell-back on the second eastern island's shore east of the black rock spur, thrown Comet Strike and Gatling Hammer cracked its shell, finished bleeding out from Kessler's neck cut, morning day 154; 3: iron-rank sea snake in the channel between the first and second eastern islands, Constellation, Thunderhead and a thrown Comet Strike, then Arc Step and a downward Invictus throw, morning day 154; 2: auraless grey stream creature at the dead-tree pool, Arc Step plus Comet Strike to the skull, then Starfall Feast and a downward Invictus swing, beside Harl, dawn day 153; 1: auraless grey eyeless stream creature, rowboat-long, thrown Comet Strike then three thrown Invictus hits, shallows below Danielle's river camp, early afternoon day 152). Rewards on completion: 750 iron spirit coins, 2 Lightning Quintessence, 1 Wind Quintessence, 1 Awakening Stone, and an iron-rank equipment item.",
       "status": "ACTIVE"
     },
     {
@@ -6047,7 +6077,7 @@
   ],
   "worldTime": {
     "day": 157,
-    "time": "Mid-afternoon",
+    "time": "Late afternoon",
     "detail": "East road out of Greenstone, about an hour past the east gate",
     "dayLabel": "157 days in this world"
   },
