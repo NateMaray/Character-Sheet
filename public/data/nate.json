@@ -4113,7 +4113,7 @@
       }
     ]
   },
-  "rev": "2026-11-23-aether-1405",
+  "rev": "2026-11-23-aether-1409",
   "gear": {
     "doll": [
       [
@@ -5152,7 +5152,7 @@
       }
     ]
   },
-  "next": "Humphrey’s team (Humphrey, Jason, Clive, Sophie, Neil, Nate): pull their first iron-rank delta contract at the Adventure Society this afternoon (day 157).\nFarrah’s wake: Nate promised Gary food and drinks to honour her back in Greenstone.\nAwakening Stone of Persistence and Awakening Stone of the Pursuit in the guest-suite chest (4 open ability slots, holding until Emir’s next venture).\nHunter’s Road IV: 5/75 iron-rank kills.",
+  "next": "Turned Earth: clear the tusk-boar pack at the farmstead half a day east of Greenstone with Humphrey’s team (contract taken day 157).\nFarrah’s wake: Nate promised Gary food and drinks to honour her back in Greenstone.\nAwakening Stone of Persistence and Awakening Stone of the Pursuit in the guest-suite chest (4 open ability slots, holding until Emir’s next venture).\nHunter’s Road IV: 5/75 iron-rank kills.",
   "about": "Nate Maray's campaign sheet. Edit this file after each scene and set rev to a new string. Equip, loadouts, and pinned tabs stay on the phone. See DATA_SCHEMA.md.",
   "coins": "1 silver · 10674 iron · 330 lesser",
   "racial": [
@@ -5225,6 +5225,7 @@
       }
     ],
     "missionNames": [
+      "Turned Earth",
       "Hunter's Road IV",
       "Follow the Stream",
       "Lighthouse",
@@ -5327,7 +5328,7 @@
     }
   ],
   "identity": {
-    "asOf": "Afternoon, day 157 in this world, outside the Greenstone Adventure Society",
+    "asOf": "Mid-afternoon, day 157 in this world, east road out of Greenstone",
     "name": "Nate Maray",
     "rank": "Iron rank",
     "slots": [
@@ -5355,8 +5356,14 @@
     "kicker": "AETHER SYSTEM · OUTWORLDER",
     "essenceLine": "4 of 4 essences"
   },
-  "location": "Just outside the Adventure Society building in Greenstone with Humphrey, Jason, Sophie, Clive, and Neil, about to check the delta contract board, afternoon day 157.",
+  "location": "Riding a Society heidel with Humphrey, Jason, Sophie, Clive, and Neil on the east road, about an hour past Greenstone’s east gate, bound for the tusk-boar farmstead, mid-afternoon day 157.",
   "missions": [
+    {
+      "kind": "SYSTEM",
+      "name": "Turned Earth",
+      "detail": "Landed afternoon day 157 at the Greenstone Adventure Society when Humphrey took the delta contract on an iron-rank tusk-boar pack wrecking a farmstead half a day east (team: Humphrey, Jason, Sophie, Clive, Neil, Nate). Main: clear the tusk-boar pack 0/1. Optional: no one at the farmstead is hurt 0/1. Bonus: the farmhouse and barn stay standing 0/1. Hidden (not shown): find what drove the pack onto the farm 0/1. Rewards: main 90 iron, 1 Water Quintessence; optional 30 iron, 2 stamina potions (everyday, iron rank); bonus 1 Earth Quintessence; hidden a self-cleaning iron-rank bedroll. Plus unlisted spirit coins. Boar kills also count toward Hunter’s Road IV.",
+      "status": "ACTIVE"
+    },
     {
       "kind": "SYSTEM",
       "name": "Hold the River Camp",
@@ -6040,8 +6047,8 @@
   ],
   "worldTime": {
     "day": 157,
-    "time": "Afternoon",
-    "detail": "Outside the Adventure Society, Greenstone",
+    "time": "Mid-afternoon",
+    "detail": "East road out of Greenstone, about an hour past the east gate",
     "dayLabel": "157 days in this world"
   },
   "abilityMeta": {
