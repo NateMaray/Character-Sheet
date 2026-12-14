@@ -4113,7 +4113,7 @@
       }
     ]
   },
-  "rev": "2026-11-23-aether-1440",
+  "rev": "2026-11-23-aether-1448",
   "gear": {
     "doll": [
       [
@@ -5182,7 +5182,7 @@
       }
     ]
   },
-  "next": "Turned Earth complete; Nate’s four tusk-boars looted.\nFarrah’s wake: Nate promised Gary food and drinks to honour her back in Greenstone.\nAwakening Stone of Persistence and Awakening Stone of the Pursuit in the guest-suite chest (4 open ability slots, holding until Emir’s next venture).\nHunter’s Road IV: 10/75 iron-rank kills.\nOn first watch with Humphrey at the orchard fence; Jason awake in the hayloft",
+  "next": "Turned Earth complete; Nate’s four tusk-boars looted.\nFarrah’s wake: Nate promised Gary food and drinks to honour her back in Greenstone.\nAwakening Stone of Persistence and Awakening Stone of the Pursuit in the guest-suite chest (4 open ability slots, holding until Emir’s next venture).\nHunter’s Road IV: 10/75 iron-rank kills.\nMorning at the Tolley farm: breakfast, show Bram the fence gap, ride at first light.",
   "about": "Nate Maray's campaign sheet. Edit this file after each scene and set rev to a new string. Equip, loadouts, and pinned tabs stay on the phone. See DATA_SCHEMA.md.",
   "coins": "1 silver · 10861 iron · 330 lesser",
   "racial": [
@@ -5275,18 +5275,18 @@
       "value": "100%"
     },
     {
-      "pct": 78,
-      "note": "Stormveil conjured, Shed for the sprint at the runt tusk-boar, then dismissed (-10%), after Constellation and Star Mark earlier.",
+      "pct": 100,
+      "note": "Full after a night of sleep.",
       "tone": "mana",
       "label": "MANA",
-      "value": "78%"
+      "value": "100%"
     },
     {
-      "pct": 98,
-      "note": "Momentum 0; short Shed sprint across the orchard.",
+      "pct": 100,
+      "note": "Momentum 0; rested after sleep.",
       "tone": "stamina",
       "label": "STAMINA",
-      "value": "98%"
+      "value": "100%"
     }
   ],
   "profile": [
@@ -5358,7 +5358,7 @@
     }
   ],
   "identity": {
-    "asOf": "Night, day 157 in this world, Tolley farmstead",
+    "asOf": "Dawn, day 158 in this world, Tolley farmstead",
     "name": "Nate Maray",
     "rank": "Iron rank",
     "slots": [
@@ -5386,7 +5386,7 @@
     "kicker": "AETHER SYSTEM · OUTWORLDER",
     "essenceLine": "4 of 4 essences"
   },
-  "location": "Back at the Tolley orchard fence with Humphrey after killing and looting the runt tusk-boar, Jason calling from the hayloft; night day 157.",
+  "location": "Waking in the Tolley barn hayloft at dawn, Pip on the ladder demanding the story of last night; day 158.",
   "missions": [
     {
       "kind": "SYSTEM",
@@ -6076,10 +6076,10 @@
     }
   ],
   "worldTime": {
-    "day": 157,
-    "time": "Night",
-    "detail": "East road out of Greenstone, about an hour past the east gate",
-    "dayLabel": "157 days in this world"
+    "day": 158,
+    "time": "Dawn",
+    "detail": "Tolley farmstead east of Greenstone, barn hayloft",
+    "dayLabel": "158 days in this world"
   },
   "abilityMeta": {
     "slotsLabel": "LIGHTNING 4/5 · STAR 4/5 · WIND 4/5 · COMET 4/5 AWAKENED",
