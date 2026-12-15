@@ -4113,7 +4113,7 @@
       }
     ]
   },
-  "rev": "2026-11-23-aether-1448",
+  "rev": "2026-11-23-aether-1556",
   "gear": {
     "doll": [
       [
@@ -4269,13 +4269,37 @@
       {
         "qty": "",
         "name": "Spidersilk Climbing Rope",
-        "note": "Iron rank, 200 ft. Bonus reward, Bottom of the Cup, early morning day 149. Back in Pocket Space at dawn day 150. Left in the Geller chest, river camp supply tent (ledger: Nate Maray, Kessler's team), early afternoon day 152; returned when the team leaves the astral space.",
+        "note": "Iron rank, now 170 ft (Gary cut 30 ft off for the ball line at Mags’s cart, dusk day 158). Bonus reward, Bottom of the Cup, early morning day 149.",
         "slot": ""
       },
       {
         "qty": "",
         "name": "Invictus",
         "note": "Stored after the cove swimmer kill, morning day 154.",
+        "slot": ""
+      },
+      {
+        "qty": 1,
+        "name": "Blue ball on a line",
+        "note": "The blue marsh-hide bouncy ball (about 3 in, triple-treated, bounces about 15 ft) in a knotted diamond-mesh spidersilk cage Gary tied, on a 30 ft spidersilk line with a whipped end and a hand loop. Mags’s cart, dusk day 158.",
+        "slot": ""
+      },
+      {
+        "qty": 1,
+        "name": "Yellow swamp-toad-hide ball",
+        "note": "About 1 1/2 inches; bounces about knee-high. Mags’s freebie, meant for Sophie. Dusk day 158.",
+        "slot": ""
+      },
+      {
+        "qty": 1,
+        "name": "Drawstring bag (undyed cloth)",
+        "note": "Plain cloth bag Mags threw in with the balls, dusk day 158.",
+        "slot": ""
+      },
+      {
+        "qty": 1,
+        "name": "City fine receipt",
+        "note": "Paper receipt from a Greenstone watchman: “Nate Maray. Twenty iron, paid in full, one plane tree, second bridge.” Dusk day 158.",
         "slot": ""
       }
     ],
@@ -5182,9 +5206,9 @@
       }
     ]
   },
-  "next": "Turned Earth complete; Nate’s four tusk-boars looted.\nFarrah’s wake: Nate promised Gary food and drinks to honour her back in Greenstone.\nAwakening Stone of Persistence and Awakening Stone of the Pursuit in the guest-suite chest (4 open ability slots, holding until Emir’s next venture).\nHunter’s Road IV: 10/75 iron-rank kills.\nMorning at the Tolley farm: breakfast, show Bram the fence gap, ride at first light.",
+  "next": "Turned Earth complete; Nate’s four tusk-boars looted.\nFarrah’s wake: Nate promised Gary food and drinks to honour her back in Greenstone.\nAwakening Stone of Persistence and Awakening Stone of the Pursuit in the guest-suite chest (4 open ability slots, holding until Emir’s next venture).\nHunter’s Road IV: 10/75 iron-rank kills.\nTomorrow in Greenstone: run Clive’s marked speed course (Humphrey wants it too).",
   "about": "Nate Maray's campaign sheet. Edit this file after each scene and set rev to a new string. Equip, loadouts, and pinned tabs stay on the phone. See DATA_SCHEMA.md.",
-  "coins": "1 silver · 10861 iron · 330 lesser",
+  "coins": "1 silver · 10671 iron · 330 lesser",
   "racial": [
     {
       "name": "Relentless Momentum",
@@ -5269,24 +5293,24 @@
   "vitals": [
     {
       "pct": 100,
-      "note": "Unhurt; supper at the Tolley table.",
+      "note": "Unhurt.",
       "tone": "health",
       "label": "HEALTH",
       "value": "100%"
     },
     {
-      "pct": 100,
-      "note": "Full after a night of sleep.",
+      "pct": 70,
+      "note": "Recovering over second breakfast at Sailor’s Watch.",
       "tone": "mana",
       "label": "MANA",
-      "value": "100%"
+      "value": "70%"
     },
     {
-      "pct": 100,
-      "note": "Momentum 0; rested after sleep.",
+      "pct": 94,
+      "note": "Momentum faded to 0 while he stood talking; Overcharge cooldown done; Stormveil rewoven.",
       "tone": "stamina",
       "label": "STAMINA",
-      "value": "100%"
+      "value": "94%"
     }
   ],
   "profile": [
@@ -5300,7 +5324,7 @@
     },
     {
       "label": "Job on Earth",
-      "value": "Behavior therapist"
+      "value": "Behavior analyst working with kids (earlier, a kitchen cook)"
     },
     {
       "label": "Build",
@@ -5358,7 +5382,7 @@
     }
   ],
   "identity": {
-    "asOf": "Dawn, day 158 in this world, Tolley farmstead",
+    "asOf": "Mid-morning, day 159 in this world, leaving Sailor’s Watch with Clive",
     "name": "Nate Maray",
     "rank": "Iron rank",
     "slots": [
@@ -5386,7 +5410,7 @@
     "kicker": "AETHER SYSTEM · OUTWORLDER",
     "essenceLine": "4 of 4 essences"
   },
-  "location": "Waking in the Tolley barn hayloft at dawn, Pip on the ladder demanding the story of last night; day 158.",
+  "location": "Leaving Sailor’s Watch with Clive, notes in hand, to train Overcharge off a solid object; day 159.",
   "missions": [
     {
       "kind": "SYSTEM",
@@ -5902,7 +5926,7 @@
       },
       "detail": "Dissolve into lightning and reappear at a point in line of sight up to about 60 ft away. Enemies in the path take lightning damage and gain [Static Charge]. Each use grants an instance of [Momentum]. Cannot carry passengers. Cost: Low mana [4%]. Cooldown: None.",
       "essence": "Lightning",
-      "progress": 12
+      "progress": 17
     },
     {
       "tag": "Star · Special ability (star, mark, tracking)",
@@ -5913,7 +5937,7 @@
       },
       "detail": "Mark a creature or object you can see with [Starlit]. You always sense its direction and distance through obstacles, out to about 3,300 ft. One mark at a time. Weapons you throw at it curve toward it, and each thrown hit inflicts [Starweight]. Cost: Very low mana [2%]. Cooldown: None.",
       "essence": "Star",
-      "progress": 41
+      "progress": 45
     },
     {
       "tag": "Wind · Special attack (wind, area)",
@@ -5970,7 +5994,7 @@
       },
       "detail": "Conjure a scarf of storm cloud threaded with lightning. Worn, it deflects projectiles and blunts blows, more for each [Momentum] you hold, lets you fall slowly and glide down safely, and lets you run across water as long as you keep your speed. Shed it and the lightning crawls over your body, sharply raising your speed until it reweaves. Cost: Low mana [5%] to conjure, then very low mana [1%] per minute; Shed costs low mana [2%] per second. Cooldown: None; 10 seconds to reweave after a Shed.",
       "essence": "Wind",
-      "progress": 48
+      "progress": 54
     },
     {
       "tag": "Comet · Aura (omen)",
@@ -6072,14 +6096,14 @@
       },
       "detail": "Channel lightning through your body for as long as you sustain it: sharply faster movement, reflexes and attacks, and extra lightning damage on your strikes. Cost: Low mana [5%] to start, then low mana [3%] and very low stamina [2%] every 10 seconds. Cooldown: 30 seconds after it ends.",
       "essence": "Lightning",
-      "progress": 19
+      "progress": 28
     }
   ],
   "worldTime": {
-    "day": 158,
-    "time": "Dawn",
-    "detail": "Tolley farmstead east of Greenstone, barn hayloft",
-    "dayLabel": "158 days in this world"
+    "day": 159,
+    "time": "Mid-morning",
+    "detail": "Leaving Sailor’s Watch, the Island, Greenstone",
+    "dayLabel": "159 days in this world"
   },
   "abilityMeta": {
     "slotsLabel": "LIGHTNING 4/5 · STAR 4/5 · WIND 4/5 · COMET 4/5 AWAKENED",
