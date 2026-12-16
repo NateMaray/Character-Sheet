@@ -4113,7 +4113,7 @@
       }
     ]
   },
-  "rev": "2026-11-23-aether-1716",
+  "rev": "2026-11-23-aether-1753",
   "gear": {
     "doll": [
       [
@@ -4159,7 +4159,7 @@
         "note": "From the cistern oilcloth packet. Same mark as the Waterworks bribers. Rufus: a membership token or a key."
       },
       {
-        "qty": 9,
+        "qty": 11,
         "name": "Healing potion (everyday, iron rank)",
         "note": "From Jory Tillman, 5 iron each. Space them out; no mana potion while coin magic is still in you. +1 from Cellar Dwellers reward, night day 92. 1 drunk at the Magic Society, evening day 114. +2 Abandon the Lead Barge bonus (late morning day 148). +2 Hold the Well bonus (early morning day 149). +1 The Empty Tower optional (late afternoon day 149). +2 What the Water Wants optional (dawn day 153). 1 given to Gary (crushed ribs) on the north line of the river camp, early afternoon day 153. 1 given to the wounded adventurer he saved from the puppets east of the north line, early afternoon day 153. 1 given to a wounded young man with a bolt in his thigh in the healers' tent, early afternoon day 153. 1 given to a bleeding team-one survivor in the Constellation pool on the north-east island beach, early afternoon day 153.",
         "slot": ""
@@ -4177,9 +4177,9 @@
         "slot": ""
       },
       {
-        "qty": 6,
+        "qty": 7,
         "name": "Cleansing potion (iron rank)",
-        "note": "Iron rank. 4 from Jory Tillman / stock; +1 free from Jory Tillman on morning day 107. +1 from Under the Overhangs optional reward (day 108).",
+        "note": "Iron rank. 4 from Jory Tillman / stock; +1 free from Jory Tillman on morning day 107. +1 from Under the Overhangs optional reward (day 108). +1 Dog Days optional (morning day 161).",
         "slot": ""
       },
       {
@@ -4219,7 +4219,7 @@
         "slot": ""
       },
       {
-        "qty": "3",
+        "qty": 4,
         "name": "Earth Quintessence",
         "note": "Turned Earth bonus reward, late afternoon day 157. +1 Neat Rows hidden reward, mid-afternoon day 159."
       },
@@ -4309,12 +4309,6 @@
         "slot": ""
       },
       {
-        "qty": "",
-        "name": "Invictus",
-        "note": "Recalled from the ditch sludge into Pocket Space after the bog shambler fight, east of the Tallis farm, morning day 160.",
-        "slot": ""
-      },
-      {
         "qty": "2",
         "name": "Wind Quintessence",
         "note": "Neat Rows main reward, mid-afternoon day 159. +1 No Tracks main reward, morning day 160.",
@@ -4323,7 +4317,7 @@
       {
         "qty": "",
         "name": "Blue ball on a line",
-        "note": "The blue marsh-hide bouncy ball (about 3 in, triple-treated, bounces about 15 ft) in a knotted diamond-mesh spidersilk cage Gary tied, on a 30 ft spidersilk line with a whipped end and a hand loop. Mags’s cart, dusk day 158. Back in Pocket Space after Jason’s ride, dusk day 159.",
+        "note": "The blue marsh-hide bouncy ball (about 3 in, triple-treated, bounces about 15 ft) in a knotted diamond-mesh spidersilk cage Gary tied, on a 30 ft spidersilk line with a whipped end and a hand loop. Mags’s cart, dusk day 158. Back in Pocket Space, near-farm barn, morning day 161.",
         "slot": ""
       },
       {
@@ -4336,6 +4330,36 @@
         "qty": "1",
         "name": "Water Quintessence (on hand)",
         "note": "Iron rank, common. No Tracks bonus reward, morning day 160. (The main 37-stack is still in the Geller chest.)",
+        "slot": ""
+      },
+      {
+        "qty": "",
+        "name": "Invictus",
+        "note": "Bonded iron-rank rare war hammer forged with Gary: Charged (extra lightning on hit) and Return (free; comes back after a hit or at about 100 ft). In hand after the Comet Strike through the near-farm barn loft, morning day 161.",
+        "slot": "Main hand"
+      },
+      {
+        "qty": 7,
+        "name": "Iron-rank monster cores (margoll)",
+        "note": "Looted from Nate’s five margoll kills, far farm past the northern delta, morning day 161.",
+        "slot": ""
+      },
+      {
+        "qty": "1",
+        "name": "Hunt Quintessence",
+        "note": "Looted from the scarred margoll pack leader, far farm past the northern delta, morning day 161.",
+        "slot": ""
+      },
+      {
+        "qty": 1,
+        "name": "Silkcord coil (60 feet)",
+        "note": "Dog Days bonus reward.",
+        "slot": ""
+      },
+      {
+        "qty": 10,
+        "name": "Iron-rank throwing spikes",
+        "note": "Plain balanced steel spikes, about 7 inches long. Dog Days hidden reward. Currently out in Nate’s hands.",
         "slot": ""
       }
     ],
@@ -5242,9 +5266,9 @@
       }
     ]
   },
-  "next": "Farrah’s wake: Nate promised Gary food and drinks to honour her back in Greenstone.\nAwakening Stone of Persistence and Awakening Stone of the Pursuit in the guest-suite chest (4 open ability slots, holding until Emir’s next venture).\nHunter’s Road IV: 17/75 iron-rank kills.\nUpstream: Emir joins the shard hunt after the contest; no going upstream before he says go.\nNeil deal met: Jason dropped the no-sitting oath for one princess-carry ride round the block; Neil now sources a self-refilling pebble pouch from the Magic Society, Nate pays.\nDog Days: margoll pack past the northern delta (0/6)",
+  "next": "Farrah’s wake: Nate promised Gary food and drinks to honour her back in Greenstone.\nAwakening Stone of Persistence and Awakening Stone of the Pursuit in the guest-suite chest (4 open ability slots, holding until Emir’s next venture).\nHunter’s Road IV: 24/75 iron-rank kills.\nUpstream: Emir joins the shard hunt after the contest; no going upstream before he says go.\nNeil deal: owes a self-refilling pouch from the Magic Society (pebbles or marbles, about 100 capacity), Nate pays; Neil going today once Corran is sorted.\nCorran (farm lad, about 16) rescued from the far barn; team taking him to the Society in Greenstone to find his da.",
   "about": "Nate Maray's campaign sheet. Edit this file after each scene and set rev to a new string. Equip, loadouts, and pinned tabs stay on the phone. See DATA_SCHEMA.md.",
-  "coins": "0 silver · 11082 iron · 330 lesser",
+  "coins": "0 silver · 11416 iron · 330 lesser",
   "racial": [
     {
       "name": "Relentless Momentum",
@@ -5336,15 +5360,15 @@
       "value": "100%"
     },
     {
-      "pct": 100,
-      "note": "Full after a night’s sleep.",
+      "pct": 86,
+      "note": "Constellation motes up. Overcharge (30 s) and Stormveil ended; Abyssal Star and High Wind on cooldown.",
       "tone": "mana",
       "label": "MANA",
-      "value": 100
+      "value": 86
     },
     {
       "pct": 100,
-      "note": "Full after rest and the meal; Momentum faded to 0; nothing active.",
+      "note": "Momentum 0.",
       "tone": "stamina",
       "label": "STAMINA",
       "value": "100%"
@@ -5389,7 +5413,7 @@
     },
     {
       "label": "Gary's hammer",
-      "value": "Returning lightning hammer once Nate is iron rank and brings coin plus materials"
+      "value": "Done: Invictus, forged with Gary (Charged and Return)"
     },
     {
       "label": "Martial art",
@@ -5419,7 +5443,7 @@
     }
   ],
   "identity": {
-    "asOf": "Early morning, day 161 in this world, in the courtyard of Emir’s palace",
+    "asOf": "Early afternoon, day 161 in this world, on the delta road back to Greenstone",
     "name": "Nate Maray",
     "rank": "Iron rank",
     "slots": [
@@ -5447,7 +5471,7 @@
     "kicker": "AETHER SYSTEM · OUTWORLDER",
     "essenceLine": "4 of 4 essences"
   },
-  "location": "In the courtyard of Emir’s palace with the team and six saddled heidels, about to ride north for the margoll contract; early morning, day 161.",
+  "location": "Riding a heidel down the delta road toward Greenstone with the team, Corran behind Humphrey, motes still up; early afternoon, day 161.",
   "missions": [
     {
       "kind": "SYSTEM",
@@ -5500,7 +5524,7 @@
     {
       "kind": "SYSTEM",
       "name": "Hunter's Road IV",
-      "detail": "Landed late morning day 152 at the leaning tree on the stream below Danielle's camp. Objective: slay one-star monsters 17/75 (17: iron-rank bog shambler, old drainage ditch east of the Tallis farm, morning day 160, eleven Arc Step and thrown Invictus passes in High Wind, Comet Strike blew its top half apart, then a thrown Invictus smashed its sinking core; 16: iron-rank flanard, wood-mill plantation forest, mid-afternoon day 159, crippled by Invictus, Star Marked and Exposed by Starward Gaze, pinned under eight Starweight pebbles, then finished by four thrown at once; 15: iron-rank flanard, wood-mill plantation forest, mid-afternoon day 159, Comet Strike on about 66 Momentum obliterated it; 14: iron-rank flanard, wood-mill plantation forest, mid-afternoon day 159, Squall launch into the cluster and an Invictus blow that caved its skull; 13: iron-rank flanard, wood-mill plantation forest, mid-afternoon day 159, Harbinger aura out, Invictus swapped in and an uppercut; 12: iron-rank flanard, wood-mill plantation forest, mid-afternoon day 159, Arc Step and Star Mark, then four thrown Invictus hits with lightning, the last to the skull; 11: iron-rank flanard, wood-mill plantation forest, mid-afternoon day 159, Overcharge and High Wind, Star Mark and Arc Step through it, thrown Invictus to the spine, then blue-ball Starweight bounces until crushed; 10: runt iron-rank tusk-boar, about 2 ft at the shoulder, Tolley orchard, night day 157, Star Mark, Stormveil Shed sprint and one Invictus smash to the head; 9: iron-rank tusk-boar pack leader, six feet at the shoulder, farmstead orchard, day 157, Star Mark, Arc Step through it, six Invictus hits while circling, then Overcharge and a thrown Comet Strike on 29 Momentum; 8: third iron-rank tusk-boar in the farmstead orchard, day 157, Star Mark and five Invictus throws while slow-falling under Stormveil; 7: second iron-rank tusk-boar in the farmstead orchard, day 157, Constellation motes and Invictus throws, then a Stormveil flip and an Invictus skull-crush from above; 6: iron-rank tusk-boar in the farmstead orchard, day 157, Star Mark, two Arc Steps and five thrown Invictus hits; 5: iron-rank 18 ft eel-like swimmer wearing a wire band, thrown Comet Strike and Gatling Hammer from the cliff top, then Arc Step through it and an Invictus smash to the head, cove shallows on the second eastern island, morning day 154; 4: iron-rank shell-back on the second eastern island's shore east of the black rock spur, thrown Comet Strike and Gatling Hammer cracked its shell, finished bleeding out from Kessler's neck cut, morning day 154; 3: iron-rank sea snake in the channel between the first and second eastern islands, Constellation, Thunderhead and a thrown Comet Strike, then Arc Step and a downward Invictus throw, morning day 154; 2: auraless grey stream creature at the dead-tree pool, Arc Step plus Comet Strike to the skull, then Starfall Feast and a downward Invictus swing, beside Harl, dawn day 153; 1: auraless grey eyeless stream creature, rowboat-long, thrown Comet Strike then three thrown Invictus hits, shallows below Danielle's river camp, early afternoon day 152). Rewards on completion: 750 iron spirit coins, 2 Lightning Quintessence, 1 Wind Quintessence, 1 Awakening Stone, and an iron-rank equipment item.",
+      "detail": "Landed late morning day 152 at the leaning tree on the stream below Danielle's camp. Objective: slay one-star monsters 24/75 (24: margoll in the near-farm barn hay loft past the northern delta, morning day 161, Star Mark, Overcharge, Arc Step and a Comet Strike with Invictus (Dog Days); 23: margoll at the heidel tether rail, near farm past the northern delta, morning day 161, Star Mark, Arc Step and six returning Invictus throws (Dog Days); 22: limping margoll pinned by Abyssal Star’s Starweight, field north of the far farm past the northern delta, morning day 161, 14-Momentum Comet Strike (Dog Days); 21: margoll (second fleeing one, pinned in Abyssal Star), field north of the far farm past the northern delta, morning day 161, Star Mark then five returning Invictus throws (Dog Days); 20: scarred margoll pack leader, far farm yard past the northern delta, morning day 161, Storm Fall: Star Mark, eleven Arc Steps with Invictus throws in High Wind, 42-Momentum Comet Strike (Dog Days); 19: margoll, far farm yard past the northern delta, morning day 161, Arc Step straight up and a 22-Momentum Comet Strike with Invictus (Dog Days); 18: margoll, far farm yard past the northern delta, morning day 161, Star Mark, Arc Step and twenty point-blank pebbles (Dog Days); 17: iron-rank bog shambler, old drainage ditch east of the Tallis farm, morning day 160, eleven Arc Step and thrown Invictus passes in High Wind, Comet Strike blew its top half apart, then a thrown Invictus smashed its sinking core; 16: iron-rank flanard, wood-mill plantation forest, mid-afternoon day 159, crippled by Invictus, Star Marked and Exposed by Starward Gaze, pinned under eight Starweight pebbles, then finished by four thrown at once; 15: iron-rank flanard, wood-mill plantation forest, mid-afternoon day 159, Comet Strike on about 66 Momentum obliterated it; 14: iron-rank flanard, wood-mill plantation forest, mid-afternoon day 159, Squall launch into the cluster and an Invictus blow that caved its skull; 13: iron-rank flanard, wood-mill plantation forest, mid-afternoon day 159, Harbinger aura out, Invictus swapped in and an uppercut; 12: iron-rank flanard, wood-mill plantation forest, mid-afternoon day 159, Arc Step and Star Mark, then four thrown Invictus hits with lightning, the last to the skull; 11: iron-rank flanard, wood-mill plantation forest, mid-afternoon day 159, Overcharge and High Wind, Star Mark and Arc Step through it, thrown Invictus to the spine, then blue-ball Starweight bounces until crushed; 10: runt iron-rank tusk-boar, about 2 ft at the shoulder, Tolley orchard, night day 157, Star Mark, Stormveil Shed sprint and one Invictus smash to the head; 9: iron-rank tusk-boar pack leader, six feet at the shoulder, farmstead orchard, day 157, Star Mark, Arc Step through it, six Invictus hits while circling, then Overcharge and a thrown Comet Strike on 29 Momentum; 8: third iron-rank tusk-boar in the farmstead orchard, day 157, Star Mark and five Invictus throws while slow-falling under Stormveil; 7: second iron-rank tusk-boar in the farmstead orchard, day 157, Constellation motes and Invictus throws, then a Stormveil flip and an Invictus skull-crush from above; 6: iron-rank tusk-boar in the farmstead orchard, day 157, Star Mark, two Arc Steps and five thrown Invictus hits; 5: iron-rank 18 ft eel-like swimmer wearing a wire band, thrown Comet Strike and Gatling Hammer from the cliff top, then Arc Step through it and an Invictus smash to the head, cove shallows on the second eastern island, morning day 154; 4: iron-rank shell-back on the second eastern island's shore east of the black rock spur, thrown Comet Strike and Gatling Hammer cracked its shell, finished bleeding out from Kessler's neck cut, morning day 154; 3: iron-rank sea snake in the channel between the first and second eastern islands, Constellation, Thunderhead and a thrown Comet Strike, then Arc Step and a downward Invictus throw, morning day 154; 2: auraless grey stream creature at the dead-tree pool, Arc Step plus Comet Strike to the skull, then Starfall Feast and a downward Invictus swing, beside Harl, dawn day 153; 1: auraless grey eyeless stream creature, rowboat-long, thrown Comet Strike then three thrown Invictus hits, shallows below Danielle's river camp, early afternoon day 152). Rewards on completion: 750 iron spirit coins, 2 Lightning Quintessence, 1 Wind Quintessence, 1 Awakening Stone, and an iron-rank equipment item.",
       "status": "ACTIVE"
     },
     {
@@ -5979,8 +6003,8 @@
     {
       "kind": "SYSTEM",
       "name": "Dog Days",
-      "detail": "Landed dawn day 161 in the front hall of Emir’s palace (Adventure Society contract taken by Humphrey: margoll pack on evacuated farms past the northern delta, second farm past the delta road). Main: find the margoll pack (0/1); kill the margolls (0/6, count may be wrong). Optional: confirm the true pack size (0/1). Bonus: no farm buildings lost (pending). Hidden: ???. Rewards: 160 iron, 1 Earth Quintessence, 2 Healing potions; bonus 1 coil of silkcord (60 feet).",
-      "status": "ACTIVE"
+      "detail": "Landed dawn day 161 in the front hall of Emir’s palace (Adventure Society contract taken by Humphrey: margoll pack on evacuated farms past the northern delta, second farm past the delta road). Main: find the margoll pack (1/1, Stash scouted it; more than six); kill the margolls (12/12 ✓; Nate 7, Sophie 3, Jason 1, Humphrey 1; the 12th in the near-farm barn loft). Optional: confirm the true pack size (1/1, twelve; OPTIONAL COMPLETE, 40 iron and 1 Cleansing potion auto-deposited, morning day 161). Bonus: no farm buildings lost (✓; near-farm barn loft holed about 6 feet but every building standing). Hidden: Two Nights in the Dark, find the survivor (✓; Corran, about 16, in the far-barn tack room). COMPLETE morning day 161 after both farms swept. Rewards auto-deposited: 160 iron, 1 Earth Quintessence, 2 Healing potions; bonus 1 coil of silkcord (60 feet). Hidden reward: 10 iron-rank throwing spikes. Unlisted: 85 iron.",
+      "status": "COMPLETE"
     }
   ],
   "abilities": [
@@ -6168,8 +6192,8 @@
   ],
   "worldTime": {
     "day": 161,
-    "time": "Dawn",
-    "detail": "Adventure Society lobby, Greenstone. Livestock job taken; heading for the east gate.",
+    "time": "Afternoon",
+    "detail": "Early afternoon, riding back to Greenstone from the delta farms.",
     "dayLabel": "161 days in this world"
   },
   "abilityMeta": {
