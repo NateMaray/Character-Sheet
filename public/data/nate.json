@@ -4113,7 +4113,7 @@
       }
     ]
   },
-  "rev": "2026-11-23-aether-1556",
+  "rev": "2026-11-23-aether-1712",
   "gear": {
     "doll": [
       [
@@ -4136,7 +4136,7 @@
       {
         "qty": "",
         "name": "Astral Compass Shard",
-        "note": "Transcendent, legendary. Points upstream toward the Mistrun source aperture. Keep hidden."
+        "note": "Transcendent, legendary. Points upstream toward the Mistrun source aperture. Jason, Rufus, Gary, Humphrey, Sophie, Neil, Clive and Emir know it exists; keep it from everyone else."
       },
       {
         "qty": "x2",
@@ -4165,9 +4165,9 @@
         "slot": ""
       },
       {
-        "qty": 9,
+        "qty": 11,
         "name": "Mana potion (everyday, iron rank)",
-        "note": "From Jory Tillman, 4 iron each. Space them out; no mana potion while coin magic is still in you. 1 drunk at Osric's hut before the big frog fight (afternoon day 109). 1 drunk mid-fight against the marsh hydra (early afternoon day 114). +1 Waiting Downstream hidden (late morning day 152). 1 drunk in the island 3 relay clearing before the recall run (early afternoon day 152). 1 drunk at the blue-flag healer's tent, early afternoon day 152. 1 drunk in the island 3 clearing, early afternoon day 152. 1 drunk mid-fight against the silver-rank steel spider, early afternoon day 153. +2 Hold the River Camp bonus (early afternoon day 153). +1 from Danielle at the main camp, to drink on the far side of the last channel (morning day 154). 1 (Danielle's) drunk at the foot of the cove cliff, morning day 154. +2 from Sweep the Chain main reward, morning day 154.",
+        "note": "From Jory Tillman, 4 iron each. Space them out; no mana potion while coin magic is still in you. 1 drunk at Osric's hut before the big frog fight (afternoon day 109). 1 drunk mid-fight against the marsh hydra (early afternoon day 114). +1 Waiting Downstream hidden (late morning day 152). 1 drunk in the island 3 relay clearing before the recall run (early afternoon day 152). 1 drunk at the blue-flag healer's tent, early afternoon day 152. 1 drunk in the island 3 clearing, early afternoon day 152. 1 drunk mid-fight against the silver-rank steel spider, early afternoon day 153. +2 Hold the River Camp bonus (early afternoon day 153). +1 from Danielle at the main camp, to drink on the far side of the last channel (morning day 154). 1 (Danielle's) drunk at the foot of the cove cliff, morning day 154. +2 from Sweep the Chain main reward, morning day 154. +1 Neat Rows optional (mid-afternoon day 159). +1 No Tracks main reward (morning day 160).",
         "slot": ""
       },
       {
@@ -4219,9 +4219,9 @@
         "slot": ""
       },
       {
-        "qty": "2",
+        "qty": "3",
         "name": "Earth Quintessence",
-        "note": "Turned Earth bonus reward, late afternoon day 157."
+        "note": "Turned Earth bonus reward, late afternoon day 157. +1 Neat Rows hidden reward, mid-afternoon day 159."
       },
       {
         "qty": 2,
@@ -4242,9 +4242,9 @@
         "slot": ""
       },
       {
-        "qty": "5",
+        "qty": "6",
         "name": "Iron-rank monster cores",
-        "note": "Looted from Nate’s four tusk-boar kills (three plus the pack leader), Turned Earth farmstead orchard, late afternoon day 157."
+        "note": "Looted from Nate’s four tusk-boar kills (three plus the pack leader), Turned Earth farmstead orchard, late afternoon day 157. +1 from the bog shambler, drainage ditch east of the Tallis farm, morning day 160."
       },
       {
         "qty": "10",
@@ -4273,18 +4273,6 @@
         "slot": ""
       },
       {
-        "qty": "",
-        "name": "Invictus",
-        "note": "Stored after the cove swimmer kill, morning day 154.",
-        "slot": ""
-      },
-      {
-        "qty": 1,
-        "name": "Blue ball on a line",
-        "note": "The blue marsh-hide bouncy ball (about 3 in, triple-treated, bounces about 15 ft) in a knotted diamond-mesh spidersilk cage Gary tied, on a 30 ft spidersilk line with a whipped end and a hand loop. Mags’s cart, dusk day 158.",
-        "slot": ""
-      },
-      {
         "qty": 1,
         "name": "Yellow swamp-toad-hide ball",
         "note": "About 1 1/2 inches; bounces about knee-high. Mags’s freebie, meant for Sophie. Dusk day 158.",
@@ -4300,6 +4288,54 @@
         "qty": 1,
         "name": "City fine receipt",
         "note": "Paper receipt from a Greenstone watchman: “Nate Maray. Twenty iron, paid in full, one plane tree, second bridge.” Dusk day 158.",
+        "slot": ""
+      },
+      {
+        "qty": "6",
+        "name": "Iron-rank monster cores (flanard)",
+        "note": "Looted from Nate’s six flanard kills, central aisle of the wood-mill plantation forest, mid-afternoon day 159.",
+        "slot": ""
+      },
+      {
+        "qty": "3",
+        "name": "Flanard hides",
+        "note": "Looted from Nate’s six flanard kills, central aisle of the wood-mill plantation forest, mid-afternoon day 159.",
+        "slot": ""
+      },
+      {
+        "qty": "14",
+        "name": "Flanard claws",
+        "note": "Looted from Nate’s six flanard kills, central aisle of the wood-mill plantation forest, mid-afternoon day 159.",
+        "slot": ""
+      },
+      {
+        "qty": "",
+        "name": "Invictus",
+        "note": "Recalled from the ditch sludge into Pocket Space after the bog shambler fight, east of the Tallis farm, morning day 160.",
+        "slot": ""
+      },
+      {
+        "qty": "2",
+        "name": "Wind Quintessence",
+        "note": "Neat Rows main reward, mid-afternoon day 159. +1 No Tracks main reward, morning day 160.",
+        "slot": ""
+      },
+      {
+        "qty": "",
+        "name": "Blue ball on a line",
+        "note": "The blue marsh-hide bouncy ball (about 3 in, triple-treated, bounces about 15 ft) in a knotted diamond-mesh spidersilk cage Gary tied, on a 30 ft spidersilk line with a whipped end and a hand loop. Mags’s cart, dusk day 158. Back in Pocket Space after Jason’s ride, dusk day 159.",
+        "slot": ""
+      },
+      {
+        "qty": "2",
+        "name": "Bog shambler ooze",
+        "note": "Sealed jars of black alchemical reagent looted from the bog shambler, drainage ditch east of the Tallis farm, morning day 160.",
+        "slot": ""
+      },
+      {
+        "qty": "1",
+        "name": "Water Quintessence (on hand)",
+        "note": "Iron rank, common. No Tracks bonus reward, morning day 160. (The main 37-stack is still in the Geller chest.)",
         "slot": ""
       }
     ],
@@ -5206,9 +5242,9 @@
       }
     ]
   },
-  "next": "Turned Earth complete; Nate’s four tusk-boars looted.\nFarrah’s wake: Nate promised Gary food and drinks to honour her back in Greenstone.\nAwakening Stone of Persistence and Awakening Stone of the Pursuit in the guest-suite chest (4 open ability slots, holding until Emir’s next venture).\nHunter’s Road IV: 10/75 iron-rank kills.\nTomorrow in Greenstone: run Clive’s marked speed course (Humphrey wants it too).",
+  "next": "Farrah’s wake: Nate promised Gary food and drinks to honour her back in Greenstone.\nAwakening Stone of Persistence and Awakening Stone of the Pursuit in the guest-suite chest (4 open ability slots, holding until Emir’s next venture).\nHunter’s Road IV: 17/75 iron-rank kills.\nUpstream: Emir joins the shard hunt after the contest; no going upstream before he says go.\nNeil deal met: Jason dropped the no-sitting oath for one princess-carry ride round the block; Neil now sources a self-refilling pebble pouch from the Magic Society, Nate pays.",
   "about": "Nate Maray's campaign sheet. Edit this file after each scene and set rev to a new string. Equip, loadouts, and pinned tabs stay on the phone. See DATA_SCHEMA.md.",
-  "coins": "1 silver · 10671 iron · 330 lesser",
+  "coins": "0 silver · 11082 iron · 330 lesser",
   "racial": [
     {
       "name": "Relentless Momentum",
@@ -5293,24 +5329,24 @@
   "vitals": [
     {
       "pct": 100,
-      "note": "Unhurt.",
+      "note": "Full; rested after sleeping midday to dusk; nothing active.",
       "tone": "health",
       "label": "HEALTH",
       "value": "100%"
     },
     {
-      "pct": 70,
-      "note": "Recovering over second breakfast at Sailor’s Watch.",
+      "pct": 100,
+      "note": "Full after a night’s sleep.",
       "tone": "mana",
       "label": "MANA",
-      "value": "70%"
+      "value": 100
     },
     {
-      "pct": 94,
-      "note": "Momentum faded to 0 while he stood talking; Overcharge cooldown done; Stormveil rewoven.",
+      "pct": 100,
+      "note": "Full after rest and the meal; Momentum faded to 0; nothing active.",
       "tone": "stamina",
       "label": "STAMINA",
-      "value": "94%"
+      "value": "100%"
     }
   ],
   "profile": [
@@ -5382,7 +5418,7 @@
     }
   ],
   "identity": {
-    "asOf": "Mid-morning, day 159 in this world, leaving Sailor’s Watch with Clive",
+    "asOf": "Evening, day 160 in this world, on the terrace of Emir’s palace",
     "name": "Nate Maray",
     "rank": "Iron rank",
     "slots": [
@@ -5410,8 +5446,20 @@
     "kicker": "AETHER SYSTEM · OUTWORLDER",
     "essenceLine": "4 of 4 essences"
   },
-  "location": "Leaving Sailor’s Watch with Clive, notes in hand, to train Overcharge off a solid object; day 159.",
+  "location": "At the end of dinner on the terrace of Emir’s palace with Emir and Jason, Sophie just gone; evening, day 160.",
   "missions": [
+    {
+      "kind": "SYSTEM",
+      "name": "Neat Rows",
+      "detail": "Landed and accepted mid-afternoon day 159 on Emir’s palace walkway when Nate joined Humphrey’s flanard contract in the wood-mill plantation forest of the delta (team: Humphrey, Stash, Jason, Sophie, Clive, Neil, Nate). Main: clear the flanard pack 1/1 (15 flanards: Nate 6, Clive 4, Jason 3, Humphrey 2). Optional: no one on the team goes down 1/1. Bonus: draw the flanards out in small groups 1/1 (Sophie). Hidden: top the team’s kill count 1/1. MISSION COMPLETE mid-afternoon day 159. Paid: 80 iron + 1 Wind Quintessence (main), 1 mana potion (everyday, iron rank) (optional), 20 iron (bonus), 30 iron + 1 Earth Quintessence (hidden), plus 25 iron unlisted.",
+      "status": "COMPLETE"
+    },
+    {
+      "kind": "SYSTEM",
+      "name": "Upstream",
+      "detail": "Landed afternoon day 159 in Emir’s upper terrace study when Nate agreed to Emir’s deal: Emir joins the hunt for what the Astral Compass Shard points at, after the contest, while his people search his records on the Mistrun and what lies past the oasis. Main: follow the shard upstream with Emir 0/1; learn what it points to 0/1. Optional: no one beyond those who already know (Jason, Rufus, Gary, Humphrey, Sophie, Neil, Clive, Emir) learns of the shard before the expedition sets out 0/1. Failure: Nate follows the shard upstream before Emir says go. Hidden: ??? Rewards: 500 iron spirit coins, 1 awakening stone (common), 2 Light Quintessence (main); 50 iron, 2 healing potions (everyday, iron rank) (optional); hidden reward unknown. Plus unlisted spirit coins.",
+      "status": "ACTIVE"
+    },
     {
       "kind": "SYSTEM",
       "name": "Turned Earth",
@@ -5451,7 +5499,7 @@
     {
       "kind": "SYSTEM",
       "name": "Hunter's Road IV",
-      "detail": "Landed late morning day 152 at the leaning tree on the stream below Danielle's camp. Objective: slay one-star monsters 10/75 (10: runt iron-rank tusk-boar, about 2 ft at the shoulder, Tolley orchard, night day 157, Star Mark, Stormveil Shed sprint and one Invictus smash to the head; 9: iron-rank tusk-boar pack leader, six feet at the shoulder, farmstead orchard, day 157, Star Mark, Arc Step through it, six Invictus hits while circling, then Overcharge and a thrown Comet Strike on 29 Momentum; 8: third iron-rank tusk-boar in the farmstead orchard, day 157, Star Mark and five Invictus throws while slow-falling under Stormveil; 7: second iron-rank tusk-boar in the farmstead orchard, day 157, Constellation motes and Invictus throws, then a Stormveil flip and an Invictus skull-crush from above; 6: iron-rank tusk-boar in the farmstead orchard, day 157, Star Mark, two Arc Steps and five thrown Invictus hits; 5: iron-rank 18 ft eel-like swimmer wearing a wire band, thrown Comet Strike and Gatling Hammer from the cliff top, then Arc Step through it and an Invictus smash to the head, cove shallows on the second eastern island, morning day 154; 4: iron-rank shell-back on the second eastern island's shore east of the black rock spur, thrown Comet Strike and Gatling Hammer cracked its shell, finished bleeding out from Kessler's neck cut, morning day 154; 3: iron-rank sea snake in the channel between the first and second eastern islands, Constellation, Thunderhead and a thrown Comet Strike, then Arc Step and a downward Invictus throw, morning day 154; 2: auraless grey stream creature at the dead-tree pool, Arc Step plus Comet Strike to the skull, then Starfall Feast and a downward Invictus swing, beside Harl, dawn day 153; 1: auraless grey eyeless stream creature, rowboat-long, thrown Comet Strike then three thrown Invictus hits, shallows below Danielle's river camp, early afternoon day 152). Rewards on completion: 750 iron spirit coins, 2 Lightning Quintessence, 1 Wind Quintessence, 1 Awakening Stone, and an iron-rank equipment item.",
+      "detail": "Landed late morning day 152 at the leaning tree on the stream below Danielle's camp. Objective: slay one-star monsters 17/75 (17: iron-rank bog shambler, old drainage ditch east of the Tallis farm, morning day 160, eleven Arc Step and thrown Invictus passes in High Wind, Comet Strike blew its top half apart, then a thrown Invictus smashed its sinking core; 16: iron-rank flanard, wood-mill plantation forest, mid-afternoon day 159, crippled by Invictus, Star Marked and Exposed by Starward Gaze, pinned under eight Starweight pebbles, then finished by four thrown at once; 15: iron-rank flanard, wood-mill plantation forest, mid-afternoon day 159, Comet Strike on about 66 Momentum obliterated it; 14: iron-rank flanard, wood-mill plantation forest, mid-afternoon day 159, Squall launch into the cluster and an Invictus blow that caved its skull; 13: iron-rank flanard, wood-mill plantation forest, mid-afternoon day 159, Harbinger aura out, Invictus swapped in and an uppercut; 12: iron-rank flanard, wood-mill plantation forest, mid-afternoon day 159, Arc Step and Star Mark, then four thrown Invictus hits with lightning, the last to the skull; 11: iron-rank flanard, wood-mill plantation forest, mid-afternoon day 159, Overcharge and High Wind, Star Mark and Arc Step through it, thrown Invictus to the spine, then blue-ball Starweight bounces until crushed; 10: runt iron-rank tusk-boar, about 2 ft at the shoulder, Tolley orchard, night day 157, Star Mark, Stormveil Shed sprint and one Invictus smash to the head; 9: iron-rank tusk-boar pack leader, six feet at the shoulder, farmstead orchard, day 157, Star Mark, Arc Step through it, six Invictus hits while circling, then Overcharge and a thrown Comet Strike on 29 Momentum; 8: third iron-rank tusk-boar in the farmstead orchard, day 157, Star Mark and five Invictus throws while slow-falling under Stormveil; 7: second iron-rank tusk-boar in the farmstead orchard, day 157, Constellation motes and Invictus throws, then a Stormveil flip and an Invictus skull-crush from above; 6: iron-rank tusk-boar in the farmstead orchard, day 157, Star Mark, two Arc Steps and five thrown Invictus hits; 5: iron-rank 18 ft eel-like swimmer wearing a wire band, thrown Comet Strike and Gatling Hammer from the cliff top, then Arc Step through it and an Invictus smash to the head, cove shallows on the second eastern island, morning day 154; 4: iron-rank shell-back on the second eastern island's shore east of the black rock spur, thrown Comet Strike and Gatling Hammer cracked its shell, finished bleeding out from Kessler's neck cut, morning day 154; 3: iron-rank sea snake in the channel between the first and second eastern islands, Constellation, Thunderhead and a thrown Comet Strike, then Arc Step and a downward Invictus throw, morning day 154; 2: auraless grey stream creature at the dead-tree pool, Arc Step plus Comet Strike to the skull, then Starfall Feast and a downward Invictus swing, beside Harl, dawn day 153; 1: auraless grey eyeless stream creature, rowboat-long, thrown Comet Strike then three thrown Invictus hits, shallows below Danielle's river camp, early afternoon day 152). Rewards on completion: 750 iron spirit coins, 2 Lightning Quintessence, 1 Wind Quintessence, 1 Awakening Stone, and an iron-rank equipment item.",
       "status": "ACTIVE"
     },
     {
@@ -5914,6 +5962,18 @@
       "name": "Word to Danielle",
       "detail": "Landed and completed morning day 154. Main: reached Danielle at the main camp and reported the pulsing stone ring and its missing twelfth stone (1/1). Bonus: Tamsin arrived with Nate (met). Paid: 100 iron, 1 Stamina potion, bonus 40 iron, plus 35 iron unlisted.",
       "status": "COMPLETE"
+    },
+    {
+      "kind": "SYSTEM",
+      "name": "No Tracks",
+      "detail": "Landed early morning day 160 at the Adventure Society front desk (missing-livestock notice: two cow lizards and a draft heidel from farm holdings past the east gate). Completed morning day 160 at the Tallis farm gate. Main: found the culprit, an iron-rank bog shambler in the old drainage ditch (1/1); killed it with a thrown Invictus to the core (1/1). Bonus: Bessa the draft heidel brought back alive to Orrin Tallis (met); both cow lizards were already dead. Paid: 140 iron, 1 Wind Quintessence, 1 Mana potion, bonus 1 Water Quintessence, plus 30 iron unlisted.",
+      "status": "COMPLETE"
+    },
+    {
+      "kind": "JOB",
+      "name": "East-gate missing livestock",
+      "detail": "Society notice taken day 160 by the team (Humphrey, Jason, Sophie, Neil, Clive, Nate): find what took two cow lizards and a draft heidel from farms past the east gate. Farmer expects them today. No pay listed.",
+      "status": "ACTIVE"
     }
   ],
   "abilities": [
@@ -5926,7 +5986,7 @@
       },
       "detail": "Dissolve into lightning and reappear at a point in line of sight up to about 60 ft away. Enemies in the path take lightning damage and gain [Static Charge]. Each use grants an instance of [Momentum]. Cannot carry passengers. Cost: Low mana [4%]. Cooldown: None.",
       "essence": "Lightning",
-      "progress": 17
+      "progress": 22
     },
     {
       "tag": "Star · Special ability (star, mark, tracking)",
@@ -5937,7 +5997,7 @@
       },
       "detail": "Mark a creature or object you can see with [Starlit]. You always sense its direction and distance through obstacles, out to about 3,300 ft. One mark at a time. Weapons you throw at it curve toward it, and each thrown hit inflicts [Starweight]. Cost: Very low mana [2%]. Cooldown: None.",
       "essence": "Star",
-      "progress": 45
+      "progress": 49
     },
     {
       "tag": "Wind · Special attack (wind, area)",
@@ -5948,7 +6008,7 @@
       },
       "detail": "A hard blast of wind in a cone out to about 15 ft shoves everything back and off balance, knocking down lighter targets and deflecting projectiles. Fire it behind you to launch yourself up or forward and gain [Momentum]. Cost: Low mana [5%]. Cooldown: 6 seconds.",
       "essence": "Wind",
-      "progress": 23
+      "progress": 25
     },
     {
       "tag": "Comet · Special attack (melee, thrown, fire, light)",
@@ -5959,7 +6019,7 @@
       },
       "detail": "Your weapon, fist or thrown weapon ignites with a comet trail. The strike consumes all your [Momentum], dealing extra damage for each, and inflicts [Comet Burn]. Cost: Low mana [6%] and low stamina [5%]. Cooldown: 6 seconds.",
       "essence": "Comet",
-      "progress": 48
+      "progress": 59
     },
     {
       "tag": "Star · Conjuration (star, light, healing)",
@@ -5970,7 +6030,7 @@
       },
       "detail": "Conjure three motes of starlight that orbit you and give off light. Fling a mote at a target within about 60 ft for star damage and [Starweight], or ground all three to form a 10-ft pool of starlit water for 1 minute in which allies slowly recover health and stamina. Cost: Moderate mana [10%]; spent motes re-form after 20 seconds for very low mana [1%]. Cooldown: None; the pool once every 3 minutes.",
       "essence": "Star",
-      "progress": 32
+      "progress": 33
     },
     {
       "tag": "Wind · Conjuration (wind, sky, area)",
@@ -5982,7 +6042,7 @@
       },
       "detail": "Pull the thin, fast wind of the open sky down into a roaring column about 30 ft across over a point within about 60 ft; you can move it at walking pace with focus. Within it you gain [Momentum] twice as fast, and enemies fight shearing gusts that spoil their footing and ranged attacks. Clear air, no cloud or rain. Cost: Moderate mana [10%], then very low mana [1%] every 10 seconds. Cooldown: 30 seconds after it ends.",
       "essence": "Wind",
-      "progress": 32
+      "progress": 38
     },
     {
       "tag": "Wind · Conjuration (wind, storm, lightning, movement)",
@@ -5994,7 +6054,7 @@
       },
       "detail": "Conjure a scarf of storm cloud threaded with lightning. Worn, it deflects projectiles and blunts blows, more for each [Momentum] you hold, lets you fall slowly and glide down safely, and lets you run across water as long as you keep your speed. Shed it and the lightning crawls over your body, sharply raising your speed until it reweaves. Cost: Low mana [5%] to conjure, then very low mana [1%] per minute; Shed costs low mana [2%] per second. Cooldown: None; 10 seconds to reweave after a Shed.",
       "essence": "Wind",
-      "progress": 54
+      "progress": 58
     },
     {
       "tag": "Comet · Aura (omen)",
@@ -6005,7 +6065,7 @@
       },
       "detail": "Aura (about 30 ft). Allies in it move faster. Enemies in it have weakened defences against attackers who are moving, more for each [Momentum] you hold. Cost: None. Cooldown: None.",
       "essence": "Comet",
-      "progress": 11
+      "progress": 13
     },
     {
       "tag": "Star · Special ability (perception, star)",
@@ -6016,7 +6076,7 @@
       },
       "detail": "See fine detail at great distances; line of sight only. Focusing on a creature for a moment inflicts [Exposed]: your next hit on it partially ignores armour and deals increased damage, consuming it. One target at a time. Attacks you make from above deal increased damage, more for each instance of [Starweight] on the target. Cost: None. Cooldown: None.",
       "essence": "Star",
-      "progress": 17
+      "progress": 18
     },
     {
       "tag": "Lightning · Spell (lightning, chain)",
@@ -6038,7 +6098,7 @@
       },
       "detail": "Consuming [Momentum] restores 2% mana and 2% stamina per instance. While you're moving, your natural mana and stamina recovery is as fast as at rest. Cost: None. Cooldown: None.",
       "essence": "Wind",
-      "progress": 24
+      "progress": 29
     },
     {
       "tag": "Comet · Special ability (movement, hunt)",
@@ -6096,14 +6156,14 @@
       },
       "detail": "Channel lightning through your body for as long as you sustain it: sharply faster movement, reflexes and attacks, and extra lightning damage on your strikes. Cost: Low mana [5%] to start, then low mana [3%] and very low stamina [2%] every 10 seconds. Cooldown: 30 seconds after it ends.",
       "essence": "Lightning",
-      "progress": 28
+      "progress": 41
     }
   ],
   "worldTime": {
-    "day": 159,
-    "time": "Mid-morning",
-    "detail": "Leaving Sailor’s Watch, the Island, Greenstone",
-    "dayLabel": "159 days in this world"
+    "day": 160,
+    "time": "Evening",
+    "detail": "Adventure Society lobby, Greenstone. Livestock job taken; heading for the east gate.",
+    "dayLabel": "160 days in this world"
   },
   "abilityMeta": {
     "slotsLabel": "LIGHTNING 4/5 · STAR 4/5 · WIND 4/5 · COMET 4/5 AWAKENED",
