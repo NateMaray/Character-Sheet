@@ -4113,7 +4113,7 @@
       }
     ]
   },
-  "rev": "2026-11-23-aether-1712",
+  "rev": "2026-11-23-aether-1716",
   "gear": {
     "doll": [
       [
@@ -5242,7 +5242,7 @@
       }
     ]
   },
-  "next": "Farrah’s wake: Nate promised Gary food and drinks to honour her back in Greenstone.\nAwakening Stone of Persistence and Awakening Stone of the Pursuit in the guest-suite chest (4 open ability slots, holding until Emir’s next venture).\nHunter’s Road IV: 17/75 iron-rank kills.\nUpstream: Emir joins the shard hunt after the contest; no going upstream before he says go.\nNeil deal met: Jason dropped the no-sitting oath for one princess-carry ride round the block; Neil now sources a self-refilling pebble pouch from the Magic Society, Nate pays.",
+  "next": "Farrah’s wake: Nate promised Gary food and drinks to honour her back in Greenstone.\nAwakening Stone of Persistence and Awakening Stone of the Pursuit in the guest-suite chest (4 open ability slots, holding until Emir’s next venture).\nHunter’s Road IV: 17/75 iron-rank kills.\nUpstream: Emir joins the shard hunt after the contest; no going upstream before he says go.\nNeil deal met: Jason dropped the no-sitting oath for one princess-carry ride round the block; Neil now sources a self-refilling pebble pouch from the Magic Society, Nate pays.\nDog Days: margoll pack past the northern delta (0/6)",
   "about": "Nate Maray's campaign sheet. Edit this file after each scene and set rev to a new string. Equip, loadouts, and pinned tabs stay on the phone. See DATA_SCHEMA.md.",
   "coins": "0 silver · 11082 iron · 330 lesser",
   "racial": [
@@ -5323,13 +5323,14 @@
       "Dry Wells",
       "Putting a Lid on It",
       "Grinding the Stone",
-      "North road hedgehogs"
+      "North road hedgehogs",
+      "Dog Days"
     ]
   },
   "vitals": [
     {
       "pct": 100,
-      "note": "Full; rested after sleeping midday to dusk; nothing active.",
+      "note": "Full; rested after a full night’s sleep; nothing active.",
       "tone": "health",
       "label": "HEALTH",
       "value": "100%"
@@ -5418,7 +5419,7 @@
     }
   ],
   "identity": {
-    "asOf": "Evening, day 160 in this world, on the terrace of Emir’s palace",
+    "asOf": "Early morning, day 161 in this world, in the courtyard of Emir’s palace",
     "name": "Nate Maray",
     "rank": "Iron rank",
     "slots": [
@@ -5446,7 +5447,7 @@
     "kicker": "AETHER SYSTEM · OUTWORLDER",
     "essenceLine": "4 of 4 essences"
   },
-  "location": "At the end of dinner on the terrace of Emir’s palace with Emir and Jason, Sophie just gone; evening, day 160.",
+  "location": "In the courtyard of Emir’s palace with the team and six saddled heidels, about to ride north for the margoll contract; early morning, day 161.",
   "missions": [
     {
       "kind": "SYSTEM",
@@ -5972,7 +5973,13 @@
     {
       "kind": "JOB",
       "name": "East-gate missing livestock",
-      "detail": "Society notice taken day 160 by the team (Humphrey, Jason, Sophie, Neil, Clive, Nate): find what took two cow lizards and a draft heidel from farms past the east gate. Farmer expects them today. No pay listed.",
+      "detail": "Society notice taken day 160 by the team (Humphrey, Jason, Sophie, Neil, Clive, Nate): find what took two cow lizards and a draft heidel from farms past the east gate. Farmer expects them today. No pay listed. Done day 160 (bog shambler killed, Bessa returned).",
+      "status": "COMPLETE"
+    },
+    {
+      "kind": "SYSTEM",
+      "name": "Dog Days",
+      "detail": "Landed dawn day 161 in the front hall of Emir’s palace (Adventure Society contract taken by Humphrey: margoll pack on evacuated farms past the northern delta, second farm past the delta road). Main: find the margoll pack (0/1); kill the margolls (0/6, count may be wrong). Optional: confirm the true pack size (0/1). Bonus: no farm buildings lost (pending). Hidden: ???. Rewards: 160 iron, 1 Earth Quintessence, 2 Healing potions; bonus 1 coil of silkcord (60 feet).",
       "status": "ACTIVE"
     }
   ],
@@ -6160,10 +6167,10 @@
     }
   ],
   "worldTime": {
-    "day": 160,
-    "time": "Evening",
+    "day": 161,
+    "time": "Dawn",
     "detail": "Adventure Society lobby, Greenstone. Livestock job taken; heading for the east gate.",
-    "dayLabel": "160 days in this world"
+    "dayLabel": "161 days in this world"
   },
   "abilityMeta": {
     "slotsLabel": "LIGHTNING 4/5 · STAR 4/5 · WIND 4/5 · COMET 4/5 AWAKENED",
