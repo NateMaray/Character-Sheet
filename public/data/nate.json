@@ -4113,7 +4113,7 @@
       }
     ]
   },
-  "rev": "2026-11-23-aether-1799",
+  "rev": "2026-11-23-aether-1808",
   "gear": {
     "doll": [
       [
@@ -4677,7 +4677,7 @@
         "empty": "empty"
       },
       {
-        "qty": "100/100",
+        "qty": 26,
         "name": "Replenishing Marble Pouch",
         "note": "Iron rank. Custom Magic Society commission (Master Vellen; 480 iron via Neil). Dark leather, brass belt clasp, silver-thread drawstring vent. Holds 100 dense slate-grey conjured marbles, 3/4 inch across; rapid consecutive draws without heating; refills empty to full in under a minute. Drawn marbles dissolve to mist after about 10 minutes.",
         "slot": "Main hand",
@@ -5266,7 +5266,7 @@
       }
     ]
   },
-  "next": "Farrah’s wake: Nate promised Gary food and drinks to honour her back in Greenstone.\nAwakening Stone of Persistence and Awakening Stone of the Pursuit in the guest-suite chest (4 open ability slots, holding until Emir’s next venture).\nHunter’s Road IV: 24/75 iron-rank kills.\nUpstream: Emir joins the shard hunt after the contest; no going upstream before he says go.\nSeven: letter invites him to the Gilded Heron, day 163, sixth bell (letter left on the suite table).\nToday: Emir’s welcome reception on the lower terrace at third bell, after the foreign teams dock.\nNeil: still wants that drink.",
+  "next": "Farrah’s wake: Nate promised Gary food and drinks to honour her back in Greenstone.\nAwakening Stone of Persistence and Awakening Stone of the Pursuit in the guest-suite chest (4 open ability slots, holding until Emir’s next venture).\nHunter’s Road IV: 24/75 iron-rank kills.\nUpstream: Emir joins the shard hunt after the contest; no going upstream before he says go.\nSeven: letter invites him to the Gilded Heron, day 163, sixth bell (letter left on the suite table).\nNeil: still wants that drink.",
   "about": "Nate Maray's campaign sheet. Edit this file after each scene and set rev to a new string. Equip, loadouts, and pinned tabs stay on the phone. See DATA_SCHEMA.md.",
   "coins": "0 silver · 10936 iron · 330 lesser",
   "racial": [
@@ -5360,15 +5360,15 @@
       "value": "100%"
     },
     {
-      "pct": 98,
-      "note": "Starfall Feast on the scorched 40-ft dummy (net -2% after its restore).",
+      "pct": 100,
+      "note": "Full; Starfall Feast consumed 11 Comet Burn stacks on his own star. Abyssal Star still active and draining.",
       "tone": "mana",
       "label": "MANA",
-      "value": "98%"
+      "value": "100%"
     },
     {
       "pct": 100,
-      "note": "Full via Second Wind. Momentum 0.",
+      "note": "Full. Momentum 10.",
       "tone": "stamina",
       "label": "STAMINA",
       "value": "100%"
@@ -5443,7 +5443,7 @@
     }
   ],
   "identity": {
-    "asOf": "Mid-afternoon, day 162 in this world, in Emir's training yard",
+    "asOf": "Late afternoon, day 162 in this world, in Emir’s training yard",
     "name": "Nate Maray",
     "rank": "Iron rank",
     "slots": [
@@ -5471,7 +5471,7 @@
     "kicker": "AETHER SYSTEM · OUTWORLDER",
     "essenceLine": "4 of 4 essences"
   },
-  "location": "Emir's cloud palace training yard, demonstrating homing throws for Humphrey's team and the five Vitesse Remore Academy iron-rankers.",
+  "location": "Emir’s cloud palace training yard, beside his still-active Abyssal Star and the charred 60-ft dummy.",
   "missions": [
     {
       "kind": "SYSTEM",
@@ -6192,8 +6192,8 @@
   ],
   "worldTime": {
     "day": 162,
-    "time": "Mid-afternoon",
-    "detail": "Training yard at Emir's cloud palace, around third bell",
+    "time": "Afternoon",
+    "detail": "Late afternoon; back down in the training yard below Emir’s reception terrace",
     "dayLabel": "162 days in this world"
   },
   "abilityMeta": {
