@@ -4113,7 +4113,7 @@
       }
     ]
   },
-  "rev": "2026-11-23-aether-1753",
+  "rev": "2026-11-23-aether-1774",
   "gear": {
     "doll": [
       [
@@ -4619,10 +4619,10 @@
       },
       {
         "qty": "",
-        "name": "Gilbert's bespoke armour set",
-        "note": "Bespoke by Bert at Gilbert's Resilient Attire. Heat and shock resistant, self-mending, near coat-level protection. Changed into outside the Wet Barrel, night day 92. Right forearm bracer torn by a ratling bite (row of punctures), night day 92; self-mending.",
+        "name": "",
+        "note": "",
         "slot": "Armour",
-        "empty": "none"
+        "empty": "empty"
       },
       {
         "qty": "",
@@ -4652,20 +4652,12 @@
             "slot": "Wrist"
           },
           {
-            "name": "Quiet-Step boot wraps (iron rank)",
-            "slot": "Shoes"
+            "name": "Turquoise wrap shirt",
+            "slot": "Torso"
           },
           {
-            "name": "Socks",
-            "slot": "Shoes"
-          },
-          {
-            "name": "Midnight-blue river-lizard hide boots",
-            "slot": "Shoes"
-          },
-          {
-            "name": "Gilbert's bespoke armour set",
-            "slot": "Outfit"
+            "name": "Turquoise knee shorts",
+            "slot": "Legs"
           }
         ]
       },
@@ -5266,9 +5258,9 @@
       }
     ]
   },
-  "next": "Farrah’s wake: Nate promised Gary food and drinks to honour her back in Greenstone.\nAwakening Stone of Persistence and Awakening Stone of the Pursuit in the guest-suite chest (4 open ability slots, holding until Emir’s next venture).\nHunter’s Road IV: 24/75 iron-rank kills.\nUpstream: Emir joins the shard hunt after the contest; no going upstream before he says go.\nNeil deal: owes a self-refilling pouch from the Magic Society (pebbles or marbles, about 100 capacity), Nate pays; Neil going today once Corran is sorted.\nCorran (farm lad, about 16) rescued from the far barn; team taking him to the Society in Greenstone to find his da.",
+  "next": "Farrah’s wake: Nate promised Gary food and drinks to honour her back in Greenstone.\nAwakening Stone of Persistence and Awakening Stone of the Pursuit in the guest-suite chest (4 open ability slots, holding until Emir’s next venture).\nHunter’s Road IV: 24/75 iron-rank kills.\nUpstream: Emir joins the shard hunt after the contest; no going upstream before he says go.\nMarble pouch: paid 480 iron to Neil; 100 iron-rank replenishing marbles, pickup at the Magic Society tomorrow afternoon (Clive holds the claim slip; Neil still wants a drink).\nDinner: catered dinner at Emir’s palace in about 30 minutes.\nSeven: note left with Aurel (back safe, hope she’s well, will visit); her reply goes by runner to the cloud palace.\n",
   "about": "Nate Maray's campaign sheet. Edit this file after each scene and set rev to a new string. Equip, loadouts, and pinned tabs stay on the phone. See DATA_SCHEMA.md.",
-  "coins": "0 silver · 11416 iron · 330 lesser",
+  "coins": "0 silver · 10936 iron · 330 lesser",
   "racial": [
     {
       "name": "Relentless Momentum",
@@ -5360,15 +5352,15 @@
       "value": "100%"
     },
     {
-      "pct": 86,
-      "note": "Constellation motes up. Overcharge (30 s) and Stormveil ended; Abyssal Star and High Wind on cooldown.",
+      "pct": 74,
+      "note": "Stormveil dismissed; Squalls and an Arc Step spent on the glide to the palace. Recovering.",
       "tone": "mana",
       "label": "MANA",
-      "value": 86
+      "value": 74
     },
     {
       "pct": 100,
-      "note": "Momentum 0.",
+      "note": "Momentum 4.",
       "tone": "stamina",
       "label": "STAMINA",
       "value": "100%"
@@ -5443,7 +5435,7 @@
     }
   ],
   "identity": {
-    "asOf": "Early afternoon, day 161 in this world, on the delta road back to Greenstone",
+    "asOf": "Evening, day 161 in this world, at dinner in Emir’s cloud palace",
     "name": "Nate Maray",
     "rank": "Iron rank",
     "slots": [
@@ -5471,7 +5463,7 @@
     "kicker": "AETHER SYSTEM · OUTWORLDER",
     "essenceLine": "4 of 4 essences"
   },
-  "location": "Riding a heidel down the delta road toward Greenstone with the team, Corran behind Humphrey, motes still up; early afternoon, day 161.",
+  "location": "Seated at the courtyard garden dinner table in Emir’s cloud palace; evening, day 161.",
   "missions": [
     {
       "kind": "SYSTEM",
@@ -6192,8 +6184,8 @@
   ],
   "worldTime": {
     "day": 161,
-    "time": "Afternoon",
-    "detail": "Early afternoon, riding back to Greenstone from the delta farms.",
+    "time": "Evening",
+    "detail": "Dinner in the courtyard garden of Emir’s cloud palace",
     "dayLabel": "161 days in this world"
   },
   "abilityMeta": {
