@@ -4113,7 +4113,7 @@
       }
     ]
   },
-  "rev": "2026-11-23-aether-1774",
+  "rev": "2026-11-23-aether-1799",
   "gear": {
     "doll": [
       [
@@ -4652,12 +4652,20 @@
             "slot": "Wrist"
           },
           {
-            "name": "Turquoise wrap shirt",
-            "slot": "Torso"
+            "name": "Gilbert's bespoke armour set",
+            "slot": "Outfit"
           },
           {
-            "name": "Turquoise knee shorts",
-            "slot": "Legs"
+            "name": "Quiet-Step boot wraps (iron rank)",
+            "slot": "Shoes"
+          },
+          {
+            "name": "Socks",
+            "slot": "Shoes"
+          },
+          {
+            "name": "Midnight-blue river-lizard hide boots",
+            "slot": "Shoes"
           }
         ]
       },
@@ -4669,11 +4677,11 @@
         "empty": "empty"
       },
       {
-        "qty": "",
-        "name": "",
-        "note": "",
+        "qty": "100/100",
+        "name": "Replenishing Marble Pouch",
+        "note": "Iron rank. Custom Magic Society commission (Master Vellen; 480 iron via Neil). Dark leather, brass belt clasp, silver-thread drawstring vent. Holds 100 dense slate-grey conjured marbles, 3/4 inch across; rapid consecutive draws without heating; refills empty to full in under a minute. Drawn marbles dissolve to mist after about 10 minutes.",
         "slot": "Main hand",
-        "empty": "empty"
+        "empty": ""
       },
       {
         "qty": 1,
@@ -5258,7 +5266,7 @@
       }
     ]
   },
-  "next": "Farrah’s wake: Nate promised Gary food and drinks to honour her back in Greenstone.\nAwakening Stone of Persistence and Awakening Stone of the Pursuit in the guest-suite chest (4 open ability slots, holding until Emir’s next venture).\nHunter’s Road IV: 24/75 iron-rank kills.\nUpstream: Emir joins the shard hunt after the contest; no going upstream before he says go.\nMarble pouch: paid 480 iron to Neil; 100 iron-rank replenishing marbles, pickup at the Magic Society tomorrow afternoon (Clive holds the claim slip; Neil still wants a drink).\nDinner: catered dinner at Emir’s palace in about 30 minutes.\nSeven: note left with Aurel (back safe, hope she’s well, will visit); her reply goes by runner to the cloud palace.\n",
+  "next": "Farrah’s wake: Nate promised Gary food and drinks to honour her back in Greenstone.\nAwakening Stone of Persistence and Awakening Stone of the Pursuit in the guest-suite chest (4 open ability slots, holding until Emir’s next venture).\nHunter’s Road IV: 24/75 iron-rank kills.\nUpstream: Emir joins the shard hunt after the contest; no going upstream before he says go.\nSeven: letter invites him to the Gilded Heron, day 163, sixth bell (letter left on the suite table).\nToday: Emir’s welcome reception on the lower terrace at third bell, after the foreign teams dock.\nNeil: still wants that drink.",
   "about": "Nate Maray's campaign sheet. Edit this file after each scene and set rev to a new string. Equip, loadouts, and pinned tabs stay on the phone. See DATA_SCHEMA.md.",
   "coins": "0 silver · 10936 iron · 330 lesser",
   "racial": [
@@ -5346,21 +5354,21 @@
   "vitals": [
     {
       "pct": 100,
-      "note": "Full; rested after a full night’s sleep; nothing active.",
+      "note": "Full; rested after a full night’s sleep.",
       "tone": "health",
       "label": "HEALTH",
       "value": "100%"
     },
     {
-      "pct": 74,
-      "note": "Stormveil dismissed; Squalls and an Arc Step spent on the glide to the palace. Recovering.",
+      "pct": 98,
+      "note": "Starfall Feast on the scorched 40-ft dummy (net -2% after its restore).",
       "tone": "mana",
       "label": "MANA",
-      "value": 74
+      "value": "98%"
     },
     {
       "pct": 100,
-      "note": "Momentum 4.",
+      "note": "Full via Second Wind. Momentum 0.",
       "tone": "stamina",
       "label": "STAMINA",
       "value": "100%"
@@ -5435,7 +5443,7 @@
     }
   ],
   "identity": {
-    "asOf": "Evening, day 161 in this world, at dinner in Emir’s cloud palace",
+    "asOf": "Mid-afternoon, day 162 in this world, in Emir's training yard",
     "name": "Nate Maray",
     "rank": "Iron rank",
     "slots": [
@@ -5463,7 +5471,7 @@
     "kicker": "AETHER SYSTEM · OUTWORLDER",
     "essenceLine": "4 of 4 essences"
   },
-  "location": "Seated at the courtyard garden dinner table in Emir’s cloud palace; evening, day 161.",
+  "location": "Emir's cloud palace training yard, demonstrating homing throws for Humphrey's team and the five Vitesse Remore Academy iron-rankers.",
   "missions": [
     {
       "kind": "SYSTEM",
@@ -6183,10 +6191,10 @@
     }
   ],
   "worldTime": {
-    "day": 161,
-    "time": "Evening",
-    "detail": "Dinner in the courtyard garden of Emir’s cloud palace",
-    "dayLabel": "161 days in this world"
+    "day": 162,
+    "time": "Mid-afternoon",
+    "detail": "Training yard at Emir's cloud palace, around third bell",
+    "dayLabel": "162 days in this world"
   },
   "abilityMeta": {
     "slotsLabel": "LIGHTNING 4/5 · STAR 4/5 · WIND 4/5 · COMET 4/5 AWAKENED",
