@@ -4113,7 +4113,7 @@
       }
     ]
   },
-  "rev": "2026-11-23-aether-1828",
+  "rev": "2026-11-23-aether-1838",
   "gear": {
     "doll": [
       [
@@ -4219,6 +4219,12 @@
         "name": "Invictus",
         "note": "Bonded iron-rank rare war hammer forged with Gary: Charged (extra lightning on hit) and Return (free; comes back after a hit or at about 100 ft). In hand after the Comet Strike through the near-farm barn loft, morning day 161.",
         "slot": "Main hand"
+      },
+      {
+        "qty": 149,
+        "name": "Crystal wash",
+        "note": "Bought from Jory Tillman's clinic in Old City (day 164, 225 iron for 150 bottles; crates left with Jory). Alchemical cleaning solution that strips dirt, sweat, and grime from skin and gear.",
+        "slot": ""
       }
     ],
     "stored": [
@@ -5179,7 +5185,7 @@
   },
   "next": "Farrah’s wake: Nate promised Gary food and drinks to honour her back in Greenstone.\nAwakening Stone of Persistence and Awakening Stone of the Pursuit in the guest-suite chest (4 open ability slots, holding until Emir’s next venture).\nHunter’s Road IV: 24/75 iron-rank kills.\nUpstream: Emir joins the shard hunt after the contest; no going upstream before he says go.\nSera (Seven): promised to buy her the expensive wine after the iron-rank hunt.\nNeil: still wants that drink.\nHarbour arrival (day 164 afternoon): Gabriel & Arabelle Remore, Farrah’s parents, and Emir’s granddaughter arriving from Vitesse.",
   "about": "Nate Maray's campaign sheet. Edit this file after each scene and set rev to a new string. Equip, loadouts, and pinned tabs stay on the phone. See DATA_SCHEMA.md.",
-  "coins": "0 silver · 11500 iron · 330 lesser",
+  "coins": "0 silver · 11275 iron · 330 lesser",
   "racial": [
     {
       "name": "Relentless Momentum",
@@ -5271,15 +5277,15 @@
       "value": "100%"
     },
     {
-      "pct": 90,
-      "note": "Used Arc Step twice (-10% mana total) during morning positioning drills.",
+      "pct": 100,
+      "note": "Full; passive recovery during walk to Old City.",
       "tone": "mana",
       "label": "MANA",
-      "value": "90%"
+      "value": "100%"
     },
     {
       "pct": 100,
-      "note": "Full. Momentum 2.",
+      "note": "Full; recovered during the walk back from Old City. Momentum 0.",
       "tone": "stamina",
       "label": "STAMINA",
       "value": "100%"
@@ -5354,7 +5360,7 @@
     }
   ],
   "identity": {
-    "asOf": "Morning, day 164 in this world, Emir's cloud palace training yard",
+    "asOf": "Noon, day 164 in this world, cloud palace dining hall",
     "name": "Nate Maray",
     "rank": "Iron rank",
     "slots": [
@@ -5382,7 +5388,7 @@
     "kicker": "AETHER SYSTEM · OUTWORLDER",
     "essenceLine": "4 of 4 essences"
   },
-  "location": "Training yard of Emir's cloud palace on Greenstone Island, wrapping up light morning drills before washing up and heading to Greenstone Harbour after lunch.",
+  "location": "Dining hall of Emir's cloud palace on Greenstone Island, at noon lunch with Humphrey, Clive, Neil, Sophie, Belinda, and Jason.",
   "missions": [
     {
       "kind": "SYSTEM",
@@ -5939,7 +5945,7 @@
       },
       "detail": "Mark a creature or object you can see with [Starlit]. You always sense its direction and distance through obstacles, out to about 3,300 ft. One mark at a time. Weapons you throw at it curve toward it, and each thrown hit inflicts [Starweight]. Cost: Very low mana [2%]. Cooldown: None.",
       "essence": "Star",
-      "progress": 49
+      "progress": 52
     },
     {
       "tag": "Wind · Special attack (wind, area)",
@@ -6051,7 +6057,7 @@
       },
       "detail": "You move faster while moving toward your [Starlit] target, and your [Momentum] doesn't fade while you do. Each thrown weapon that hits your [Starlit] target grants [Momentum]. Cost: None. Cooldown: None.",
       "essence": "Comet",
-      "progress": 28
+      "progress": 32
     },
     {
       "tag": "Comet · Spell (fire, light, execute)",
@@ -6103,8 +6109,8 @@
   ],
   "worldTime": {
     "day": 164,
-    "time": "Morning",
-    "detail": "Morning; wrapping up light morning drills in Emir's cloud palace training yard",
+    "time": "Noon",
+    "detail": "Noon lunch in the cloud palace dining hall with Humphrey, Clive, Neil, Sophie, Belinda, and Jason",
     "dayLabel": "164 days in this world"
   },
   "abilityMeta": {
