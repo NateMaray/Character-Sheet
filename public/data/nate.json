@@ -4113,7 +4113,7 @@
       }
     ]
   },
-  "rev": "2026-11-23-aether-1839",
+  "rev": "2026-11-23-aether-1854",
   "gear": {
     "doll": [
       [
@@ -5271,21 +5271,21 @@
   "vitals": [
     {
       "pct": 100,
-      "note": "Full; rested after a full night’s sleep.",
+      "note": "Full; minor spar bruises healed.",
       "tone": "health",
       "label": "HEALTH",
       "value": "100%"
     },
     {
       "pct": 100,
-      "note": "Full; passive recovery during walk to Old City.",
+      "note": "Full.",
       "tone": "mana",
       "label": "MANA",
       "value": "100%"
     },
     {
       "pct": 100,
-      "note": "Full; recovered during the walk back from Old City. Momentum 0.",
+      "note": "Full. Momentum 0.",
       "tone": "stamina",
       "label": "STAMINA",
       "value": "100%"
@@ -5360,7 +5360,7 @@
     }
   ],
   "identity": {
-    "asOf": "Afternoon, day 164 in this world, Greenstone Harbour (Pier Four)",
+    "asOf": "Afternoon, day 164 in this world, cloud palace guest-wing terrace",
     "name": "Nate Maray",
     "rank": "Iron rank",
     "slots": [
@@ -5388,7 +5388,7 @@
     "kicker": "AETHER SYSTEM · OUTWORLDER",
     "essenceLine": "4 of 4 essences"
   },
-  "location": "Greenstone Harbour, 60 feet from the head of Pier Four with the team as the Vitesse ship glides into the berth.",
+  "location": "Guest-wing terrace of Emir's cloud palace on Greenstone Island, back upstairs after sparring with Gabriel Remore.",
   "missions": [
     {
       "kind": "SYSTEM",
@@ -5934,7 +5934,7 @@
       },
       "detail": "Dissolve into lightning and reappear at a point in line of sight up to about 60 ft away. Enemies in the path take lightning damage and gain [Static Charge]. Each use grants an instance of [Momentum]. Cannot carry passengers. Cost: Low mana [4%]. Cooldown: None.",
       "essence": "Lightning",
-      "progress": 22
+      "progress": 23
     },
     {
       "tag": "Star · Special ability (star, mark, tracking)",
@@ -5956,7 +5956,7 @@
       },
       "detail": "A hard blast of wind in a cone out to about 15 ft shoves everything back and off balance, knocking down lighter targets and deflecting projectiles. Fire it behind you to launch yourself up or forward and gain [Momentum]. Cost: Low mana [5%]. Cooldown: 6 seconds.",
       "essence": "Wind",
-      "progress": 25
+      "progress": 26
     },
     {
       "tag": "Comet · Special attack (melee, thrown, fire, light)",
@@ -5967,7 +5967,7 @@
       },
       "detail": "Your weapon, fist or thrown weapon ignites with a comet trail. The strike consumes all your [Momentum], dealing extra damage for each, and inflicts [Comet Burn]. Cost: Low mana [6%] and low stamina [5%]. Cooldown: 6 seconds.",
       "essence": "Comet",
-      "progress": 59
+      "progress": 61
     },
     {
       "tag": "Star · Conjuration (star, light, healing)",
@@ -5990,7 +5990,7 @@
       },
       "detail": "Pull the thin, fast wind of the open sky down into a roaring column about 30 ft across over a point within about 60 ft; you can move it at walking pace with focus. Within it you gain [Momentum] twice as fast, and enemies fight shearing gusts that spoil their footing and ranged attacks. Clear air, no cloud or rain. Cost: Moderate mana [10%], then very low mana [1%] every 10 seconds. Cooldown: 30 seconds after it ends.",
       "essence": "Wind",
-      "progress": 38
+      "progress": 40
     },
     {
       "tag": "Wind · Conjuration (wind, storm, lightning, movement)",
@@ -6046,7 +6046,7 @@
       },
       "detail": "Consuming [Momentum] restores 2% mana and 2% stamina per instance. While you're moving, your natural mana and stamina recovery is as fast as at rest. Cost: None. Cooldown: None.",
       "essence": "Wind",
-      "progress": 29
+      "progress": 31
     },
     {
       "tag": "Comet · Special ability (movement, hunt)",
@@ -6057,7 +6057,7 @@
       },
       "detail": "You move faster while moving toward your [Starlit] target, and your [Momentum] doesn't fade while you do. Each thrown weapon that hits your [Starlit] target grants [Momentum]. Cost: None. Cooldown: None.",
       "essence": "Comet",
-      "progress": 32
+      "progress": 34
     },
     {
       "tag": "Comet · Spell (fire, light, execute)",
@@ -6104,13 +6104,13 @@
       },
       "detail": "Channel lightning through your body for as long as you sustain it: sharply faster movement, reflexes and attacks, and extra lightning damage on your strikes. Cost: Low mana [5%] to start, then low mana [3%] and very low stamina [2%] every 10 seconds. Cooldown: 30 seconds after it ends.",
       "essence": "Lightning",
-      "progress": 41
+      "progress": 42
     }
   ],
   "worldTime": {
     "day": 164,
     "time": "Afternoon",
-    "detail": "Early afternoon at Greenstone Harbour, 60 ft from the head of Pier Four as the Vitesse ship glides into berth",
+    "detail": "Afternoon on Emir's cloud palace guest-wing terrace after sparring with Gabriel Remore",
     "dayLabel": "164 days in this world"
   },
   "abilityMeta": {
