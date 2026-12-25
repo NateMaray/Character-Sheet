@@ -4113,7 +4113,7 @@
       }
     ]
   },
-  "rev": "2026-11-23-aether-1838",
+  "rev": "2026-11-23-aether-1839",
   "gear": {
     "doll": [
       [
@@ -5360,7 +5360,7 @@
     }
   ],
   "identity": {
-    "asOf": "Noon, day 164 in this world, cloud palace dining hall",
+    "asOf": "Afternoon, day 164 in this world, Greenstone Harbour (Pier Four)",
     "name": "Nate Maray",
     "rank": "Iron rank",
     "slots": [
@@ -5388,7 +5388,7 @@
     "kicker": "AETHER SYSTEM · OUTWORLDER",
     "essenceLine": "4 of 4 essences"
   },
-  "location": "Dining hall of Emir's cloud palace on Greenstone Island, at noon lunch with Humphrey, Clive, Neil, Sophie, Belinda, and Jason.",
+  "location": "Greenstone Harbour, 60 feet from the head of Pier Four with the team as the Vitesse ship glides into the berth.",
   "missions": [
     {
       "kind": "SYSTEM",
@@ -6109,8 +6109,8 @@
   ],
   "worldTime": {
     "day": 164,
-    "time": "Noon",
-    "detail": "Noon lunch in the cloud palace dining hall with Humphrey, Clive, Neil, Sophie, Belinda, and Jason",
+    "time": "Afternoon",
+    "detail": "Early afternoon at Greenstone Harbour, 60 ft from the head of Pier Four as the Vitesse ship glides into berth",
     "dayLabel": "164 days in this world"
   },
   "abilityMeta": {
