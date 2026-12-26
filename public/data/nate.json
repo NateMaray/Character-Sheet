@@ -4113,7 +4113,7 @@
       }
     ]
   },
-  "rev": "2026-11-23-aether-1854",
+  "rev": "2026-11-23-aether-1862",
   "gear": {
     "doll": [
       [
@@ -4544,6 +4544,10 @@
         "empty": "empty",
         "clothes": [
           {
+            "name": "Gilbert's bespoke armour set",
+            "slot": "Outfit"
+          },
+          {
             "name": "Tracker's Fang Pendant",
             "slot": "Neck"
           },
@@ -4556,21 +4560,12 @@
             "slot": "Neck"
           },
           {
-            "name": "Strider's Pin",
-            "slot": "Torso"
-          },
-          {
             "name": "Desert-Walker's Cooling Band",
             "slot": "Wrist"
           },
           {
             "name": "Mirehide Wraps",
             "slot": "Hands"
-          },
-          {
-            "name": "Gilbert's bespoke armour set",
-            "note": "Bespoke, by Bert at Gilbert's Resilient Attire (day 68). Midnight-blue wrap vest with silver piping, high collar and skirted tassets to mid-thigh; dark brown leather crossing straps and belts with silver buckles; steel-grey undershirt with faint silver weave; loose charcoal trousers; wrapped dark brown leather forearm bracers trimmed in silver (Bert's gift, free). Heat and shock resistant, self-mending, near coat-level protection, lighter than it looks. Paid in full: 50 iron (47 balance plus 3 tip), day 68.",
-            "slot": "Outfit"
           },
           {
             "name": "Quiet-Step boot wraps (iron rank)",
@@ -5271,21 +5266,21 @@
   "vitals": [
     {
       "pct": 100,
-      "note": "Full; minor spar bruises healed.",
+      "note": "Full; rested after a full night's sleep.",
       "tone": "health",
       "label": "HEALTH",
       "value": "100%"
     },
     {
       "pct": 100,
-      "note": "Full.",
+      "note": "Full; rested after a full night's sleep.",
       "tone": "mana",
       "label": "MANA",
       "value": "100%"
     },
     {
       "pct": 100,
-      "note": "Full. Momentum 0.",
+      "note": "Full; rested after a full night's sleep. Momentum 0.",
       "tone": "stamina",
       "label": "STAMINA",
       "value": "100%"
@@ -5360,7 +5355,7 @@
     }
   ],
   "identity": {
-    "asOf": "Afternoon, day 164 in this world, cloud palace guest-wing terrace",
+    "asOf": "Dawn, day 165 in this world, guest-wing dining room",
     "name": "Nate Maray",
     "rank": "Iron rank",
     "slots": [
@@ -5388,7 +5383,7 @@
     "kicker": "AETHER SYSTEM · OUTWORLDER",
     "essenceLine": "4 of 4 essences"
   },
-  "location": "Guest-wing terrace of Emir's cloud palace on Greenstone Island, back upstairs after sparring with Gabriel Remore.",
+  "location": "Guest-wing dining room of Emir’s cloud palace on Greenstone Island at early dawn, finishing breakfast with Gabriel Remore in his bespoke armour loadout.",
   "missions": [
     {
       "kind": "SYSTEM",
@@ -6108,10 +6103,10 @@
     }
   ],
   "worldTime": {
-    "day": 164,
-    "time": "Afternoon",
-    "detail": "Afternoon on Emir's cloud palace guest-wing terrace after sparring with Gabriel Remore",
-    "dayLabel": "164 days in this world"
+    "day": 165,
+    "time": "Dawn",
+    "detail": "Early dawn (~5:55 AM) in the guest-wing dining room of Emir’s cloud palace",
+    "dayLabel": "165 days in this world"
   },
   "abilityMeta": {
     "slotsLabel": "LIGHTNING 4/5 · STAR 4/5 · WIND 4/5 · COMET 4/5 AWAKENED",
