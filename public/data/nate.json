@@ -4113,7 +4113,7 @@
       }
     ]
   },
-  "rev": "2026-11-23-aether-1902",
+  "rev": "2026-11-23-aether-1903",
   "gear": {
     "doll": [
       [
@@ -4615,7 +4615,7 @@
         "empty": ""
       },
       {
-        "qty": 100,
+        "qty": 92,
         "name": "Replenishing Marble Pouch",
         "note": "Iron rank. Custom Magic Society commission (Master Vellen; 480 iron via Neil). Dark leather, brass belt clasp, silver-thread drawstring vent. Holds 100 dense slate-grey conjured marbles, 3/4 inch across; rapid consecutive draws without heating; refills empty to full in under a minute. Drawn marbles dissolve to mist after about 10 minutes.",
         "slot": "Off hand",
@@ -5197,7 +5197,7 @@
       }
     ]
   },
-  "next": "Beneath the Lake: inside the City of Fallen Echoes (Order of the Reaper’s astral space) on a dark grey brick arrival tower with Jason and Sophie; regroup with Humphrey, Clive, and Neil and complete Emir’s open contract.\nFarrah’s wake: Nate promised Gary food and drinks to honour her back in Greenstone.\nAwakening Stone of Persistence and Awakening Stone of the Pursuit in the guest-suite chest (4 open ability slots; holding Lightning slot for a shaping stone).\nHunter’s Road IV: 25/75 iron-rank kills.\nUpstream: Emir joins the shard hunt after the contest; no going upstream before he says go.\nSera (Seven): promised to buy her the expensive wine after the iron-rank hunt.\nNeil: still wants that drink.",
+  "next": "Beneath the Lake: inside the City of Fallen Echoes (Order of the Reaper’s astral space) on a dark grey brick arrival tower with Jason and Sophie; regroup with Humphrey, Clive, and Neil and complete Emir’s open contract.\nFarrah’s wake: Nate promised Gary food and drinks to honour her back in Greenstone.\nAwakening Stone of Persistence and Awakening Stone of the Pursuit in the guest-suite chest (4 open ability slots; holding Lightning slot for a shaping stone).\nHunter’s Road IV: 26/75 iron-rank kills.\nUpstream: Emir joins the shard hunt after the contest; no going upstream before he says go.\nSera (Seven): promised to buy her the expensive wine after the iron-rank hunt.\nNeil: still wants that drink.",
   "about": "Nate Maray's campaign sheet. Edit this file after each scene and set rev to a new string. Equip, loadouts, and pinned tabs stay on the phone. See DATA_SCHEMA.md.",
   "coins": "0 silver · 11373 iron · 330 lesser",
   "racial": [
@@ -5285,7 +5285,7 @@
   "vitals": [
     {
       "pct": 100,
-      "note": "Full; fighting second Spotted Tree Cat in the City of Fallen Echoes.",
+      "note": "Full; Spotted Tree Cat ambush cleared in the City of Fallen Echoes.",
       "tone": "health",
       "label": "HEALTH",
       "value": "100%"
@@ -5299,7 +5299,7 @@
     },
     {
       "pct": 100,
-      "note": "Full. Momentum 2 (+1 Quarry's Wake on Invictus hit, +1 Arc Step).",
+      "note": "Full. Momentum 9 (+1 Invictus hit, +1 Arc Step, +7 marble volley hits via Quarry's Wake).",
       "tone": "stamina",
       "label": "STAMINA",
       "value": "100%"
@@ -5402,7 +5402,7 @@
     "kicker": "AETHER SYSTEM · OUTWORLDER",
     "essenceLine": "4 of 4 essences"
   },
-  "location": "Overgrown boulevard five minutes inland from Gate Tower Three in the City of Fallen Echoes with Jason and Sophie; fighting two iron-rank Spotted Tree Cats.",
+  "location": "Overgrown boulevard five minutes inland from Gate Tower Three in the City of Fallen Echoes with Jason and Sophie; two iron-rank Spotted Tree Cats slain (Nate's kill unlooted).",
   "missions": [
     {
       "kind": "SYSTEM",
@@ -5461,7 +5461,7 @@
     {
       "kind": "SYSTEM",
       "name": "Hunter's Road IV",
-      "detail": "Landed late morning day 152 at the leaning tree on the stream below Danielle's camp. Objective: slay one-star monsters 25/75 (25: iron-rank shab, Sky Scar Lake outer air-dome ruins, morning day 168, Star Mark, Arc Step and marble volleys; 24: margoll in the near-farm barn hay loft past the northern delta, morning day 161, Star Mark, Overcharge, Arc Step and a Comet Strike with Invictus (Dog Days); 23: margoll at the heidel tether rail, near farm past the northern delta, morning day 161, Star Mark, Arc Step and six returning Invictus throws (Dog Days); 22: limping margoll pinned by Abyssal Star’s Starweight, field north of the far farm past the northern delta, morning day 161, 14-Momentum Comet Strike (Dog Days); 21: margoll (second fleeing one, pinned in Abyssal Star), field north of the far farm past the northern delta, morning day 161, Star Mark then five returning Invictus throws (Dog Days); 20: scarred margoll pack leader, far farm yard past the northern delta, morning day 161, Storm Fall: Star Mark, eleven Arc Steps with Invictus throws in High Wind, 42-Momentum Comet Strike (Dog Days); 19: margoll, far farm yard past the northern delta, morning day 161, Arc Step straight up and a 22-Momentum Comet Strike with Invictus (Dog Days); 18: margoll, far farm yard past the northern delta, morning day 161, Star Mark, Arc Step and twenty point-blank pebbles (Dog Days); 17: iron-rank bog shambler, old drainage ditch east of the Tallis farm, morning day 160, eleven Arc Step and thrown Invictus passes in High Wind, Comet Strike blew its top half apart, then a thrown Invictus smashed its sinking core; 16: iron-rank flanard, wood-mill plantation forest, mid-afternoon day 159, crippled by Invictus, Star Marked and Exposed by Starward Gaze, pinned under eight Starweight pebbles, then finished by four thrown at once; 15: iron-rank flanard, wood-mill plantation forest, mid-afternoon day 159, Comet Strike on about 66 Momentum obliterated it; 14: iron-rank flanard, wood-mill plantation forest, mid-afternoon day 159, Squall launch into the cluster and an Invictus blow that caved its skull; 13: iron-rank flanard, wood-mill plantation forest, mid-afternoon day 159, Harbinger aura out, Invictus swapped in and an uppercut; 12: iron-rank flanard, wood-mill plantation forest, mid-afternoon day 159, Arc Step and Star Mark, then four thrown Invictus hits with lightning, the last to the skull; 11: iron-rank flanard, wood-mill plantation forest, mid-afternoon day 159, Overcharge and High Wind, Star Mark and Arc Step through it, thrown Invictus to the spine, then blue-ball Starweight bounces until crushed; 10: runt iron-rank tusk-boar, about 2 ft at the shoulder, Tolley orchard, night day 157, Star Mark, Stormveil Shed sprint and one Invictus smash to the head; 9: iron-rank tusk-boar pack leader, six feet at the shoulder, farmstead orchard, day 157, Star Mark, Arc Step through it, six Invictus hits while circling, then Overcharge and a thrown Comet Strike on 29 Momentum; 8: third iron-rank tusk-boar in the farmstead orchard, day 157, Star Mark and five Invictus throws while slow-falling under Stormveil; 7: second iron-rank tusk-boar in the farmstead orchard, day 157, Constellation motes and Invictus throws, then a Stormveil flip and an Invictus skull-crush from above; 6: iron-rank tusk-boar in the farmstead orchard, day 157, Star Mark, two Arc Steps and five thrown Invictus hits; 5: iron-rank 18 ft eel-like swimmer wearing a wire band, thrown Comet Strike and Gatling Hammer from the cliff top, then Arc Step through it and an Invictus smash to the head, cove shallows on the second eastern island, morning day 154; 4: iron-rank shell-back on the second eastern island's shore east of the black rock spur, thrown Comet Strike and Gatling Hammer cracked its shell, finished bleeding out from Kessler's neck cut, morning day 154; 3: iron-rank sea snake in the channel between the first and second eastern islands, Constellation, Thunderhead and a thrown Comet Strike, then Arc Step and a downward Invictus throw, morning day 154; 2: auraless grey stream creature at the dead-tree pool, Arc Step plus Comet Strike to the skull, then Starfall Feast and a downward Invictus swing, beside Harl, dawn day 153; 1: auraless grey eyeless stream creature, rowboat-long, thrown Comet Strike then three thrown Invictus hits, shallows below Danielle's river camp, early afternoon day 152). Rewards on completion: 750 iron spirit coins, 2 Lightning Quintessence, 1 Wind Quintessence, 1 Awakening Stone, and an iron-rank equipment item.",
+      "detail": "Landed late morning day 152 at the leaning tree on the stream below Danielle's camp. Objective: slay one-star monsters 26/75 (26: iron-rank Spotted Tree Cat, overgrown boulevard inland from Gate Tower Three in the City of Fallen Echoes, morning day 168, Star Mark, thrown Invictus, Arc Step and an 8-marble volley with 7 hits; 25: iron-rank shab, Sky Scar Lake outer air-dome ruins, morning day 168, Star Mark, Arc Step and marble volleys; 24: margoll in the near-farm barn hay loft past the northern delta, morning day 161, Star Mark, Overcharge, Arc Step and a Comet Strike with Invictus (Dog Days); 23: margoll at the heidel tether rail, near farm past the northern delta, morning day 161, Star Mark, Arc Step and six returning Invictus throws (Dog Days); 22: limping margoll pinned by Abyssal Star’s Starweight, field north of the far farm past the northern delta, morning day 161, 14-Momentum Comet Strike (Dog Days); 21: margoll (second fleeing one, pinned in Abyssal Star), field north of the far farm past the northern delta, morning day 161, Star Mark then five returning Invictus throws (Dog Days); 20: scarred margoll pack leader, far farm yard past the northern delta, morning day 161, Storm Fall: Star Mark, eleven Arc Steps with Invictus throws in High Wind, 42-Momentum Comet Strike (Dog Days); 19: margoll, far farm yard past the northern delta, morning day 161, Arc Step straight up and a 22-Momentum Comet Strike with Invictus (Dog Days); 18: margoll, far farm yard past the northern delta, morning day 161, Star Mark, Arc Step and twenty point-blank pebbles (Dog Days); 17: iron-rank bog shambler, old drainage ditch east of the Tallis farm, morning day 160, eleven Arc Step and thrown Invictus passes in High Wind, Comet Strike blew its top half apart, then a thrown Invictus smashed its sinking core; 16: iron-rank flanard, wood-mill plantation forest, mid-afternoon day 159, crippled by Invictus, Star Marked and Exposed by Starward Gaze, pinned under eight Starweight pebbles, then finished by four thrown at once; 15: iron-rank flanard, wood-mill plantation forest, mid-afternoon day 159, Comet Strike on about 66 Momentum obliterated it; 14: iron-rank flanard, wood-mill plantation forest, mid-afternoon day 159, Squall launch into the cluster and an Invictus blow that caved its skull; 13: iron-rank flanard, wood-mill plantation forest, mid-afternoon day 159, Harbinger aura out, Invictus swapped in and an uppercut; 12: iron-rank flanard, wood-mill plantation forest, mid-afternoon day 159, Arc Step and Star Mark, then four thrown Invictus hits with lightning, the last to the skull; 11: iron-rank flanard, wood-mill plantation forest, mid-afternoon day 159, Overcharge and High Wind, Star Mark and Arc Step through it, thrown Invictus to the spine, then blue-ball Starweight bounces until crushed; 10: runt iron-rank tusk-boar, about 2 ft at the shoulder, Tolley orchard, night day 157, Star Mark, Stormveil Shed sprint and one Invictus smash to the head; 9: iron-rank tusk-boar pack leader, six feet at the shoulder, farmstead orchard, day 157, Star Mark, Arc Step through it, six Invictus hits while circling, then Overcharge and a thrown Comet Strike on 29 Momentum; 8: third iron-rank tusk-boar in the farmstead orchard, day 157, Star Mark and five Invictus throws while slow-falling under Stormveil; 7: second iron-rank tusk-boar in the farmstead orchard, day 157, Constellation motes and Invictus throws, then a Stormveil flip and an Invictus skull-crush from above; 6: iron-rank tusk-boar in the farmstead orchard, day 157, Star Mark, two Arc Steps and five thrown Invictus hits; 5: iron-rank 18 ft eel-like swimmer wearing a wire band, thrown Comet Strike and Gatling Hammer from the cliff top, then Arc Step through it and an Invictus smash to the head, cove shallows on the second eastern island, morning day 154; 4: iron-rank shell-back on the second eastern island's shore east of the black rock spur, thrown Comet Strike and Gatling Hammer cracked its shell, finished bleeding out from Kessler's neck cut, morning day 154; 3: iron-rank sea snake in the channel between the first and second eastern islands, Constellation, Thunderhead and a thrown Comet Strike, then Arc Step and a downward Invictus throw, morning day 154; 2: auraless grey stream creature at the dead-tree pool, Arc Step plus Comet Strike to the skull, then Starfall Feast and a downward Invictus swing, beside Harl, dawn day 153; 1: auraless grey eyeless stream creature, rowboat-long, thrown Comet Strike then three thrown Invictus hits, shallows below Danielle's river camp, early afternoon day 152). Rewards on completion: 750 iron spirit coins, 2 Lightning Quintessence, 1 Wind Quintessence, 1 Awakening Stone, and an iron-rank equipment item.",
       "status": "ACTIVE"
     },
     {
@@ -5965,7 +5965,7 @@
       },
       "detail": "Mark a creature or object you can see with [Starlit]. You always sense its direction and distance through obstacles, out to about 3,300 ft. One mark at a time. Weapons you throw at it curve toward it, and each thrown hit inflicts [Starweight]. Cost: Very low mana [2%]. Cooldown: None.",
       "essence": "Star",
-      "progress": 56
+      "progress": 57
     },
     {
       "tag": "Wind · Special attack (wind, area)",
@@ -6077,7 +6077,7 @@
       },
       "detail": "You move faster while moving toward your [Starlit] target, and your [Momentum] doesn't fade while you do. Each thrown weapon that hits your [Starlit] target grants [Momentum]. Cost: None. Cooldown: None.",
       "essence": "Comet",
-      "progress": 39
+      "progress": 40
     },
     {
       "tag": "Comet · Spell (fire, light, execute)",
@@ -6130,7 +6130,7 @@
   "worldTime": {
     "day": 168,
     "time": "Morning",
-    "detail": "Morning (~8:30 AM), overgrown boulevard inland from Gate Tower Three in the City of Fallen Echoes; ambushed by two iron-rank Spotted Tree Cats",
+    "detail": "Morning (~8:30 AM), overgrown boulevard inland from Gate Tower Three in the City of Fallen Echoes; two iron-rank Spotted Tree Cats slain",
     "dayLabel": "168 days in this world"
   },
   "abilityMeta": {
