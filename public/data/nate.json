@@ -4113,7 +4113,7 @@
       }
     ]
   },
-  "rev": "2026-11-23-aether-1923",
+  "rev": "2026-11-23-aether-1945",
   "gear": {
     "doll": [
       [
@@ -4232,9 +4232,9 @@
         "note": "Consumable (potion), iron rank. Supplied by Clive from the Magic Society as a backup for the Sky Scar Lake dive."
       },
       {
-        "qty": 2,
+        "qty": 19,
         "name": "Monster Core (Iron)",
-        "note": "Iron-rank monster core. Looted from iron-rank shab in the Sky Scar Lake outer air-dome ruins (morning day 168)."
+        "note": "Iron-rank monster cores (shab at Sky Scar Lake, Spotted Tree Cat #2, snake-spider in domed hall, scrap golem in stone workshop, 15x margolls in shadowed stone hall; day 168)."
       },
       {
         "qty": 1,
@@ -4245,6 +4245,26 @@
         "qty": 1,
         "name": "Lesser Miracle Potion",
         "note": "Iron rank, legendary (consumable, potion). Crystal vial filled with faint golden light; granted by Shade for choosing Wisdom in the First Trial (City of Fallen Echoes, morning day 168). Effect: Fully restore health, mana, and stamina (normal and iron-rank only). Magic lingers longer than normal potions, meaning additional recovery items will not be effective for a longer period."
+      },
+      {
+        "qty": 1,
+        "name": "Venom Gland (Iron)",
+        "note": "Iron-rank alchemy reagent (common). Looted from iron-rank snake-spider in the three-storey domed hall, City of Fallen Echoes (midday day 168)."
+      },
+      {
+        "qty": 1,
+        "name": "Metal Quintessence",
+        "note": "Iron-rank quintessence (common). Looted from iron-rank scrap golem in the two-storey stone workshop, City of Fallen Echoes (midday day 168)."
+      },
+      {
+        "qty": 22,
+        "name": "Dog Quintessence",
+        "note": "Iron-rank quintessence (common). Looted from 15x iron-rank margolls in the shadowed stone hall, City of Fallen Echoes (midday day 168)."
+      },
+      {
+        "qty": 3,
+        "name": "Myriad Quintessence",
+        "note": "Iron-rank quintessence (legendary). Looted from 15x iron-rank margolls in the shadowed stone hall, City of Fallen Echoes (midday day 168)."
       }
     ],
     "stored": [
@@ -5203,9 +5223,9 @@
       }
     ]
   },
-  "next": "Beneath the Lake: inside the City of Fallen Echoes (Order of the Reaper’s astral space) on a dark grey brick arrival tower with Jason and Sophie; regroup with Humphrey, Clive, and Neil and complete Emir’s open contract.\nFarrah’s wake: Nate promised Gary food and drinks to honour her back in Greenstone.\nAwakening Stone of Persistence and Awakening Stone of the Pursuit in the guest-suite chest (4 open ability slots; holding Lightning slot for a shaping stone).\nHunter’s Road IV: 26/75 iron-rank kills.\nUpstream: Emir joins the shard hunt after the contest; no going upstream before he says go.\nSera (Seven): promised to buy her the expensive wine after the iron-rank hunt.\nNeil: still wants that drink.",
+  "next": "Beneath the Lake: inside the City of Fallen Echoes (Order of the Reaper’s astral space) with Jason and Sophie (camped at the six-storey barracks); regroup with Humphrey, Clive, and Neil, pass the Courage trial, and complete Emir’s open contract.\nFarrah’s wake: Nate promised Gary food and drinks to honour her back in Greenstone.\nAwakening Stone of Persistence and Awakening Stone of the Pursuit in the guest-suite chest (4 open ability slots; holding Lightning slot for a shaping stone).\nHunter’s Road IV: 43/75 iron-rank kills.\nUpstream: Emir joins the shard hunt after the contest; no going upstream before he says go.\nSera (Seven): promised to buy her the expensive wine after the iron-rank hunt.\nNeil: still wants that drink.",
   "about": "Nate Maray's campaign sheet. Edit this file after each scene and set rev to a new string. Equip, loadouts, and pinned tabs stay on the phone. See DATA_SCHEMA.md.",
-  "coins": "0 silver · 10 bronze · 11489 iron · 330 lesser",
+  "coins": "0 silver · 10 bronze · 11740 iron · 330 lesser",
   "racial": [
     {
       "name": "Relentless Momentum",
@@ -5291,21 +5311,21 @@
   "vitals": [
     {
       "pct": 100,
-      "note": "Full; bronze-rank Siege Golem slain in the six-storey barracks courtyard.",
+      "note": "Full (Stormveil deflected a glancing margoll claw on the stone hall gallery).",
       "tone": "health",
       "label": "HEALTH",
       "value": "100%"
     },
     {
-      "pct": 95,
-      "note": "Stormveil active (cracked dome rim of the three-storey hall).",
+      "pct": 100,
+      "note": "Full (Starfall Feast restored mana via Comet Burn; Abyssal Star collapsed; Stormveil, Harbinger, and Overcharge active).",
       "tone": "mana",
       "label": "MANA",
-      "value": "95%"
+      "value": "100%"
     },
     {
       "pct": 100,
-      "note": "Full (natural recovery while standing watch). Momentum 0.",
+      "note": "Full. Momentum 0.",
       "tone": "stamina",
       "label": "STAMINA",
       "value": "100%"
@@ -5408,7 +5428,7 @@
     "kicker": "AETHER SYSTEM · OUTWORLDER",
     "essenceLine": "4 of 4 essences"
   },
-  "location": "Cracked dome rim of a three-storey hall ~180 ft across the boulevard from the barracks camp with Jason; an iron-rank snake-spider guards a pulsing awakening stone 15 ft below (Stormveil active).",
+  "location": "Sunlit street outside the shadowed stone hall in the City of Fallen Echoes, heading inland toward the central spires with Jason and Sophie after looting all 15 solo margoll kills (Stormveil, Harbinger, Overcharge active).",
   "missions": [
     {
       "kind": "SYSTEM",
@@ -5467,7 +5487,7 @@
     {
       "kind": "SYSTEM",
       "name": "Hunter's Road IV",
-      "detail": "Landed late morning day 152 at the leaning tree on the stream below Danielle's camp. Objective: slay one-star monsters 26/75 (26: iron-rank Spotted Tree Cat, overgrown boulevard inland from Gate Tower Three in the City of Fallen Echoes, morning day 168, Star Mark, thrown Invictus, Arc Step and an 8-marble volley with 7 hits; 25: iron-rank shab, Sky Scar Lake outer air-dome ruins, morning day 168, Star Mark, Arc Step and marble volleys; 24: margoll in the near-farm barn hay loft past the northern delta, morning day 161, Star Mark, Overcharge, Arc Step and a Comet Strike with Invictus (Dog Days); 23: margoll at the heidel tether rail, near farm past the northern delta, morning day 161, Star Mark, Arc Step and six returning Invictus throws (Dog Days); 22: limping margoll pinned by Abyssal Star’s Starweight, field north of the far farm past the northern delta, morning day 161, 14-Momentum Comet Strike (Dog Days); 21: margoll (second fleeing one, pinned in Abyssal Star), field north of the far farm past the northern delta, morning day 161, Star Mark then five returning Invictus throws (Dog Days); 20: scarred margoll pack leader, far farm yard past the northern delta, morning day 161, Storm Fall: Star Mark, eleven Arc Steps with Invictus throws in High Wind, 42-Momentum Comet Strike (Dog Days); 19: margoll, far farm yard past the northern delta, morning day 161, Arc Step straight up and a 22-Momentum Comet Strike with Invictus (Dog Days); 18: margoll, far farm yard past the northern delta, morning day 161, Star Mark, Arc Step and twenty point-blank pebbles (Dog Days); 17: iron-rank bog shambler, old drainage ditch east of the Tallis farm, morning day 160, eleven Arc Step and thrown Invictus passes in High Wind, Comet Strike blew its top half apart, then a thrown Invictus smashed its sinking core; 16: iron-rank flanard, wood-mill plantation forest, mid-afternoon day 159, crippled by Invictus, Star Marked and Exposed by Starward Gaze, pinned under eight Starweight pebbles, then finished by four thrown at once; 15: iron-rank flanard, wood-mill plantation forest, mid-afternoon day 159, Comet Strike on about 66 Momentum obliterated it; 14: iron-rank flanard, wood-mill plantation forest, mid-afternoon day 159, Squall launch into the cluster and an Invictus blow that caved its skull; 13: iron-rank flanard, wood-mill plantation forest, mid-afternoon day 159, Harbinger aura out, Invictus swapped in and an uppercut; 12: iron-rank flanard, wood-mill plantation forest, mid-afternoon day 159, Arc Step and Star Mark, then four thrown Invictus hits with lightning, the last to the skull; 11: iron-rank flanard, wood-mill plantation forest, mid-afternoon day 159, Overcharge and High Wind, Star Mark and Arc Step through it, thrown Invictus to the spine, then blue-ball Starweight bounces until crushed; 10: runt iron-rank tusk-boar, about 2 ft at the shoulder, Tolley orchard, night day 157, Star Mark, Stormveil Shed sprint and one Invictus smash to the head; 9: iron-rank tusk-boar pack leader, six feet at the shoulder, farmstead orchard, day 157, Star Mark, Arc Step through it, six Invictus hits while circling, then Overcharge and a thrown Comet Strike on 29 Momentum; 8: third iron-rank tusk-boar in the farmstead orchard, day 157, Star Mark and five Invictus throws while slow-falling under Stormveil; 7: second iron-rank tusk-boar in the farmstead orchard, day 157, Constellation motes and Invictus throws, then a Stormveil flip and an Invictus skull-crush from above; 6: iron-rank tusk-boar in the farmstead orchard, day 157, Star Mark, two Arc Steps and five thrown Invictus hits; 5: iron-rank 18 ft eel-like swimmer wearing a wire band, thrown Comet Strike and Gatling Hammer from the cliff top, then Arc Step through it and an Invictus smash to the head, cove shallows on the second eastern island, morning day 154; 4: iron-rank shell-back on the second eastern island's shore east of the black rock spur, thrown Comet Strike and Gatling Hammer cracked its shell, finished bleeding out from Kessler's neck cut, morning day 154; 3: iron-rank sea snake in the channel between the first and second eastern islands, Constellation, Thunderhead and a thrown Comet Strike, then Arc Step and a downward Invictus throw, morning day 154; 2: auraless grey stream creature at the dead-tree pool, Arc Step plus Comet Strike to the skull, then Starfall Feast and a downward Invictus swing, beside Harl, dawn day 153; 1: auraless grey eyeless stream creature, rowboat-long, thrown Comet Strike then three thrown Invictus hits, shallows below Danielle's river camp, early afternoon day 152). Rewards on completion: 750 iron spirit coins, 2 Lightning Quintessence, 1 Wind Quintessence, 1 Awakening Stone, and an iron-rank equipment item.",
+      "detail": "Landed late morning day 152 at the leaning tree on the stream below Danielle's camp. Objective: slay one-star monsters 43/75 (37–43: seven iron-rank margolls on the stone hall 2nd-storey gallery in the City of Fallen Echoes, midday day 168, one via Starfall Feast execute and six crushed by collapsing Abyssal Star with stacked Starweight; 31–36: six iron-rank margolls on the stone hall 2nd-storey gallery in the City of Fallen Echoes, midday day 168, two dazed on the stairs with Charged Invictus and four inside Abyssal Star with a 35-Momentum Comet Strike; 29–30: two iron-rank margolls on the stone hall gallery steps in the City of Fallen Echoes, midday day 168, Overcharge and two Charged Invictus swings; 28: iron-rank scrap golem, two-storey stone workshop down the boulevard from the domed hall in the City of Fallen Echoes, midday day 168, Arc Step, 1-Momentum Comet Strike marble, and three rapid Charged Invictus throws; 27: iron-rank snake-spider, three-storey domed hall across the boulevard from the barracks camp in the City of Fallen Echoes, midday day 168, Star Mark, Arc Step, and two 16-marble volleys from above (26 hits total); 26: iron-rank Spotted Tree Cat, overgrown boulevard inland from Gate Tower Three in the City of Fallen Echoes, morning day 168, Star Mark, thrown Invictus, Arc Step and an 8-marble volley with 7 hits; 25: iron-rank shab, Sky Scar Lake outer air-dome ruins, morning day 168, Star Mark, Arc Step and marble volleys; 24: margoll in the near-farm barn hay loft past the northern delta, morning day 161, Star Mark, Overcharge, Arc Step and a Comet Strike with Invictus (Dog Days); 23: margoll at the heidel tether rail, near farm past the northern delta, morning day 161, Star Mark, Arc Step and six returning Invictus throws (Dog Days); 22: limping margoll pinned by Abyssal Star’s Starweight, field north of the far farm past the northern delta, morning day 161, 14-Momentum Comet Strike (Dog Days); 21: margoll (second fleeing one, pinned in Abyssal Star), field north of the far farm past the northern delta, morning day 161, Star Mark then five returning Invictus throws (Dog Days); 20: scarred margoll pack leader, far farm yard past the northern delta, morning day 161, Storm Fall: Star Mark, eleven Arc Steps with Invictus throws in High Wind, 42-Momentum Comet Strike (Dog Days); 19: margoll, far farm yard past the northern delta, morning day 161, Arc Step straight up and a 22-Momentum Comet Strike with Invictus (Dog Days); 18: margoll, far farm yard past the northern delta, morning day 161, Star Mark, Arc Step and twenty point-blank pebbles (Dog Days); 17: iron-rank bog shambler, old drainage ditch east of the Tallis farm, morning day 160, eleven Arc Step and thrown Invictus passes in High Wind, Comet Strike blew its top half apart, then a thrown Invictus smashed its sinking core; 16: iron-rank flanard, wood-mill plantation forest, mid-afternoon day 159, crippled by Invictus, Star Marked and Exposed by Starward Gaze, pinned under eight Starweight pebbles, then finished by four thrown at once; 15: iron-rank flanard, wood-mill plantation forest, mid-afternoon day 159, Comet Strike on about 66 Momentum obliterated it; 14: iron-rank flanard, wood-mill plantation forest, mid-afternoon day 159, Squall launch into the cluster and an Invictus blow that caved its skull; 13: iron-rank flanard, wood-mill plantation forest, mid-afternoon day 159, Harbinger aura out, Invictus swapped in and an uppercut; 12: iron-rank flanard, wood-mill plantation forest, mid-afternoon day 159, Arc Step and Star Mark, then four thrown Invictus hits with lightning, the last to the skull; 11: iron-rank flanard, wood-mill plantation forest, mid-afternoon day 159, Overcharge and High Wind, Star Mark and Arc Step through it, thrown Invictus to the spine, then blue-ball Starweight bounces until crushed; 10: runt iron-rank tusk-boar, about 2 ft at the shoulder, Tolley orchard, night day 157, Star Mark, Stormveil Shed sprint and one Invictus smash to the head; 9: iron-rank tusk-boar pack leader, six feet at the shoulder, farmstead orchard, day 157, Star Mark, Arc Step through it, six Invictus hits while circling, then Overcharge and a thrown Comet Strike on 29 Momentum; 8: third iron-rank tusk-boar in the farmstead orchard, day 157, Star Mark and five Invictus throws while slow-falling under Stormveil; 7: second iron-rank tusk-boar in the farmstead orchard, day 157, Constellation motes and Invictus throws, then a Stormveil flip and an Invictus skull-crush from above; 6: iron-rank tusk-boar in the farmstead orchard, day 157, Star Mark, two Arc Steps and five thrown Invictus hits; 5: iron-rank 18 ft eel-like swimmer wearing a wire band, thrown Comet Strike and Gatling Hammer from the cliff top, then Arc Step through it and an Invictus smash to the head, cove shallows on the second eastern island, morning day 154; 4: iron-rank shell-back on the second eastern island's shore east of the black rock spur, thrown Comet Strike and Gatling Hammer cracked its shell, finished bleeding out from Kessler's neck cut, morning day 154; 3: iron-rank sea snake in the channel between the first and second eastern islands, Constellation, Thunderhead and a thrown Comet Strike, then Arc Step and a downward Invictus throw, morning day 154; 2: auraless grey stream creature at the dead-tree pool, Arc Step plus Comet Strike to the skull, then Starfall Feast and a downward Invictus swing, beside Harl, dawn day 153; 1: auraless grey eyeless stream creature, rowboat-long, thrown Comet Strike then three thrown Invictus hits, shallows below Danielle's river camp, early afternoon day 152). Rewards on completion: 750 iron spirit coins, 2 Lightning Quintessence, 1 Wind Quintessence, 1 Awakening Stone, and an iron-rank equipment item.",
       "status": "ACTIVE"
     },
     {
@@ -5960,7 +5980,7 @@
       },
       "detail": "Dissolve into lightning and reappear at a point in line of sight up to about 60 ft away. Enemies in the path take lightning damage and gain [Static Charge]. Each use grants an instance of [Momentum]. Cannot carry passengers. Cost: Low mana [4%]. Cooldown: None.",
       "essence": "Lightning",
-      "progress": 33
+      "progress": 36
     },
     {
       "tag": "Star · Special ability (star, mark, tracking)",
@@ -5971,7 +5991,7 @@
       },
       "detail": "Mark a creature or object you can see with [Starlit]. You always sense its direction and distance through obstacles, out to about 3,300 ft. One mark at a time. Weapons you throw at it curve toward it, and each thrown hit inflicts [Starweight]. Cost: Very low mana [2%]. Cooldown: None.",
       "essence": "Star",
-      "progress": 63
+      "progress": 64
     },
     {
       "tag": "Wind · Special attack (wind, area)",
@@ -5982,7 +6002,7 @@
       },
       "detail": "A hard blast of wind in a cone out to about 15 ft shoves everything back and off balance, knocking down lighter targets and deflecting projectiles. Fire it behind you to launch yourself up or forward and gain [Momentum]. Cost: Low mana [5%]. Cooldown: 6 seconds.",
       "essence": "Wind",
-      "progress": 26
+      "progress": 28
     },
     {
       "tag": "Comet · Special attack (melee, thrown, fire, light)",
@@ -5993,7 +6013,7 @@
       },
       "detail": "Your weapon, fist or thrown weapon ignites with a comet trail. The strike consumes all your [Momentum], dealing extra damage for each, and inflicts [Comet Burn]. Cost: Low mana [6%] and low stamina [5%]. Cooldown: 6 seconds.",
       "essence": "Comet",
-      "progress": 78
+      "progress": 83
     },
     {
       "tag": "Star · Conjuration (star, light, healing)",
@@ -6028,7 +6048,7 @@
       },
       "detail": "Conjure a scarf of storm cloud threaded with lightning. Worn, it deflects projectiles and blunts blows, more for each [Momentum] you hold, lets you fall slowly and glide down safely, and lets you run across water as long as you keep your speed. Shed it and the lightning crawls over your body, sharply raising your speed until it reweaves. Cost: Low mana [5%] to conjure, then very low mana [1%] per minute; Shed costs low mana [2%] per second. Cooldown: None; 10 seconds to reweave after a Shed.",
       "essence": "Wind",
-      "progress": 63
+      "progress": 64
     },
     {
       "tag": "Comet · Aura (omen)",
@@ -6039,7 +6059,7 @@
       },
       "detail": "Aura (about 30 ft). Allies in it move faster. Enemies in it have weakened defences against attackers who are moving, more for each [Momentum] you hold. Cost: None. Cooldown: None.",
       "essence": "Comet",
-      "progress": 13
+      "progress": 15
     },
     {
       "tag": "Star · Special ability (perception, star)",
@@ -6050,7 +6070,7 @@
       },
       "detail": "See fine detail at great distances; line of sight only. Focusing on a creature for a moment inflicts [Exposed]: your next hit on it partially ignores armour and deals increased damage, consuming it. One target at a time. Attacks you make from above deal increased damage, more for each instance of [Starweight] on the target. Cost: None. Cooldown: None.",
       "essence": "Star",
-      "progress": 18
+      "progress": 19
     },
     {
       "tag": "Lightning · Spell (lightning, chain)",
@@ -6072,7 +6092,7 @@
       },
       "detail": "Consuming [Momentum] restores 2% mana and 2% stamina per instance. While you're moving, your natural mana and stamina recovery is as fast as at rest. Cost: None. Cooldown: None.",
       "essence": "Wind",
-      "progress": 44
+      "progress": 48
     },
     {
       "tag": "Comet · Special ability (movement, hunt)",
@@ -6083,7 +6103,7 @@
       },
       "detail": "You move faster while moving toward your [Starlit] target, and your [Momentum] doesn't fade while you do. Each thrown weapon that hits your [Starlit] target grants [Momentum]. Cost: None. Cooldown: None.",
       "essence": "Comet",
-      "progress": 49
+      "progress": 53
     },
     {
       "tag": "Comet · Spell (fire, light, execute)",
@@ -6097,7 +6117,7 @@
       },
       "detail": "Speak the incantation to ignite every [Comet Burn] on a target within about 30 ft in one flare, consuming them all. Deals radiant fire damage that scales with the instances consumed and restores health, stamina and mana for each. Cost: Low mana [5%]. Cooldown: 15 seconds.",
       "essence": "Comet",
-      "progress": 23
+      "progress": 25
     },
     {
       "tag": "Star · Conjuration (star, gravity, darkness)",
@@ -6111,7 +6131,7 @@
       },
       "detail": "Conjure a tiny, dense dark star at a point you can see within about 60 ft. Enemies within about 15 ft are dragged toward it, slowed, crushed, and gain [Starweight] every 2 seconds. Collapse it to strike everything in the pull, with extra damage per [Starweight], consuming them. Cost: Moderate mana [10%], then about 1% mana every 2 seconds. Cooldown: 20 seconds after it ends.",
       "essence": "Star",
-      "progress": 17
+      "progress": 24
     },
     {
       "tag": "Lightning · Spell (lightning, area, duration)",
@@ -6130,13 +6150,13 @@
       },
       "detail": "Channel lightning through your body for as long as you sustain it: sharply faster movement, reflexes and attacks, and extra lightning damage on your strikes. Cost: Low mana [5%] to start, then low mana [3%] and very low stamina [2%] every 10 seconds. Cooldown: 30 seconds after it ends.",
       "essence": "Lightning",
-      "progress": 52
+      "progress": 54
     }
   ],
   "worldTime": {
     "day": 168,
     "time": "Midday",
-    "detail": "Midday (perpetual bright sun), cracked dome rim of a three-storey hall ~180 ft across the boulevard from the barracks camp in the City of Fallen Echoes",
+    "detail": "Midday (perpetual bright sun), sunlit street outside the shadowed stone hall heading inland toward the central spires in the City of Fallen Echoes",
     "dayLabel": "168 days in this world"
   },
   "abilityMeta": {
