@@ -4113,7 +4113,7 @@
       }
     ]
   },
-  "rev": "2026-11-23-aether-2021",
+  "rev": "2026-11-23-aether-2037",
   "gear": {
     "doll": [
       [
@@ -4723,7 +4723,7 @@
       {
         "qty": "",
         "name": "Invictus",
-        "note": "Bonded iron-rank rare war hammer forged with Gary: Charged (extra lightning on hit) and Return (free; comes back after a hit or at about 100 ft). Stowed in Pocket Space after destroying the bronze-rank Flesh Abomination (afternoon day 168).",
+        "note": "Bonded iron-rank rare war hammer forged with Gary: Charged (extra lightning on hit) and Return (free; comes back after a hit or at about 100 ft). Stowed in Pocket Space after the training-hall session (night day 171).",
         "slot": "Main hand",
         "empty": "empty"
       },
@@ -5029,7 +5029,7 @@
       },
       {
         "name": "Keystone Clasp",
-        "note": "Iron rank, epic (accessory, clasp). Heavy octagonal clasp of brushed dark bronze set with a flat grey-white keystone gem; clips to a collar, shoulder, or chest. Effect 1: Passively steadies the wearer's stance, strongly resisting knockback, tripping, and forced displacement from iron- and bronze-rank impacts. Effect 2: Activate (low mana) to manifest a 5-foot-wide translucent force disc in mid-air within arm's reach for up to 10 seconds—solid enough to stand on, kick off from, or interpose against a single iron-rank strike before shattering (short cooldown). Effect 3: Once per day, when the wearer suffers a hit that would break bone or knock them unconscious, automatically intercepts part of the force, reducing impact and preventing stagger. Second Trial reward, sunset day 171.",
+        "note": "Iron rank, epic (accessory, clasp). Heavy octagonal clasp of brushed dark bronze set with a flat grey-white keystone gem; clips to a collar, shoulder, or chest. Effect 1: Passively steadies the wearer's stance, strongly resisting knockback, tripping, and forced displacement from iron- and bronze-rank impacts. Effect 2: Activate (low mana [5%]) to manifest a 5-foot-wide fixed translucent force disc in mid-air within arm's reach for up to 10 seconds—solid enough to stand on, kick off from, or interpose against a single iron-rank strike before shattering (short cooldown, about 10 seconds). Effect 3: Once per day, when the wearer suffers a hit that would break bone or knock them unconscious, automatically intercepts part of the force, reducing impact and preventing stagger. Second Trial reward, sunset day 171.",
         "slot": "Torso"
       },
       {
@@ -5508,7 +5508,7 @@
     }
   ],
   "identity": {
-    "asOf": "Evening, day 171 in this world, Emir’s cloud palace",
+    "asOf": "Morning, day 172 in this world, Emir’s cloud palace",
     "name": "Nate Maray",
     "rank": "Iron rank",
     "slots": [
@@ -5536,7 +5536,7 @@
     "kicker": "AETHER SYSTEM · OUTWORLDER",
     "essenceLine": "4 of 4 essences"
   },
-  "location": "Guest-wing lounge of Emir’s cloud palace at Sky Scar Lake, with the team and their families.",
+  "location": "Kitchen of the guest suite adjoining the terrace in Emir’s cloud palace at Sky Scar Lake, preparing shortbread with Jason.",
   "missions": [
     {
       "kind": "PARTY",
@@ -6310,10 +6310,10 @@
     }
   ],
   "worldTime": {
-    "day": 171,
-    "time": "Evening",
-    "detail": "Evening, guest-wing lounge of Emir’s cloud palace at Sky Scar Lake",
-    "dayLabel": "171 days in this world"
+    "day": 172,
+    "time": "Morning",
+    "detail": "Morning, guest-suite kitchen of Emir’s cloud palace at Sky Scar Lake",
+    "dayLabel": "172 days in this world"
   },
   "abilityMeta": {
     "slotsLabel": "LIGHTNING 4/5 · STAR 4/5 · WIND 4/5 · COMET 4/5 AWAKENED",
