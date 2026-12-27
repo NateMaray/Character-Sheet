@@ -4113,7 +4113,7 @@
       }
     ]
   },
-  "rev": "2026-11-23-aether-1945",
+  "rev": "2026-11-23-aether-2019",
   "gear": {
     "doll": [
       [
@@ -4149,13 +4149,13 @@
         "note": "Gift from Farrah. Save it for real danger."
       },
       {
-        "qty": 11,
+        "qty": 13,
         "name": "Healing potion (everyday, iron rank)",
         "note": "From Jory Tillman, 5 iron each. Space them out; no mana potion while coin magic is still in you. +1 from Cellar Dwellers reward, night day 92. 1 drunk at the Magic Society, evening day 114. +2 Abandon the Lead Barge bonus (late morning day 148). +2 Hold the Well bonus (early morning day 149). +1 The Empty Tower optional (late afternoon day 149). +2 What the Water Wants optional (dawn day 153). 1 given to Gary (crushed ribs) on the north line of the river camp, early afternoon day 153. 1 given to the wounded adventurer he saved from the puppets east of the north line, early afternoon day 153. 1 given to a wounded young man with a bolt in his thigh in the healers' tent, early afternoon day 153. 1 given to a bleeding team-one survivor in the Constellation pool on the north-east island beach, early afternoon day 153.",
         "slot": ""
       },
       {
-        "qty": 13,
+        "qty": 15,
         "name": "Mana potion (everyday, iron rank)",
         "note": "From Jory Tillman, 4 iron each. Space them out; no mana potion while coin magic is still in you. 1 drunk at Osric's hut before the big frog fight (afternoon day 109). 1 drunk mid-fight against the marsh hydra (early afternoon day 114). +1 Waiting Downstream hidden (late morning day 152). 1 drunk in the island 3 relay clearing before the recall run (early afternoon day 152). 1 drunk at the blue-flag healer's tent, early afternoon day 152. 1 drunk in the island 3 clearing, early afternoon day 152. 1 drunk mid-fight against the silver-rank steel spider, early afternoon day 153. +2 Hold the River Camp bonus (early afternoon day 153). +1 from Danielle at the main camp, to drink on the far side of the last channel (morning day 154). 1 (Danielle's) drunk at the foot of the cove cliff, morning day 154. +2 from Sweep the Chain main reward, morning day 154. +1 Neat Rows optional (mid-afternoon day 159). +1 No Tracks main reward (morning day 160). +2 Beneath the Lake optional reward (morning day 168).",
         "slot": ""
@@ -4167,7 +4167,7 @@
         "slot": ""
       },
       {
-        "qty": 7,
+        "qty": 9,
         "name": "Cleansing potion (iron rank)",
         "note": "Iron rank. 4 from Jory Tillman / stock; +1 free from Jory Tillman on morning day 107. +1 from Under the Overhangs optional reward (day 108). +1 Dog Days optional (morning day 161).",
         "slot": ""
@@ -4265,6 +4265,86 @@
         "qty": 3,
         "name": "Myriad Quintessence",
         "note": "Iron-rank quintessence (legendary). Looted from 15x iron-rank margolls in the shadowed stone hall, City of Fallen Echoes (midday day 168)."
+      },
+      {
+        "qty": 3,
+        "name": "Lightning Quintessence",
+        "note": "Iron-rank quintessence (common). Mission reward from Mercy's End (afternoon day 168)."
+      },
+      {
+        "qty": 1,
+        "name": "Healing potion (bronze rank)",
+        "note": "Bronze rank, common (consumable, potion). Hidden objective reward from Mercy's End (afternoon day 168)."
+      },
+      {
+        "qty": 1,
+        "name": "Monster Core (Bronze)",
+        "note": "Bronze rank, common. Looted from solo-killed bronze-rank Four-Armed Scaled Ape at the inner-city crossroads in the City of Fallen Echoes, morning day 169."
+      },
+      {
+        "qty": 2,
+        "name": "Ape Quintessence",
+        "note": "Bronze rank, common. Looted from solo-killed bronze-rank Four-Armed Scaled Ape, morning day 169."
+      },
+      {
+        "qty": 1,
+        "name": "Lizard Quintessence",
+        "note": "Bronze rank, common. Looted from solo-killed bronze-rank Four-Armed Scaled Ape, morning day 169."
+      },
+      {
+        "qty": 1,
+        "name": "Awakening Stone of the Conduit",
+        "note": "Unranked, rare. Mission reward from Reclaimed by Nature (upgraded for extraordinary method), late morning day 169."
+      },
+      {
+        "qty": 2,
+        "name": "Earth Quintessence (Bronze)",
+        "note": "Bronze rank, common. Mission reward from Reclaimed by Nature, late morning day 169."
+      },
+      {
+        "qty": 1,
+        "name": "Stamina potion (bronze rank)",
+        "note": "Bronze rank, common. Hidden objective reward from Reclaimed by Nature (Uprooted), late morning day 169."
+      },
+      {
+        "qty": 1,
+        "name": "Awakening Stone of the Tempest",
+        "note": "Unranked, rare. Claimed from Jason's team pot against Nate's share (found in the 3-storey domed hall, midday day 168); holding unabsorbed until after the trial rewards."
+      },
+      {
+        "qty": 1,
+        "name": "Awakening Stone of the Reaper",
+        "note": "Unranked, legendary (consumable, awakening stone). An awakening stone sharing affinity with the Reaper. Requirements: Unawakened essence ability. Effect: Awakens an essence ability. Handed out by Shade to every Second Trial survivor in Central Tower Square, sunset day 171."
+      },
+      {
+        "qty": 1,
+        "name": "Surveyor's Lens",
+        "note": "Iron rank, rare (tool, lens). Palm-sized brass-rimmed lens of smoked crystal that folds flat into a hinged case. Effect 1: Looking through the lens pierces mundane darkness, fog, smoke, and iron-rank visual illusions or concealment effects out to 150 feet. Effect 2: Highlights active ritual lines, hidden wards, and residual magic traces on surfaces within 30 feet. Third Trial reward, evening day 171."
+      },
+      {
+        "qty": 1,
+        "name": "Immortal Crest",
+        "note": "Iron rank, rare (consumable, tattoo). An object that allows the soul to mark the body. Effect: When applied by a mystical tattooist, this item will draw out a soul crest. This item can only be used on an iron-rank essence user. Fifth Trial reward, evening day 171."
+      },
+      {
+        "qty": 1,
+        "name": "Order of the Reaper Book Collection",
+        "note": "Iron rank (collection, skill books and guides). The collected teachings of the Order of the Reaper: stealth, locks and traps, killing, and the Way of the Reaper. Each volume is paired: one consumable iron-rank skill book and one written guide with a blue gem set in its cover. The Way of the Reaper volumes cover its five forms: Hierophant, Sage, Trickster, Hunter, and Hermit. Skill book requirements: Ability to use skill books. Skill book effect: Imparts the iron-rank techniques of that volume. Guide effect: Touching the cover gem projects an instructor who teaches from any page. None absorbed. Taken from the summit library of the Central Tower, evening day 171."
+      },
+      {
+        "qty": 1,
+        "name": "Awakening Stone of Focus",
+        "note": "Unranked, uncommon (consumable, awakening stone). An awakening stone containing an undistracted power. Requirements: Unawakened essence ability. Effect: Awakens an essence ability. Mission reward from Beneath the Lake, evening day 171."
+      },
+      {
+        "qty": 3,
+        "name": "Wind Quintessence",
+        "note": "Iron rank, common. Mission reward from Beneath the Lake, evening day 171."
+      },
+      {
+        "qty": 1,
+        "name": "Mana potion (bronze rank)",
+        "note": "Bronze rank, common (consumable, potion). Hidden objective reward from Beneath the Lake (Trial-Proven), evening day 171."
       }
     ],
     "stored": [
@@ -4618,6 +4698,18 @@
           {
             "name": "Midnight-blue river-lizard hide boots",
             "slot": "Shoes"
+          },
+          {
+            "name": "Keystone Clasp",
+            "slot": "Torso"
+          },
+          {
+            "name": "Wellspring Band",
+            "slot": "Hands"
+          },
+          {
+            "name": "Greywatch Cloak",
+            "slot": "Torso"
           }
         ]
       },
@@ -4629,10 +4721,11 @@
         "empty": "empty"
       },
       {
+        "qty": "",
         "name": "Invictus",
-        "note": "Bonded iron-rank rare war hammer forged with Gary: Charged (extra lightning on hit) and Return (free; comes back after a hit or at about 100 ft). Drawn in combat against the Spotted Tree Cat.",
+        "note": "Bonded iron-rank rare war hammer forged with Gary: Charged (extra lightning on hit) and Return (free; comes back after a hit or at about 100 ft). Stowed in Pocket Space after destroying the bronze-rank Flesh Abomination (afternoon day 168).",
         "slot": "Main hand",
-        "empty": ""
+        "empty": "empty"
       },
       {
         "qty": 100,
@@ -4933,6 +5026,21 @@
         "name": "Ballista Bracer",
         "note": "Bronze rank, uncommon (clothing, bracer) — party-share loot from Siege Golem (City of Fallen Echoes, day 168). Effect: Conjures and fires a heavy iron-tipped bolt that inflicts piercing and resonating-force damage (30s CD). Effect: Increases the range and impact force of thrown or launched projectiles. Requirements not met (requires Bronze rank).",
         "slot": "Wrist"
+      },
+      {
+        "name": "Keystone Clasp",
+        "note": "Iron rank, epic (accessory, clasp). Heavy octagonal clasp of brushed dark bronze set with a flat grey-white keystone gem; clips to a collar, shoulder, or chest. Effect 1: Passively steadies the wearer's stance, strongly resisting knockback, tripping, and forced displacement from iron- and bronze-rank impacts. Effect 2: Activate (low mana) to manifest a 5-foot-wide translucent force disc in mid-air within arm's reach for up to 10 seconds—solid enough to stand on, kick off from, or interpose against a single iron-rank strike before shattering (short cooldown). Effect 3: Once per day, when the wearer suffers a hit that would break bone or knock them unconscious, automatically intercepts part of the force, reducing impact and preventing stagger. Second Trial reward, sunset day 171.",
+        "slot": "Torso"
+      },
+      {
+        "name": "Wellspring Band",
+        "note": "Iron rank [growth], legendary (jewellery, ring). Seamless band of pale silver-grey metal inlaid with a hairline seam of dark opal. Bonds to the wearer and advances in rank alongside them. Effect 1: While worn and at full mana or stamina, passively stores excess energy into an internal reserve up to 25% of one pool (at current rank); release instantly at will to restore mana or stamina without a potion (recharges once refilled). Effect 2: Passively speeds natural recovery from minor wounds and fatigue outside combat, and slightly reduces the duration of afflictions and toxins at or below the ring's rank. Fourth Trial reward, evening day 171. Soul-bonded and equipped evening day 171.",
+        "slot": "Hands"
+      },
+      {
+        "name": "Greywatch Cloak",
+        "note": "Iron rank [growth], legendary (clothing, cloak). Long charcoal cloak with a muted silver lining and a plain iron clasp. Bonds to the wearer and advances in rank alongside them. Effect 1: Repairs itself and keeps the wearer comfortable in heat, cold, and rain. Effect 2: Tugs the wearer's shoulder when a hostile creature closes in from behind within 30 feet. Effect 3: Once per day, sweep it open to raise a curved 10-foot barrier in front of the wearer or an ally within 20 feet for 5 seconds, blocking attacks at or below the cloak's rank. Hidden Trial reward, evening day 171. Soul-bonded and equipped evening day 171.",
+        "slot": "Torso"
       }
     ],
     "emptyLabels": {
@@ -5223,21 +5331,21 @@
       }
     ]
   },
-  "next": "Beneath the Lake: inside the City of Fallen Echoes (Order of the Reaper’s astral space) with Jason and Sophie (camped at the six-storey barracks); regroup with Humphrey, Clive, and Neil, pass the Courage trial, and complete Emir’s open contract.\nFarrah’s wake: Nate promised Gary food and drinks to honour her back in Greenstone.\nAwakening Stone of Persistence and Awakening Stone of the Pursuit in the guest-suite chest (4 open ability slots; holding Lightning slot for a shaping stone).\nHunter’s Road IV: 43/75 iron-rank kills.\nUpstream: Emir joins the shard hunt after the contest; no going upstream before he says go.\nSera (Seven): promised to buy her the expensive wine after the iron-rank hunt.\nNeil: still wants that drink.",
+  "next": "Order of the Reaper: keep its survival secret.\nRacial evolutions: keep Jason’s quest as their cause secret.\nFarrah’s wake: Nate promised Gary food and drinks to honour her back in Greenstone.\nAwakening stones: Reaper, Conduit, Tempest, and Focus in Pocket Space; Persistence and Pursuit in the guest-suite chest (4 open ability slots; holding Lightning slot for a shaping stone).\nOrder of the Reaper books: skill books and guides in Pocket Space, none absorbed.\nImmortal Crest: apply with a mystical tattooist back in Greenstone.\nHunter’s Road IV: 48/75 iron-rank kills.\nUpstream: see Emir in his study back in Greenstone; wait for his word.\nSera (Seven): promised to buy her the expensive wine after the iron-rank hunt.\nNeil: still wants that drink.",
   "about": "Nate Maray's campaign sheet. Edit this file after each scene and set rev to a new string. Equip, loadouts, and pinned tabs stay on the phone. See DATA_SCHEMA.md.",
-  "coins": "0 silver · 10 bronze · 11740 iron · 330 lesser",
+  "coins": "0 silver · 24 bronze · 14190 iron · 330 lesser",
   "racial": [
     {
       "name": "Relentless Momentum",
       "detail": "Transfigured from Momentum Affinity. Increased resistance to movement-restricting effects. Movement abilities and attacks made while moving have increased effect. When struck while in motion, part of the impact's force becomes Momentum instead of damage. No benefit while stationary. Does not add raw speed."
     },
     {
-      "name": "Unknown Variable",
-      "detail": "Language adaptation. Can absorb essences, awakening stones, and skill books. Immune to identification and tracking."
+      "name": "Chosen Variable",
+      "detail": "Evolved from Unknown Variable. Language adaptation. Can absorb essences, awakening stones, and skill books. Immune to uninvited identification, tracking, and external interface interference. May voluntarily lower the veil for chosen allies to join allied party interfaces, share party voice, and exchange status links, withdrawing access at will. Currently lowered for Jason's party. Member of the party led by Jason Asano since evening day 171."
     },
     {
-      "name": "Heads-Up Display",
-      "detail": "Floating, thought-controlled screens."
+      "name": "Combat Overlay",
+      "detail": "Transfigured from Heads-Up Display. Floating, thought-controlled screens. Focus on a creature you can see to display its health and any active boons or afflictions. Readings on creatures above your rank may be incomplete."
     },
     {
       "name": "Mission Log",
@@ -5311,21 +5419,21 @@
   "vitals": [
     {
       "pct": 100,
-      "note": "Full (Stormveil deflected a glancing margoll claw on the stone hall gallery).",
+      "note": "Full.",
       "tone": "health",
       "label": "HEALTH",
       "value": "100%"
     },
     {
-      "pct": 100,
-      "note": "Full (Starfall Feast restored mana via Comet Burn; Abyssal Star collapsed; Stormveil, Harbinger, and Overcharge active).",
+      "pct": 99,
+      "note": "Recovering naturally. 0 [Momentum].",
       "tone": "mana",
       "label": "MANA",
-      "value": "100%"
+      "value": "99%"
     },
     {
       "pct": 100,
-      "note": "Full. Momentum 0.",
+      "note": "Full; 0 [Momentum].",
       "tone": "stamina",
       "label": "STAMINA",
       "value": "100%"
@@ -5400,7 +5508,7 @@
     }
   ],
   "identity": {
-    "asOf": "Midday, day 168 in this world, City of Fallen Echoes",
+    "asOf": "Evening, day 171 in this world, Sky Scar Lake",
     "name": "Nate Maray",
     "rank": "Iron rank",
     "slots": [
@@ -5428,13 +5536,55 @@
     "kicker": "AETHER SYSTEM · OUTWORLDER",
     "essenceLine": "4 of 4 essences"
   },
-  "location": "Sunlit street outside the shadowed stone hall in the City of Fallen Echoes, heading inland toward the central spires with Jason and Sophie after looting all 15 solo margoll kills (Stormveil, Harbinger, Overcharge active).",
+  "location": "North shore of Sky Scar Lake, sitting with Jason on Clive’s ritual platform at the water’s edge.",
   "missions": [
+    {
+      "kind": "PARTY",
+      "name": "Legacy of the Reaper",
+      "detail": "Shared party quest from Jason Asano’s party, received evening day 171 in the central air-dome on the floor of Sky Scar Lake. You have joined the mission to retrieve the Order of the Reaper’s legacy. Objectives: Pass the reaper trials 5/5; Reach the centre of the City of Fallen Echoes 1/1; Obtain [Scythe of the Reaper] 1/1; Deliver [Scythe of the Reaper] to Emir Bahadir 1/1 (delivered by Jason Asano). QUEST COMPLETE evening day 171. Reward: Racial gift transfiguration — Heads-Up Display evolved to Combat Overlay.",
+      "status": "COMPLETE"
+    },
     {
       "kind": "SYSTEM",
       "name": "Beneath the Lake",
-      "detail": "Landed early evening day 165 at the Greenstone Adventure Society Contract Registry desk when Nate signed onto Emir Bahadir’s open contract under Humphrey Geller’s team (muster at the north lake shore at dawn, day 168). Main: reach the lake floor and enter the Order of the Reaper’s astral space 1/1; complete Emir Bahadir’s open contract inside 0/1. Optional: reach the lake floor and cross into the astral space without outside rescue 1/1 (completed morning day 168; optional reward deposited: +80 iron spirit coins, +2 everyday iron-rank mana potions). Hidden: ??? Failure: miss muster at dawn on day 168 or withdraw from the contract. Rewards: 400 iron spirit coins, 1 awakening stone (uncommon), 3 Wind Quintessence (main); 80 iron spirit coins, 2 mana potions (everyday, iron rank) (optional); hidden reward unknown. Plus unlisted spirit coins.",
-      "status": "ACTIVE"
+      "detail": "Landed early evening day 165 at the Greenstone Adventure Society Contract Registry desk when Nate signed onto Emir Bahadir’s open contract under Humphrey Geller’s team (muster at the north lake shore at dawn, day 168). Main: reach the lake floor and enter the Order of the Reaper’s astral space 1/1; complete Emir Bahadir’s open contract inside 1/1 (left the astral space evening day 171; teammate Jason secured the Scythe of the Reaper). Optional: reach the lake floor and cross into the astral space without outside rescue 1/1 (completed morning day 168; optional reward deposited then: +80 iron spirit coins, +2 everyday iron-rank mana potions). Hidden: Trial-Proven — pass all five trials of the Order of the Reaper 5/5. MISSION COMPLETE evening day 171. Rewards auto-deposited: 400 iron, 1 Awakening Stone of Focus (unranked, uncommon), 3 Wind Quintessence (main); 150 iron, 1 mana potion (bronze rank, common) (hidden); plus 100 iron unlisted (650 iron total).",
+      "status": "COMPLETE"
+    },
+    {
+      "kind": "SYSTEM",
+      "name": "The Hidden Trial",
+      "detail": "Order of the Reaper Hidden Trial (Test of Insight), completed evening day 171 in the chamber above the summit library of the Central Tower. Objective: Reveal the true purpose of the trials 1/1 (revealed that the Order of the Reaper still exists and agreed to keep it secret). MISSION COMPLETE. Rewards auto-deposited: 100 Iron Spirit Coins and [Greywatch Cloak] (iron rank [growth], legendary).",
+      "status": "COMPLETE"
+    },
+    {
+      "kind": "SYSTEM",
+      "name": "The Fifth Trial",
+      "detail": "Order of the Reaper Fifth Trial (Trial of Resolve), completed evening day 171 inside the Central Tower. Objective: Show your resolve 1/1 (refused Shade's order to execute the bound, stasis-held church prisoners). MISSION COMPLETE. Rewards auto-deposited: 100 Iron Spirit Coins and [Immortal Crest] (iron rank, rare).",
+      "status": "COMPLETE"
+    },
+    {
+      "kind": "SYSTEM",
+      "name": "The Fourth Trial",
+      "detail": "Order of the Reaper Fourth Trial (Trial of Intellect), completed evening day 171 inside the Central Tower. Objective: Successfully complete the puzzle room 1/1 (placed the five bronze medallions in order: Wisdom, Capability, Courage, Intellect, Resolve before the walls closed). MISSION COMPLETE. Rewards auto-deposited: 100 Iron Spirit Coins and [Wellspring Band] (iron rank [growth], legendary).",
+      "status": "COMPLETE"
+    },
+    {
+      "kind": "SYSTEM",
+      "name": "The Third Trial",
+      "detail": "Order of the Reaper Third Trial (Trial of Courage), completed evening day 171 inside the Central Tower. Objective: Successfully confront your greatest fear 1/1 (broke the diamond-rank Nightmare Hag's illusion of his team cutting him loose over Unknown Variable with unshakeable resolve). MISSION COMPLETE. Rewards auto-deposited: 100 Iron Spirit Coins and [Surveyor's Lens] (iron rank, rare).",
+      "status": "COMPLETE"
+    },
+    {
+      "kind": "SYSTEM",
+      "name": "Reclaimed by Nature",
+      "detail": "Landed and completed late morning day 169 at the adventurer camp outside the Blood Root Vine district in the City of Fallen Echoes. Main: circumvent the aggressive plant life and reach/open the heart of the city 1/1 (extraordinary method: 27-adventurer raid dug to the main root bed under Hudson's stone dome; Nate suggested the affliction-stacking strategy, protected Jory/Neil and Jason's back with Constellation + Invictus while Jason and Colin annihilated the entire district-wide Blood Root Vine). Optional: cross/clear the barrier without losing any ally 1/1 (0/27 fell). Hidden: Uprooted — destroy the district-wide Blood Root Vine outright and open the city centre for every camp 1/1. MISSION COMPLETE late morning day 169. Rewards auto-deposited: 450 iron, 1 Awakening Stone of the Conduit (unranked, rare — upgraded for extraordinary method), 2 Earth Quintessence (bronze rank, common) (main); 100 iron, 2 cleansing potions (iron rank) (optional); 150 iron, 1 stamina potion (bronze rank, common) (hidden); plus 100 iron unlisted (800 iron total).",
+      "status": "COMPLETE"
+    },
+    {
+      "kind": "SYSTEM",
+      "name": "Mercy's End",
+      "detail": "Landed and completed afternoon day 168 on a ruined eastern avenue in the City of Fallen Echoes. Main: destroy the bronze-rank flesh abomination to free the trapped soul 1/1 (team kill; Nate landed the finishing blow with an 80-Momentum Overcharged Charged Invictus Comet Strike). Optional: no ally falls during the fight 1/1. Hidden: Strike Above Your Weight — land the finishing blow on a bronze-rank foe while iron-rank 1/1. MISSION COMPLETE afternoon day 168. Rewards auto-deposited: 250 iron, 3 Lightning Quintessence, 2 mana potions (everyday, iron rank) (main); 80 iron, 2 healing potions (everyday, iron rank) (optional); 100 iron, 1 healing potion (bronze rank) (hidden); plus 70 iron unlisted (500 iron total).",
+      "status": "COMPLETE"
     },
     {
       "kind": "SYSTEM",
@@ -5487,7 +5637,7 @@
     {
       "kind": "SYSTEM",
       "name": "Hunter's Road IV",
-      "detail": "Landed late morning day 152 at the leaning tree on the stream below Danielle's camp. Objective: slay one-star monsters 43/75 (37–43: seven iron-rank margolls on the stone hall 2nd-storey gallery in the City of Fallen Echoes, midday day 168, one via Starfall Feast execute and six crushed by collapsing Abyssal Star with stacked Starweight; 31–36: six iron-rank margolls on the stone hall 2nd-storey gallery in the City of Fallen Echoes, midday day 168, two dazed on the stairs with Charged Invictus and four inside Abyssal Star with a 35-Momentum Comet Strike; 29–30: two iron-rank margolls on the stone hall gallery steps in the City of Fallen Echoes, midday day 168, Overcharge and two Charged Invictus swings; 28: iron-rank scrap golem, two-storey stone workshop down the boulevard from the domed hall in the City of Fallen Echoes, midday day 168, Arc Step, 1-Momentum Comet Strike marble, and three rapid Charged Invictus throws; 27: iron-rank snake-spider, three-storey domed hall across the boulevard from the barracks camp in the City of Fallen Echoes, midday day 168, Star Mark, Arc Step, and two 16-marble volleys from above (26 hits total); 26: iron-rank Spotted Tree Cat, overgrown boulevard inland from Gate Tower Three in the City of Fallen Echoes, morning day 168, Star Mark, thrown Invictus, Arc Step and an 8-marble volley with 7 hits; 25: iron-rank shab, Sky Scar Lake outer air-dome ruins, morning day 168, Star Mark, Arc Step and marble volleys; 24: margoll in the near-farm barn hay loft past the northern delta, morning day 161, Star Mark, Overcharge, Arc Step and a Comet Strike with Invictus (Dog Days); 23: margoll at the heidel tether rail, near farm past the northern delta, morning day 161, Star Mark, Arc Step and six returning Invictus throws (Dog Days); 22: limping margoll pinned by Abyssal Star’s Starweight, field north of the far farm past the northern delta, morning day 161, 14-Momentum Comet Strike (Dog Days); 21: margoll (second fleeing one, pinned in Abyssal Star), field north of the far farm past the northern delta, morning day 161, Star Mark then five returning Invictus throws (Dog Days); 20: scarred margoll pack leader, far farm yard past the northern delta, morning day 161, Storm Fall: Star Mark, eleven Arc Steps with Invictus throws in High Wind, 42-Momentum Comet Strike (Dog Days); 19: margoll, far farm yard past the northern delta, morning day 161, Arc Step straight up and a 22-Momentum Comet Strike with Invictus (Dog Days); 18: margoll, far farm yard past the northern delta, morning day 161, Star Mark, Arc Step and twenty point-blank pebbles (Dog Days); 17: iron-rank bog shambler, old drainage ditch east of the Tallis farm, morning day 160, eleven Arc Step and thrown Invictus passes in High Wind, Comet Strike blew its top half apart, then a thrown Invictus smashed its sinking core; 16: iron-rank flanard, wood-mill plantation forest, mid-afternoon day 159, crippled by Invictus, Star Marked and Exposed by Starward Gaze, pinned under eight Starweight pebbles, then finished by four thrown at once; 15: iron-rank flanard, wood-mill plantation forest, mid-afternoon day 159, Comet Strike on about 66 Momentum obliterated it; 14: iron-rank flanard, wood-mill plantation forest, mid-afternoon day 159, Squall launch into the cluster and an Invictus blow that caved its skull; 13: iron-rank flanard, wood-mill plantation forest, mid-afternoon day 159, Harbinger aura out, Invictus swapped in and an uppercut; 12: iron-rank flanard, wood-mill plantation forest, mid-afternoon day 159, Arc Step and Star Mark, then four thrown Invictus hits with lightning, the last to the skull; 11: iron-rank flanard, wood-mill plantation forest, mid-afternoon day 159, Overcharge and High Wind, Star Mark and Arc Step through it, thrown Invictus to the spine, then blue-ball Starweight bounces until crushed; 10: runt iron-rank tusk-boar, about 2 ft at the shoulder, Tolley orchard, night day 157, Star Mark, Stormveil Shed sprint and one Invictus smash to the head; 9: iron-rank tusk-boar pack leader, six feet at the shoulder, farmstead orchard, day 157, Star Mark, Arc Step through it, six Invictus hits while circling, then Overcharge and a thrown Comet Strike on 29 Momentum; 8: third iron-rank tusk-boar in the farmstead orchard, day 157, Star Mark and five Invictus throws while slow-falling under Stormveil; 7: second iron-rank tusk-boar in the farmstead orchard, day 157, Constellation motes and Invictus throws, then a Stormveil flip and an Invictus skull-crush from above; 6: iron-rank tusk-boar in the farmstead orchard, day 157, Star Mark, two Arc Steps and five thrown Invictus hits; 5: iron-rank 18 ft eel-like swimmer wearing a wire band, thrown Comet Strike and Gatling Hammer from the cliff top, then Arc Step through it and an Invictus smash to the head, cove shallows on the second eastern island, morning day 154; 4: iron-rank shell-back on the second eastern island's shore east of the black rock spur, thrown Comet Strike and Gatling Hammer cracked its shell, finished bleeding out from Kessler's neck cut, morning day 154; 3: iron-rank sea snake in the channel between the first and second eastern islands, Constellation, Thunderhead and a thrown Comet Strike, then Arc Step and a downward Invictus throw, morning day 154; 2: auraless grey stream creature at the dead-tree pool, Arc Step plus Comet Strike to the skull, then Starfall Feast and a downward Invictus swing, beside Harl, dawn day 153; 1: auraless grey eyeless stream creature, rowboat-long, thrown Comet Strike then three thrown Invictus hits, shallows below Danielle's river camp, early afternoon day 152). Rewards on completion: 750 iron spirit coins, 2 Lightning Quintessence, 1 Wind Quintessence, 1 Awakening Stone, and an iron-rank equipment item.",
+      "detail": "Landed late morning day 152 at the leaning tree on the stream below Danielle's camp. Objective: slay one-star monsters 48/75 (37–43: seven iron-rank margolls on the stone hall 2nd-storey gallery in the City of Fallen Echoes, midday day 168, one via Starfall Feast execute and six crushed by collapsing Abyssal Star with stacked Starweight; 31–36: six iron-rank margolls on the stone hall 2nd-storey gallery in the City of Fallen Echoes, midday day 168, two dazed on the stairs with Charged Invictus and four inside Abyssal Star with a 35-Momentum Comet Strike; 29–30: two iron-rank margolls on the stone hall gallery steps in the City of Fallen Echoes, midday day 168, Overcharge and two Charged Invictus swings; 28: iron-rank scrap golem, two-storey stone workshop down the boulevard from the domed hall in the City of Fallen Echoes, midday day 168, Arc Step, 1-Momentum Comet Strike marble, and three rapid Charged Invictus throws; 27: iron-rank snake-spider, three-storey domed hall across the boulevard from the barracks camp in the City of Fallen Echoes, midday day 168, Star Mark, Arc Step, and two 16-marble volleys from above (26 hits total); 26: iron-rank Spotted Tree Cat, overgrown boulevard inland from Gate Tower Three in the City of Fallen Echoes, morning day 168, Star Mark, thrown Invictus, Arc Step and an 8-marble volley with 7 hits; 25: iron-rank shab, Sky Scar Lake outer air-dome ruins, morning day 168, Star Mark, Arc Step and marble volleys; 24: margoll in the near-farm barn hay loft past the northern delta, morning day 161, Star Mark, Overcharge, Arc Step and a Comet Strike with Invictus (Dog Days); 23: margoll at the heidel tether rail, near farm past the northern delta, morning day 161, Star Mark, Arc Step and six returning Invictus throws (Dog Days); 22: limping margoll pinned by Abyssal Star’s Starweight, field north of the far farm past the northern delta, morning day 161, 14-Momentum Comet Strike (Dog Days); 21: margoll (second fleeing one, pinned in Abyssal Star), field north of the far farm past the northern delta, morning day 161, Star Mark then five returning Invictus throws (Dog Days); 20: scarred margoll pack leader, far farm yard past the northern delta, morning day 161, Storm Fall: Star Mark, eleven Arc Steps with Invictus throws in High Wind, 42-Momentum Comet Strike (Dog Days); 19: margoll, far farm yard past the northern delta, morning day 161, Arc Step straight up and a 22-Momentum Comet Strike with Invictus (Dog Days); 18: margoll, far farm yard past the northern delta, morning day 161, Star Mark, Arc Step and twenty point-blank pebbles (Dog Days); 17: iron-rank bog shambler, old drainage ditch east of the Tallis farm, morning day 160, eleven Arc Step and thrown Invictus passes in High Wind, Comet Strike blew its top half apart, then a thrown Invictus smashed its sinking core; 16: iron-rank flanard, wood-mill plantation forest, mid-afternoon day 159, crippled by Invictus, Star Marked and Exposed by Starward Gaze, pinned under eight Starweight pebbles, then finished by four thrown at once; 15: iron-rank flanard, wood-mill plantation forest, mid-afternoon day 159, Comet Strike on about 66 Momentum obliterated it; 14: iron-rank flanard, wood-mill plantation forest, mid-afternoon day 159, Squall launch into the cluster and an Invictus blow that caved its skull; 13: iron-rank flanard, wood-mill plantation forest, mid-afternoon day 159, Harbinger aura out, Invictus swapped in and an uppercut; 12: iron-rank flanard, wood-mill plantation forest, mid-afternoon day 159, Arc Step and Star Mark, then four thrown Invictus hits with lightning, the last to the skull; 11: iron-rank flanard, wood-mill plantation forest, mid-afternoon day 159, Overcharge and High Wind, Star Mark and Arc Step through it, thrown Invictus to the spine, then blue-ball Starweight bounces until crushed; 10: runt iron-rank tusk-boar, about 2 ft at the shoulder, Tolley orchard, night day 157, Star Mark, Stormveil Shed sprint and one Invictus smash to the head; 9: iron-rank tusk-boar pack leader, six feet at the shoulder, farmstead orchard, day 157, Star Mark, Arc Step through it, six Invictus hits while circling, then Overcharge and a thrown Comet Strike on 29 Momentum; 8: third iron-rank tusk-boar in the farmstead orchard, day 157, Star Mark and five Invictus throws while slow-falling under Stormveil; 7: second iron-rank tusk-boar in the farmstead orchard, day 157, Constellation motes and Invictus throws, then a Stormveil flip and an Invictus skull-crush from above; 6: iron-rank tusk-boar in the farmstead orchard, day 157, Star Mark, two Arc Steps and five thrown Invictus hits; 5: iron-rank 18 ft eel-like swimmer wearing a wire band, thrown Comet Strike and Gatling Hammer from the cliff top, then Arc Step through it and an Invictus smash to the head, cove shallows on the second eastern island, morning day 154; 4: iron-rank shell-back on the second eastern island's shore east of the black rock spur, thrown Comet Strike and Gatling Hammer cracked its shell, finished bleeding out from Kessler's neck cut, morning day 154; 3: iron-rank sea snake in the channel between the first and second eastern islands, Constellation, Thunderhead and a thrown Comet Strike, then Arc Step and a downward Invictus throw, morning day 154; 2: auraless grey stream creature at the dead-tree pool, Arc Step plus Comet Strike to the skull, then Starfall Feast and a downward Invictus swing, beside Harl, dawn day 153; 1: auraless grey eyeless stream creature, rowboat-long, thrown Comet Strike then three thrown Invictus hits, shallows below Danielle's river camp, early afternoon day 152). Rewards on completion: 750 iron spirit coins, 2 Lightning Quintessence, 1 Wind Quintessence, 1 Awakening Stone, and an iron-rank equipment item.",
       "status": "ACTIVE"
     },
     {
@@ -5968,6 +6118,12 @@
       "name": "Dog Days",
       "detail": "Landed dawn day 161 in the front hall of Emir’s palace (Adventure Society contract taken by Humphrey: margoll pack on evacuated farms past the northern delta, second farm past the delta road). Main: find the margoll pack (1/1, Stash scouted it; more than six); kill the margolls (12/12 ✓; Nate 7, Sophie 3, Jason 1, Humphrey 1; the 12th in the near-farm barn loft). Optional: confirm the true pack size (1/1, twelve; OPTIONAL COMPLETE, 40 iron and 1 Cleansing potion auto-deposited, morning day 161). Bonus: no farm buildings lost (✓; near-farm barn loft holed about 6 feet but every building standing). Hidden: Two Nights in the Dark, find the survivor (✓; Corran, about 16, in the far-barn tack room). COMPLETE morning day 161 after both farms swept. Rewards auto-deposited: 160 iron, 1 Earth Quintessence, 2 Healing potions; bonus 1 coil of silkcord (60 feet). Hidden reward: 10 iron-rank throwing spikes. Unlisted: 85 iron.",
       "status": "COMPLETE"
+    },
+    {
+      "kind": "SYSTEM",
+      "name": "The Second Trial",
+      "detail": "Order of the Reaper Second Trial (Trial of Capability), concluded at sunset day 171 in Central Tower Square, City of Fallen Echoes. Objective: Reach the centre of the City of Fallen Echoes by sunset 1/1. MISSION COMPLETE. Rewards auto-deposited: 100 Iron Spirit Coins and [Keystone Clasp] (iron rank, epic).",
+      "status": "COMPLETE"
     }
   ],
   "abilities": [
@@ -5980,7 +6136,7 @@
       },
       "detail": "Dissolve into lightning and reappear at a point in line of sight up to about 60 ft away. Enemies in the path take lightning damage and gain [Static Charge]. Each use grants an instance of [Momentum]. Cannot carry passengers. Cost: Low mana [4%]. Cooldown: None.",
       "essence": "Lightning",
-      "progress": 36
+      "progress": 45
     },
     {
       "tag": "Star · Special ability (star, mark, tracking)",
@@ -5991,7 +6147,7 @@
       },
       "detail": "Mark a creature or object you can see with [Starlit]. You always sense its direction and distance through obstacles, out to about 3,300 ft. One mark at a time. Weapons you throw at it curve toward it, and each thrown hit inflicts [Starweight]. Cost: Very low mana [2%]. Cooldown: None.",
       "essence": "Star",
-      "progress": 64
+      "progress": 74
     },
     {
       "tag": "Wind · Special attack (wind, area)",
@@ -6002,18 +6158,18 @@
       },
       "detail": "A hard blast of wind in a cone out to about 15 ft shoves everything back and off balance, knocking down lighter targets and deflecting projectiles. Fire it behind you to launch yourself up or forward and gain [Momentum]. Cost: Low mana [5%]. Cooldown: 6 seconds.",
       "essence": "Wind",
-      "progress": 28
+      "progress": 31
     },
     {
       "tag": "Comet · Special attack (melee, thrown, fire, light)",
       "name": "Comet Strike",
-      "rank": "Iron 0",
+      "rank": "Iron 1",
       "ranks": {
         "Bronze": "The movement before your strike leaves a burning comet trail on the ground for a few seconds; enemies who cross it catch the burn. (Magic Society record, nearest match; not guaranteed, revealed at rank-up.)"
       },
       "detail": "Your weapon, fist or thrown weapon ignites with a comet trail. The strike consumes all your [Momentum], dealing extra damage for each, and inflicts [Comet Burn]. Cost: Low mana [6%] and low stamina [5%]. Cooldown: 6 seconds.",
       "essence": "Comet",
-      "progress": 83
+      "progress": 8
     },
     {
       "tag": "Star · Conjuration (star, light, healing)",
@@ -6024,7 +6180,7 @@
       },
       "detail": "Conjure three motes of starlight that orbit you and give off light. Fling a mote at a target within about 60 ft for star damage and [Starweight], or ground all three to form a 10-ft pool of starlit water for 1 minute in which allies slowly recover health and stamina. Cost: Moderate mana [10%]; spent motes re-form after 20 seconds for very low mana [1%]. Cooldown: None; the pool once every 3 minutes.",
       "essence": "Star",
-      "progress": 36
+      "progress": 39
     },
     {
       "tag": "Wind · Conjuration (wind, sky, area)",
@@ -6036,7 +6192,7 @@
       },
       "detail": "Pull the thin, fast wind of the open sky down into a roaring column about 30 ft across over a point within about 60 ft; you can move it at walking pace with focus. Within it you gain [Momentum] twice as fast, and enemies fight shearing gusts that spoil their footing and ranged attacks. Clear air, no cloud or rain. Cost: Moderate mana [10%], then very low mana [1%] every 10 seconds. Cooldown: 30 seconds after it ends.",
       "essence": "Wind",
-      "progress": 40
+      "progress": 51
     },
     {
       "tag": "Wind · Conjuration (wind, storm, lightning, movement)",
@@ -6048,7 +6204,7 @@
       },
       "detail": "Conjure a scarf of storm cloud threaded with lightning. Worn, it deflects projectiles and blunts blows, more for each [Momentum] you hold, lets you fall slowly and glide down safely, and lets you run across water as long as you keep your speed. Shed it and the lightning crawls over your body, sharply raising your speed until it reweaves. Cost: Low mana [5%] to conjure, then very low mana [1%] per minute; Shed costs low mana [2%] per second. Cooldown: None; 10 seconds to reweave after a Shed.",
       "essence": "Wind",
-      "progress": 64
+      "progress": 67
     },
     {
       "tag": "Comet · Aura (omen)",
@@ -6059,7 +6215,7 @@
       },
       "detail": "Aura (about 30 ft). Allies in it move faster. Enemies in it have weakened defences against attackers who are moving, more for each [Momentum] you hold. Cost: None. Cooldown: None.",
       "essence": "Comet",
-      "progress": 15
+      "progress": 18
     },
     {
       "tag": "Star · Special ability (perception, star)",
@@ -6092,7 +6248,7 @@
       },
       "detail": "Consuming [Momentum] restores 2% mana and 2% stamina per instance. While you're moving, your natural mana and stamina recovery is as fast as at rest. Cost: None. Cooldown: None.",
       "essence": "Wind",
-      "progress": 48
+      "progress": 61
     },
     {
       "tag": "Comet · Special ability (movement, hunt)",
@@ -6103,7 +6259,7 @@
       },
       "detail": "You move faster while moving toward your [Starlit] target, and your [Momentum] doesn't fade while you do. Each thrown weapon that hits your [Starlit] target grants [Momentum]. Cost: None. Cooldown: None.",
       "essence": "Comet",
-      "progress": 53
+      "progress": 60
     },
     {
       "tag": "Comet · Spell (fire, light, execute)",
@@ -6117,7 +6273,7 @@
       },
       "detail": "Speak the incantation to ignite every [Comet Burn] on a target within about 30 ft in one flare, consuming them all. Deals radiant fire damage that scales with the instances consumed and restores health, stamina and mana for each. Cost: Low mana [5%]. Cooldown: 15 seconds.",
       "essence": "Comet",
-      "progress": 25
+      "progress": 30
     },
     {
       "tag": "Star · Conjuration (star, gravity, darkness)",
@@ -6131,7 +6287,7 @@
       },
       "detail": "Conjure a tiny, dense dark star at a point you can see within about 60 ft. Enemies within about 15 ft are dragged toward it, slowed, crushed, and gain [Starweight] every 2 seconds. Collapse it to strike everything in the pull, with extra damage per [Starweight], consuming them. Cost: Moderate mana [10%], then about 1% mana every 2 seconds. Cooldown: 20 seconds after it ends.",
       "essence": "Star",
-      "progress": 24
+      "progress": 31
     },
     {
       "tag": "Lightning · Spell (lightning, area, duration)",
@@ -6150,14 +6306,14 @@
       },
       "detail": "Channel lightning through your body for as long as you sustain it: sharply faster movement, reflexes and attacks, and extra lightning damage on your strikes. Cost: Low mana [5%] to start, then low mana [3%] and very low stamina [2%] every 10 seconds. Cooldown: 30 seconds after it ends.",
       "essence": "Lightning",
-      "progress": 54
+      "progress": 66
     }
   ],
   "worldTime": {
-    "day": 168,
-    "time": "Midday",
-    "detail": "Midday (perpetual bright sun), sunlit street outside the shadowed stone hall heading inland toward the central spires in the City of Fallen Echoes",
-    "dayLabel": "168 days in this world"
+    "day": 171,
+    "time": "Evening",
+    "detail": "Evening, north shore of Sky Scar Lake",
+    "dayLabel": "171 days in this world"
   },
   "abilityMeta": {
     "slotsLabel": "LIGHTNING 4/5 · STAR 4/5 · WIND 4/5 · COMET 4/5 AWAKENED",
