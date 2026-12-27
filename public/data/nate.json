@@ -4113,7 +4113,7 @@
       }
     ]
   },
-  "rev": "2026-11-23-aether-2019",
+  "rev": "2026-11-23-aether-2021",
   "gear": {
     "doll": [
       [
@@ -5425,11 +5425,11 @@
       "value": "100%"
     },
     {
-      "pct": 99,
-      "note": "Recovering naturally. 0 [Momentum].",
+      "pct": 100,
+      "note": "Full; 0 [Momentum].",
       "tone": "mana",
       "label": "MANA",
-      "value": "99%"
+      "value": "100%"
     },
     {
       "pct": 100,
@@ -5508,7 +5508,7 @@
     }
   ],
   "identity": {
-    "asOf": "Evening, day 171 in this world, Sky Scar Lake",
+    "asOf": "Evening, day 171 in this world, Emir’s cloud palace",
     "name": "Nate Maray",
     "rank": "Iron rank",
     "slots": [
@@ -5536,7 +5536,7 @@
     "kicker": "AETHER SYSTEM · OUTWORLDER",
     "essenceLine": "4 of 4 essences"
   },
-  "location": "North shore of Sky Scar Lake, sitting with Jason on Clive’s ritual platform at the water’s edge.",
+  "location": "Guest-wing lounge of Emir’s cloud palace at Sky Scar Lake, with the team and their families.",
   "missions": [
     {
       "kind": "PARTY",
@@ -6312,7 +6312,7 @@
   "worldTime": {
     "day": 171,
     "time": "Evening",
-    "detail": "Evening, north shore of Sky Scar Lake",
+    "detail": "Evening, guest-wing lounge of Emir’s cloud palace at Sky Scar Lake",
     "dayLabel": "171 days in this world"
   },
   "abilityMeta": {
