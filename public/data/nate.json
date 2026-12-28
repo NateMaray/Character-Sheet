@@ -4113,7 +4113,7 @@
       }
     ]
   },
-  "rev": "2026-11-23-aether-2037",
+  "rev": "2026-11-23-aether-2066",
   "gear": {
     "doll": [
       [
@@ -4310,11 +4310,6 @@
         "qty": 1,
         "name": "Awakening Stone of the Tempest",
         "note": "Unranked, rare. Claimed from Jason's team pot against Nate's share (found in the 3-storey domed hall, midday day 168); holding unabsorbed until after the trial rewards."
-      },
-      {
-        "qty": 1,
-        "name": "Awakening Stone of the Reaper",
-        "note": "Unranked, legendary (consumable, awakening stone). An awakening stone sharing affinity with the Reaper. Requirements: Unawakened essence ability. Effect: Awakens an essence ability. Handed out by Shade to every Second Trial survivor in Central Tower Square, sunset day 171."
       },
       {
         "qty": 1,
@@ -4723,7 +4718,7 @@
       {
         "qty": "",
         "name": "Invictus",
-        "note": "Bonded iron-rank rare war hammer forged with Gary: Charged (extra lightning on hit) and Return (free; comes back after a hit or at about 100 ft). Stowed in Pocket Space after the training-hall session (night day 171).",
+        "note": "Bonded iron-rank rare war hammer forged with Gary: Charged (extra lightning on hit) and Return (free; comes back after a hit or at about 100 ft). Stowed in Pocket Space.",
         "slot": "Main hand",
         "empty": "empty"
       },
@@ -5331,7 +5326,7 @@
       }
     ]
   },
-  "next": "Order of the Reaper: keep its survival secret.\nRacial evolutions: keep Jason’s quest as their cause secret.\nFarrah’s wake: Nate promised Gary food and drinks to honour her back in Greenstone.\nAwakening stones: Reaper, Conduit, Tempest, and Focus in Pocket Space; Persistence and Pursuit in the guest-suite chest (4 open ability slots; holding Lightning slot for a shaping stone).\nOrder of the Reaper books: skill books and guides in Pocket Space, none absorbed.\nImmortal Crest: apply with a mystical tattooist back in Greenstone.\nHunter’s Road IV: 48/75 iron-rank kills.\nUpstream: see Emir in his study back in Greenstone; wait for his word.\nSera (Seven): promised to buy her the expensive wine after the iron-rank hunt.\nNeil: still wants that drink.",
+  "next": "Order of the Reaper: keep its survival secret.\nRacial evolutions: keep Jason’s quest as their cause secret.\nFarrah’s wake: Nate promised Gary food and drinks to honour her back in Greenstone.\nAwakening stones: Conduit, Tempest, and Focus in Pocket Space; Persistence and Pursuit in the guest-suite chest (2 open ability slots: Star and Wind).\nOrder of the Reaper books: skill books and guides in Pocket Space, none absorbed.\nImmortal Crest: apply with a mystical tattooist back in Greenstone.\nHunter’s Road IV: 48/75 iron-rank kills.\nUpstream: see Emir in his study back in Greenstone; wait for his word.\nSera (Seven): promised to buy her the expensive wine after the iron-rank hunt.\nNeil: still wants that drink.",
   "about": "Nate Maray's campaign sheet. Edit this file after each scene and set rev to a new string. Equip, loadouts, and pinned tabs stay on the phone. See DATA_SCHEMA.md.",
   "coins": "0 silver · 24 bronze · 14190 iron · 330 lesser",
   "racial": [
@@ -5341,7 +5336,7 @@
     },
     {
       "name": "Chosen Variable",
-      "detail": "Evolved from Unknown Variable. Language adaptation. Can absorb essences, awakening stones, and skill books. Immune to uninvited identification, tracking, and external interface interference. May voluntarily lower the veil for chosen allies to join allied party interfaces, share party voice, and exchange status links, withdrawing access at will. Currently lowered for Jason's party. Member of the party led by Jason Asano since evening day 171."
+      "detail": "Evolved from Unknown Variable. Language adaptation. Can absorb essences, awakening stones, and skill books. Immune to uninvited identification, tracking, and external interface interference. May voluntarily lower the veil for chosen allies to join allied party interfaces, share party voice, and exchange status links, withdrawing access at will. Currently lowered for Jason's party, whose members can read your abilities through the Party Interface. Member of the party led by Jason Asano since evening day 171."
     },
     {
       "name": "Combat Overlay",
@@ -5357,7 +5352,7 @@
     },
     {
       "name": "Star Chart",
-      "detail": "Reveals the area as he explores."
+      "detail": "Reveals the area as he explores. Locates party members within communication range."
     }
   ],
   "status": {
@@ -5425,11 +5420,11 @@
       "value": "100%"
     },
     {
-      "pct": 100,
-      "note": "Full; 0 [Momentum].",
+      "pct": 87,
+      "note": "Recovering; 0 [Momentum].",
       "tone": "mana",
       "label": "MANA",
-      "value": "100%"
+      "value": "87%"
     },
     {
       "pct": 100,
@@ -5492,7 +5487,7 @@
   "essences": [
     {
       "name": "Lightning",
-      "state": "Absorbed (bonded to Speed)"
+      "state": "Absorbed (bonded to Speed, Iron 0). All 5 abilities awakened; Speed advances with the lowest-rank Lightning ability."
     },
     {
       "name": "Star",
@@ -5504,11 +5499,11 @@
     },
     {
       "name": "Comet",
-      "state": "Confluence, claimed (bonded to Spirit)"
+      "state": "Confluence, claimed (bonded to Spirit, Iron 0). All 5 abilities awakened; Spirit advances with the lowest-rank Comet ability."
     }
   ],
   "identity": {
-    "asOf": "Morning, day 172 in this world, Emir’s cloud palace",
+    "asOf": "Afternoon, day 172 in this world, Emir’s cloud palace",
     "name": "Nate Maray",
     "rank": "Iron rank",
     "slots": [
@@ -5536,7 +5531,7 @@
     "kicker": "AETHER SYSTEM · OUTWORLDER",
     "essenceLine": "4 of 4 essences"
   },
-  "location": "Kitchen of the guest suite adjoining the terrace in Emir’s cloud palace at Sky Scar Lake, preparing shortbread with Jason.",
+  "location": "Just outside the guest-wing lounge of Emir’s cloud palace at Sky Scar Lake, where the team has gathered.",
   "missions": [
     {
       "kind": "PARTY",
@@ -6307,16 +6302,38 @@
       "detail": "Channel lightning through your body for as long as you sustain it: sharply faster movement, reflexes and attacks, and extra lightning damage on your strikes. Cost: Low mana [5%] to start, then low mana [3%] and very low stamina [2%] every 10 seconds. Cooldown: 30 seconds after it ends.",
       "essence": "Lightning",
       "progress": 66
+    },
+    {
+      "tag": "Lightning · Special ability (lightning, manipulation)",
+      "name": "Arcwright",
+      "rank": "Iron 0",
+      "ranks": {
+        "Bronze": "Range extends to about 60 ft and you can shape several arcs at once. (Magic Society record, nearest match; not guaranteed, revealed at rank-up.)"
+      },
+      "detail": "Conjure and shape lightning within about 30 ft. Bend arcs around cover, form a lash or a tether that pulls its ends together, or coat a weapon, thrown item, or part of your body. Shaped lightning deals lightning damage and inflicts [Static Charge]. You can move [Static Charge] from one enemy to another in range, or discharge all of it on one enemy for a jolt that briefly stuns, stronger for each instance consumed. Cost: Low mana [4%] to start, then very low mana [1%] every 5 seconds. Cooldown: None.",
+      "essence": "Lightning",
+      "progress": 0
+    },
+    {
+      "tag": "Comet · Spell (omen, fire, necrotic)",
+      "name": "Reaper's Comet",
+      "rank": "Iron 0",
+      "ranks": {
+        "Bronze": "The fall also strikes enemies within about 10 ft of the target for reduced damage. (Magic Society record, nearest match; not guaranteed, revealed at rank-up.)"
+      },
+      "detail": "Hang a dark comet over one enemy you can see within about 60 ft for up to 20 seconds. It follows the target and inflicts [Comet Burn] every 4 seconds, or every 2 seconds while you are moving. When it ends or you release it, the comet falls on the target, dealing necrotic and fire damage that scales with the instances of [Comet Burn] on it. The instances are not consumed. Cost: Moderate mana [10%]. Cooldown: 30 seconds.",
+      "essence": "Comet",
+      "progress": 0
     }
   ],
   "worldTime": {
     "day": 172,
-    "time": "Morning",
-    "detail": "Morning, guest-suite kitchen of Emir’s cloud palace at Sky Scar Lake",
+    "time": "Afternoon",
+    "detail": "Afternoon, guest-wing lounge of Emir’s cloud palace at Sky Scar Lake",
     "dayLabel": "172 days in this world"
   },
   "abilityMeta": {
-    "slotsLabel": "LIGHTNING 4/5 · STAR 4/5 · WIND 4/5 · COMET 4/5 AWAKENED",
+    "slotsLabel": "LIGHTNING 5/5 · STAR 4/5 · WIND 4/5 · COMET 5/5 AWAKENED",
     "racialLabel": "RACIAL (OUTWORLDER)"
   },
   "achievements": [
