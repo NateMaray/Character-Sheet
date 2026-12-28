@@ -4113,7 +4113,7 @@
       }
     ]
   },
-  "rev": "2026-11-23-aether-2199",
+  "rev": "2026-11-23-aether-2250",
   "gear": {
     "doll": [
       [
@@ -4191,9 +4191,9 @@
         "slot": ""
       },
       {
-        "qty": 11,
+        "qty": 5,
         "name": "Squid skewers (harbour squid)",
-        "note": "Fried, extra crispy, from Bette's stall on the harbour docks (dusk day 108). Stays hot in Pocket Space. Two eaten at dawn on day 152, Dry Wells command tent. Two more eaten late morning day 153 at the river camp. Two given to Pell around noon day 153. Four taken out at the river camp command tent, early afternoon day 153: two eaten, two given to the crossbow silver. One eaten at main camp, morning day 154.",
+        "note": "Fried, extra crispy, from Bette's stall on the harbour docks (dusk day 108). Stays hot in Pocket Space. Two eaten at dawn on day 152, Dry Wells command tent. Two more eaten late morning day 153 at the river camp. Two given to Pell around noon day 153. Four taken out at the river camp command tent, early afternoon day 153: two eaten, two given to the crossbow silver. One eaten at main camp, morning day 154. Six given to Ravi, morning day 174. One of the remaining is currently in hand.",
         "slot": ""
       },
       {
@@ -4215,7 +4215,7 @@
         "slot": ""
       },
       {
-        "qty": 148,
+        "qty": 138,
         "name": "Crystal wash",
         "note": "Bought from Jory Tillman's clinic in Old City (day 164, 225 iron for 150 bottles; crates left with Jory). Alchemical cleaning solution that strips dirt, sweat, and grime from skin and gear.",
         "slot": ""
@@ -4318,18 +4318,8 @@
       },
       {
         "qty": 1,
-        "name": "Immortal Crest",
-        "note": "Iron rank, rare (consumable, tattoo). An object that allows the soul to mark the body. Effect: When applied by a mystical tattooist, this item will draw out a soul crest. This item can only be used on an iron-rank essence user. Fifth Trial reward, evening day 171."
-      },
-      {
-        "qty": 1,
         "name": "Order of the Reaper Book Collection",
         "note": "Iron rank (collection, skill books and guides). The collected teachings of the Order of the Reaper: stealth, locks and traps, killing, and the Way of the Reaper. Each volume is paired: one consumable iron-rank skill book and one written guide with a blue gem set in its cover. The Way of the Reaper volumes cover its five forms: Hierophant, Sage, Trickster, Hunter, and Hermit. Skill book requirements: Ability to use skill books. Skill book effect: Imparts the iron-rank techniques of that volume. Guide effect: Touching the cover gem projects an instructor who teaches from any page. None absorbed. Taken from the summit library of the Central Tower, evening day 171."
-      },
-      {
-        "qty": 1,
-        "name": "Awakening Stone of Focus",
-        "note": "Unranked, uncommon (consumable, awakening stone). An awakening stone containing an undistracted power. Requirements: Unawakened essence ability. Effect: Awakens an essence ability. Mission reward from Beneath the Lake, evening day 171."
       },
       {
         "qty": 3,
@@ -4343,20 +4333,14 @@
       },
       {
         "qty": 1,
-        "name": "Lightning Essence",
-        "note": "Unranked, uncommon. A 6-inch storm-blue cube pulled from the lightning upwelling crack under the Old City drains, night day 92. Nate already has 4/4 essences, so he can't absorb it. Options per Rufus: sell, trade, or keep for someone; mention it only to Director Arella. Taken from the guest-suite chest, night day 173.",
+        "name": "Racer Float Disc",
+        "note": "Deep blue, silver-trimmed, platter-sized standing personal float disc, steered by shifting weight. Faster and steadier than standard discs, with a grip enchantment that helps keep the rider's feet planted. Doesn't work in Greenstone's low magical density. Bought from Ravi in the Jayapura trade hall for 900 iron, morning day 174; Ravi will repair it free if it breaks while Nate is in Jayapura.",
         "slot": ""
       },
       {
         "qty": 1,
-        "name": "Awakening Stone of Persistence",
-        "note": "Unranked, common. Sweep the Chain optional reward, morning day 154. Taken from the guest-suite chest, night day 173.",
-        "slot": ""
-      },
-      {
-        "qty": 1,
-        "name": "Awakening Stone of the Pursuit",
-        "note": "Unranked, common. Hunter's Road III reward, past midnight day 148. Theme: running prey down; chasing, closing distance, not letting go. Not absorbed. Taken from the guest-suite chest, night day 173.",
+        "name": "Enchanted Six-String Guitar",
+        "note": "Iron rank, common (instrument). Dark-wood hollow-body plucked instrument refitted by Mala with a new bone nut, bridge and six steel-wound strings, inlaid with silver runes around the soundhole; tuned to EADGBE. Passively draws ambient magic to hold its set tuning and resist damp and travel wear; feeding it a trickle of mana projects the sound cleanly and weaves coloured light ribbons into the music. Bought from Mala on Jayapura’s lower harbour terraces for 300 iron (3 silver), early afternoon day 174; comes with a padded leather carry-case and a spare set of strings.",
         "slot": ""
       }
     ],
@@ -4491,6 +4475,17 @@
           }
         ],
         "place": "Cloud-stuff chest contents, kept by Emir Bahadir's staff for return in Greenstone"
+      },
+      {
+        "items": [
+          {
+            "qty": 1,
+            "name": "Immortal Crest",
+            "note": "Iron rank, rare (consumable, tattoo). An object that allows the soul to mark the body. Effect: When applied by a mystical tattooist, this item will draw out a soul crest. This item can only be used on an iron-rank essence user. Fifth Trial reward, evening day 171.",
+            "slot": ""
+          }
+        ],
+        "place": "Locked drawer in Tilly's back workroom, Jayapura tattoo shop"
       }
     ],
     "outfits": [
@@ -4660,52 +4655,20 @@
         "empty": "empty",
         "clothes": [
           {
-            "name": "Gilbert's bespoke armour set",
-            "slot": "Outfit"
+            "name": "Slate-blue shirt with silver vine embroidery",
+            "slot": "Torso"
           },
           {
-            "name": "Tracker's Fang Pendant",
-            "slot": "Neck"
+            "name": "Royal purple wrap trousers",
+            "slot": "Legs"
+          },
+          {
+            "name": "Sea-blue woven-thong sandals",
+            "slot": "Shoes"
           },
           {
             "name": "Penhallow's seeker vial",
             "slot": "Neck"
-          },
-          {
-            "name": "Undertow Charm",
-            "slot": "Neck"
-          },
-          {
-            "name": "Desert-Walker's Cooling Band",
-            "slot": "Wrist"
-          },
-          {
-            "name": "Mirehide Wraps",
-            "slot": "Hands"
-          },
-          {
-            "name": "Quiet-Step boot wraps (iron rank)",
-            "slot": "Shoes"
-          },
-          {
-            "name": "Socks",
-            "slot": "Shoes"
-          },
-          {
-            "name": "Midnight-blue river-lizard hide boots",
-            "slot": "Shoes"
-          },
-          {
-            "name": "Keystone Clasp",
-            "slot": "Torso"
-          },
-          {
-            "name": "Wellspring Band",
-            "slot": "Hands"
-          },
-          {
-            "name": "Greywatch Cloak",
-            "slot": "Torso"
           }
         ]
       },
@@ -5344,9 +5307,9 @@
       }
     ]
   },
-  "next": "Plans: a few days shopping and selling loot in Jayapura (upper guest room at Hester’s), then back to Greenstone.\nChest items: Emir’s staff will return them in Greenstone.\nOrder of the Reaper: keep its survival secret.\nRacial evolutions: keep Jason’s quest as their cause secret.\nFarrah’s wake: hold it with Gary back in Greenstone; Nate brings the food.\nAwakening stones: Conduit, Tempest, Focus, Persistence, and Pursuit in Pocket Space (2 open ability slots: Star and Wind).\nOrder of the Reaper books: skill books and guides in Pocket Space, none absorbed.\nImmortal Crest: apply with a mystical tattooist back in Greenstone.\nHunter’s Road IV: 48/75 iron-rank kills.\nUpstream: see Emir in his study back in Greenstone; wait for his word.\nSera (Seven): promised to buy her the expensive wine after the iron-rank hunt.\nNeil: still wants that drink.",
+  "next": "Plans: a few days shopping and selling loot in Jayapura (upper guest room at Hester’s), then back to Greenstone.\nAuction: collect earnings from broker Devika morning day 175; check the 2 PM auction catalogue daily.\nChest items: Emir’s staff will return them in Greenstone.\nOrder of the Reaper: keep its survival secret.\nRacial evolutions: keep Jason’s quest as their cause secret.\nFarrah’s wake: hold it with Gary back in Greenstone; Nate brings the food.\nAwakening stones: Conduit and Tempest in Pocket Space (2 open ability slots: Star and Wind).\nOrder of the Reaper books: skill books and guides in Pocket Space, none absorbed.\nImmortal Crest: left with Tilly in Jayapura; come back day 176 for application (20 silver, paid after the auctions).\nHunter’s Road IV: 48/75 iron-rank kills.\nUpstream: see Emir in his study back in Greenstone; wait for his word.\nSera (Seven): promised to buy her the expensive wine after the iron-rank hunt.\nNeil: still wants that drink.",
   "about": "Nate Maray's campaign sheet. Edit this file after each scene and set rev to a new string. Equip, loadouts, and pinned tabs stay on the phone. See DATA_SCHEMA.md.",
-  "coins": "0 silver · 24 bronze · 14190 iron · 330 lesser",
+  "coins": "0 silver · 0 bronze · 12830 iron · 330 lesser",
   "racial": [
     {
       "name": "Relentless Momentum",
@@ -5438,11 +5401,11 @@
       "value": "100%"
     },
     {
-      "pct": 100,
-      "note": "Full; 0 [Momentum].",
+      "pct": 96,
+      "note": "Recovering; 0 [Momentum].",
       "tone": "mana",
       "label": "MANA",
-      "value": "100%"
+      "value": "96%"
     },
     {
       "pct": 100,
@@ -5498,6 +5461,10 @@
       "value": "Turning Millstone I (iron rank, DM-made smith's style): everything moves in a circle and nothing resets. Forms: Millstone Turn (pivot on a planted foot, turn a strike aside with the arm, carry it into a counter); Grinding Wheel (hammer swings loop around the body so each strike feeds the next); Empty Hand (without Invictus, the circle continues with palm, elbow and footwork). Absorbed from a skill book while conscious, late morning day 87; Millstone Turn consolidated in meditation early evening day 87 (holds at medium speed, still needs work at full speed); Grinding Wheel and Empty Hand still to drill with Rufus. No mana cost."
     },
     {
+      "label": "Magical tattoo",
+      "value": "Damage Boost (iron rank), right pectoral: a deep amber sigil of a starburst inside a ring. Trigger it to make your next attack, physical or magical, deal about 50% more damage. Single use; recharges in about three hours. Purged on reaching bronze rank. Applied by Tilly in Jayapura, morning day 174, for 20 bronze. Status: ready."
+    },
+    {
       "label": "System",
       "value": "Aether, a talking interface. Narrates fixed rewards, speaks sparingly, cannot see Jason's interface."
     }
@@ -5521,7 +5488,7 @@
     }
   ],
   "identity": {
-    "asOf": "Morning, day 174 in this world, Jayapura, Pranay",
+    "asOf": "Dawn, day 175 in this world, Jayapura, Pranay",
     "name": "Nate Maray",
     "rank": "Iron rank",
     "slots": [
@@ -5549,7 +5516,7 @@
     "kicker": "AETHER SYSTEM · OUTWORLDER",
     "essenceLine": "4 of 4 essences"
   },
-  "location": "Riding a borrowed float disc through the upper streets of Jayapura, Pranay, with the team and Hester.",
+  "location": "In his upper guest room at Hester’s clifftop family house in Jayapura, Pranay, practicing Arcwright finger-snaps in his casual clothes at dawn.",
   "missions": [
     {
       "kind": "PARTY",
@@ -6239,7 +6206,7 @@
       },
       "detail": "See fine detail at great distances; line of sight only. Focusing on a creature for a moment inflicts [Exposed]: your next hit on it partially ignores armour and deals increased damage, consuming it. One target at a time. Attacks you make from above deal increased damage, more for each instance of [Starweight] on the target. Cost: None. Cooldown: None.",
       "essence": "Star",
-      "progress": 63
+      "progress": 64
     },
     {
       "tag": "Lightning · Spell (lightning, chain)",
@@ -6330,7 +6297,7 @@
       },
       "detail": "Conjure and shape lightning within about 30 ft. Bend arcs around cover, form a lash or a tether that pulls its ends together, or coat a weapon, thrown item, or part of your body. Shaped lightning deals lightning damage and inflicts [Static Charge]. You can move [Static Charge] from one enemy to another in range, or discharge all of it on one enemy for a jolt that briefly stuns, stronger for each instance consumed. Cost: Low mana [4%] to start, then very low mana [1%] every 5 seconds. Cooldown: None.",
       "essence": "Lightning",
-      "progress": 7
+      "progress": 10
     },
     {
       "tag": "Comet · Spell (omen, fire, necrotic)",
@@ -6345,10 +6312,10 @@
     }
   ],
   "worldTime": {
-    "day": 174,
-    "time": "Morning",
-    "detail": "Morning, upper streets of Jayapura, Pranay",
-    "dayLabel": "174 days in this world"
+    "day": 175,
+    "time": "Dawn",
+    "detail": "Dawn, upper guest room at Hester’s clifftop house, Jayapura, Pranay",
+    "dayLabel": "175 days in this world"
   },
   "abilityMeta": {
     "slotsLabel": "LIGHTNING 5/5 · STAR 4/5 · WIND 4/5 · COMET 5/5 AWAKENED",
