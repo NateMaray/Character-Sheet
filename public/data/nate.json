@@ -4113,7 +4113,7 @@
       }
     ]
   },
-  "rev": "2026-11-23-aether-2066",
+  "rev": "2026-11-23-aether-2199",
   "gear": {
     "doll": [
       [
@@ -4215,7 +4215,7 @@
         "slot": ""
       },
       {
-        "qty": 149,
+        "qty": 148,
         "name": "Crystal wash",
         "note": "Bought from Jory Tillman's clinic in Old City (day 164, 225 iron for 150 bottles; crates left with Jory). Alchemical cleaning solution that strips dirt, sweat, and grime from skin and gear.",
         "slot": ""
@@ -4340,6 +4340,24 @@
         "qty": 1,
         "name": "Mana potion (bronze rank)",
         "note": "Bronze rank, common (consumable, potion). Hidden objective reward from Beneath the Lake (Trial-Proven), evening day 171."
+      },
+      {
+        "qty": 1,
+        "name": "Lightning Essence",
+        "note": "Unranked, uncommon. A 6-inch storm-blue cube pulled from the lightning upwelling crack under the Old City drains, night day 92. Nate already has 4/4 essences, so he can't absorb it. Options per Rufus: sell, trade, or keep for someone; mention it only to Director Arella. Taken from the guest-suite chest, night day 173.",
+        "slot": ""
+      },
+      {
+        "qty": 1,
+        "name": "Awakening Stone of Persistence",
+        "note": "Unranked, common. Sweep the Chain optional reward, morning day 154. Taken from the guest-suite chest, night day 173.",
+        "slot": ""
+      },
+      {
+        "qty": 1,
+        "name": "Awakening Stone of the Pursuit",
+        "note": "Unranked, common. Hunter's Road III reward, past midnight day 148. Theme: running prey down; chasing, closing distance, not letting go. Not absorbed. Taken from the guest-suite chest, night day 173.",
+        "slot": ""
       }
     ],
     "stored": [
@@ -4370,18 +4388,6 @@
             "slot": ""
           },
           {
-            "qty": 1,
-            "name": "Awakening Stone of Persistence",
-            "note": "Unranked, common. Sweep the Chain optional reward, morning day 154.",
-            "slot": ""
-          },
-          {
-            "qty": 1,
-            "name": "Lightning Essence",
-            "note": "Unranked, uncommon. A 6-inch storm-blue cube pulled from the lightning upwelling crack under the Old City drains, night day 92. Nate already has 4/4 essences, so he can't absorb it. Options per Rufus: sell, trade, or keep for someone; mention it only to Director Arella. Left in the Geller chest, river camp supply tent (ledger: Nate Maray, Kessler's team), early afternoon day 152; returned when the team leaves the astral space.",
-            "slot": ""
-          },
-          {
             "qty": 13,
             "name": "Lightning Quintessence",
             "note": "Iron rank, common. 2 prior + 1 from Something in the Cellar reward (midday day 107). +1 Sixteen Signatures reward (day 143). +1 A Quiet House main (day 144). +1 Eyes in the Dark bonus (past midnight day 147). +1 Abandon the Lead Barge optional (late morning day 148). +1 Clear the Shallows main, +1 hidden (early morning day 149). +1 Conspicuous main (night day 151). +1 Running Water bonus (night day 151). +1 Recall bonus (early afternoon day 152). Left in the Geller chest, river camp supply tent (ledger: Nate Maray, Kessler's team), early afternoon day 152; returned when the team leaves the astral space.",
@@ -4409,12 +4415,6 @@
             "qty": 2,
             "name": "Earth Quintessence (bronze rank)",
             "note": "Bronze rank, common. Crafting material. Looted from the bronze-rank under-sand hunter beside the second barge, late morning day 148 (Ashe's terms: half of the haul to the lead barge master for runner repairs). Left in the Geller chest, river camp supply tent (ledger: Nate Maray, Kessler's team), early afternoon day 152; returned when the team leaves the astral space.",
-            "slot": ""
-          },
-          {
-            "qty": 1,
-            "name": "Awakening Stone of the Pursuit",
-            "note": "Unranked, common. Hunter's Road III reward, past midnight day 148. Theme: running prey down; chasing, closing distance, not letting go. Not absorbed. Left in the Geller chest, river camp supply tent (ledger: Nate Maray, Kessler's team), early afternoon day 152; returned when the team leaves the astral space.",
             "slot": ""
           },
           {
@@ -4490,77 +4490,10 @@
             "slot": ""
           }
         ],
-        "place": "Cloud-stuff chest, east-wing guest suite, Emir Bahadir's cloud palace"
+        "place": "Cloud-stuff chest contents, kept by Emir Bahadir's staff for return in Greenstone"
       }
     ],
     "outfits": [
-      {
-        "name": "First look",
-        "items": [
-          "Gilbert's bespoke armour set",
-          "Tracker's Fang Pendant",
-          "Hushweave Scarf",
-          "Undertow Charm",
-          "Slate-blue shirt with silver vine embroidery",
-          "Desert-Walker's Cooling Band",
-          "Crimson wrap trousers",
-          "Quiet-Step boot wraps (iron rank)",
-          "Sea-blue woven-thong sandals",
-          "Waterskin (cold pool water)"
-        ],
-        "pieces": [
-          {
-            "name": "Gilbert's bespoke armour set",
-            "slot": "Armour",
-            "source": "gear"
-          },
-          {
-            "name": "Tracker's Fang Pendant",
-            "slot": "Body",
-            "source": "wardrobe"
-          },
-          {
-            "name": "Hushweave Scarf",
-            "slot": "Body",
-            "source": "wardrobe"
-          },
-          {
-            "name": "Undertow Charm",
-            "slot": "Body",
-            "source": "wardrobe"
-          },
-          {
-            "name": "Slate-blue shirt with silver vine embroidery",
-            "slot": "Body",
-            "source": "wardrobe"
-          },
-          {
-            "name": "Desert-Walker's Cooling Band",
-            "slot": "Body",
-            "source": "wardrobe"
-          },
-          {
-            "name": "Crimson wrap trousers",
-            "slot": "Body",
-            "source": "wardrobe"
-          },
-          {
-            "name": "Quiet-Step boot wraps (iron rank)",
-            "slot": "Body",
-            "source": "wardrobe"
-          },
-          {
-            "name": "Sea-blue woven-thong sandals",
-            "slot": "Body",
-            "source": "wardrobe"
-          },
-          {
-            "name": "Waterskin (cold pool water)",
-            "slot": "Belt / sheath",
-            "source": "gear"
-          }
-        ]
-      },
       {
         "name": "Armor",
         "items": [
@@ -4614,6 +4547,74 @@
             "name": "Midnight-blue river-lizard hide boots",
             "slot": "Body",
             "source": "wardrobe"
+          },
+          {
+            "name": "Waterskin (cold pool water)",
+            "slot": "Belt / sheath",
+            "source": "gear"
+          }
+        ]
+      },
+      {
+        "name": "Nothing",
+        "items": [
+          "Invictus",
+          "Replenishing Marble Pouch",
+          "Waterskin (cold pool water)"
+        ],
+        "pieces": [
+          {
+            "name": "Invictus",
+            "slot": "Main hand",
+            "source": "gear"
+          },
+          {
+            "name": "Replenishing Marble Pouch",
+            "slot": "Off hand",
+            "source": "gear"
+          },
+          {
+            "name": "Waterskin (cold pool water)",
+            "slot": "Belt / sheath",
+            "source": "gear"
+          }
+        ]
+      },
+      {
+        "name": "Casual",
+        "items": [
+          "Slate-blue shirt with silver vine embroidery",
+          "Royal purple wrap trousers",
+          "Sea-blue woven-thong sandals",
+          "Invictus",
+          "Replenishing Marble Pouch",
+          "Waterskin (cold pool water)"
+        ],
+        "pieces": [
+          {
+            "name": "Slate-blue shirt with silver vine embroidery",
+            "slot": "Body",
+            "source": "wardrobe"
+          },
+          {
+            "name": "Royal purple wrap trousers",
+            "slot": "Body",
+            "source": "wardrobe"
+          },
+          {
+            "name": "Sea-blue woven-thong sandals",
+            "slot": "Body",
+            "source": "wardrobe"
+          },
+          {
+            "name": "Invictus",
+            "slot": "Main hand",
+            "source": "gear"
+          },
+          {
+            "name": "Replenishing Marble Pouch",
+            "slot": "Off hand",
+            "source": "gear"
           },
           {
             "name": "Waterskin (cold pool water)",
@@ -4732,7 +4733,7 @@
       {
         "qty": "",
         "name": "Waterskin (cold pool water)",
-        "note": "Full, from the Mallow's Cup pool. Given by the young crewman with the boat hook, midday day 149.",
+        "note": "Mostly full, from the Mallow's Cup pool. Given by the young crewman with the boat hook, midday day 149.",
         "slot": "Belt / sheath",
         "empty": "none"
       }
@@ -5213,7 +5214,24 @@
       "5bea6279-1480-4b53-80da-a5f84a965af1",
       "d95c2156-e877-4bc8-a367-8b8c1d3818c9",
       "3046f44c-a0a2-4e00-9ee5-00e13ea4ff0d",
-      "d71b1a41-9f38-4d5e-a29a-fc7a4a2f5d9a"
+      "d71b1a41-9f38-4d5e-a29a-fc7a4a2f5d9a",
+      "bcc9fb79-eb85-4273-af27-74bb79a0f1d1",
+      "cd2a3578-74ad-4f8e-b1b5-d0fcc7e4d2e0",
+      "3fbbfa08-1695-4800-afa0-346a5ee815fa",
+      "cc5b8f41-29c5-48fc-abd6-83a0953dd7f3",
+      "dcc0707d-e638-4cfa-b5a2-deaed82ddeda",
+      "d4ce4eee-1fb3-4115-ae5e-56a0adc9f4d8",
+      "74834846-43a4-42df-8bbd-5754ade9e0c7",
+      "5c7db83d-78f5-4a77-a2c4-bc0fb43470f1",
+      "b64c21ac-c30d-4d08-ba3f-6b366de88206",
+      "bf9dc827-0bd6-433b-a81f-81c0fe27f424",
+      "57f4f800-743f-4f6c-9def-8d784764b8f0",
+      "e9756a0e-0dd0-4e01-8cb3-ff6a7c6d854e",
+      "4e80d9f2-0f4e-40a6-8303-f9c0ee0d4436",
+      "3a16e8b0-10f6-4e67-b0b2-17cad178bcd3",
+      "4639bd63-7a00-4d8f-8cfd-28a6a94de5cf",
+      "1d0b6550-14ed-45e6-9341-cfd7816bb503",
+      "67747a9d-ea24-475e-b7ba-7f00c7df7b8b"
     ],
     "defaultLoadouts": [
       {
@@ -5326,7 +5344,7 @@
       }
     ]
   },
-  "next": "Order of the Reaper: keep its survival secret.\nRacial evolutions: keep Jason’s quest as their cause secret.\nFarrah’s wake: Nate promised Gary food and drinks to honour her back in Greenstone.\nAwakening stones: Conduit, Tempest, and Focus in Pocket Space; Persistence and Pursuit in the guest-suite chest (2 open ability slots: Star and Wind).\nOrder of the Reaper books: skill books and guides in Pocket Space, none absorbed.\nImmortal Crest: apply with a mystical tattooist back in Greenstone.\nHunter’s Road IV: 48/75 iron-rank kills.\nUpstream: see Emir in his study back in Greenstone; wait for his word.\nSera (Seven): promised to buy her the expensive wine after the iron-rank hunt.\nNeil: still wants that drink.",
+  "next": "Plans: a few days shopping and selling loot in Jayapura (upper guest room at Hester’s), then back to Greenstone.\nChest items: Emir’s staff will return them in Greenstone.\nOrder of the Reaper: keep its survival secret.\nRacial evolutions: keep Jason’s quest as their cause secret.\nFarrah’s wake: hold it with Gary back in Greenstone; Nate brings the food.\nAwakening stones: Conduit, Tempest, Focus, Persistence, and Pursuit in Pocket Space (2 open ability slots: Star and Wind).\nOrder of the Reaper books: skill books and guides in Pocket Space, none absorbed.\nImmortal Crest: apply with a mystical tattooist back in Greenstone.\nHunter’s Road IV: 48/75 iron-rank kills.\nUpstream: see Emir in his study back in Greenstone; wait for his word.\nSera (Seven): promised to buy her the expensive wine after the iron-rank hunt.\nNeil: still wants that drink.",
   "about": "Nate Maray's campaign sheet. Edit this file after each scene and set rev to a new string. Equip, loadouts, and pinned tabs stay on the phone. See DATA_SCHEMA.md.",
   "coins": "0 silver · 24 bronze · 14190 iron · 330 lesser",
   "racial": [
@@ -5420,11 +5438,11 @@
       "value": "100%"
     },
     {
-      "pct": 87,
-      "note": "Recovering; 0 [Momentum].",
+      "pct": 100,
+      "note": "Full; 0 [Momentum].",
       "tone": "mana",
       "label": "MANA",
-      "value": "87%"
+      "value": "100%"
     },
     {
       "pct": 100,
@@ -5503,7 +5521,7 @@
     }
   ],
   "identity": {
-    "asOf": "Afternoon, day 172 in this world, Emir’s cloud palace",
+    "asOf": "Morning, day 174 in this world, Jayapura, Pranay",
     "name": "Nate Maray",
     "rank": "Iron rank",
     "slots": [
@@ -5531,7 +5549,7 @@
     "kicker": "AETHER SYSTEM · OUTWORLDER",
     "essenceLine": "4 of 4 essences"
   },
-  "location": "Just outside the guest-wing lounge of Emir’s cloud palace at Sky Scar Lake, where the team has gathered.",
+  "location": "Riding a borrowed float disc through the upper streets of Jayapura, Pranay, with the team and Hester.",
   "missions": [
     {
       "kind": "PARTY",
@@ -6142,7 +6160,7 @@
       },
       "detail": "Mark a creature or object you can see with [Starlit]. You always sense its direction and distance through obstacles, out to about 3,300 ft. One mark at a time. Weapons you throw at it curve toward it, and each thrown hit inflicts [Starweight]. Cost: Very low mana [2%]. Cooldown: None.",
       "essence": "Star",
-      "progress": 74
+      "progress": 76
     },
     {
       "tag": "Wind · Special attack (wind, area)",
@@ -6164,7 +6182,7 @@
       },
       "detail": "Your weapon, fist or thrown weapon ignites with a comet trail. The strike consumes all your [Momentum], dealing extra damage for each, and inflicts [Comet Burn]. Cost: Low mana [6%] and low stamina [5%]. Cooldown: 6 seconds.",
       "essence": "Comet",
-      "progress": 8
+      "progress": 10
     },
     {
       "tag": "Star · Conjuration (star, light, healing)",
@@ -6175,7 +6193,7 @@
       },
       "detail": "Conjure three motes of starlight that orbit you and give off light. Fling a mote at a target within about 60 ft for star damage and [Starweight], or ground all three to form a 10-ft pool of starlit water for 1 minute in which allies slowly recover health and stamina. Cost: Moderate mana [10%]; spent motes re-form after 20 seconds for very low mana [1%]. Cooldown: None; the pool once every 3 minutes.",
       "essence": "Star",
-      "progress": 39
+      "progress": 40
     },
     {
       "tag": "Wind · Conjuration (wind, sky, area)",
@@ -6215,13 +6233,13 @@
     {
       "tag": "Star · Special ability (perception, star)",
       "name": "Starward Gaze",
-      "rank": "Iron 0",
+      "rank": "Iron 1",
       "ranks": {
         "Bronze": "Sense magic: enchantments and active magic show in whatever you magnify. (Magic Society record, nearest match; not guaranteed, revealed at rank-up.)"
       },
       "detail": "See fine detail at great distances; line of sight only. Focusing on a creature for a moment inflicts [Exposed]: your next hit on it partially ignores armour and deals increased damage, consuming it. One target at a time. Attacks you make from above deal increased damage, more for each instance of [Starweight] on the target. Cost: None. Cooldown: None.",
       "essence": "Star",
-      "progress": 19
+      "progress": 63
     },
     {
       "tag": "Lightning · Spell (lightning, chain)",
@@ -6243,7 +6261,7 @@
       },
       "detail": "Consuming [Momentum] restores 2% mana and 2% stamina per instance. While you're moving, your natural mana and stamina recovery is as fast as at rest. Cost: None. Cooldown: None.",
       "essence": "Wind",
-      "progress": 61
+      "progress": 63
     },
     {
       "tag": "Comet · Special ability (movement, hunt)",
@@ -6254,7 +6272,7 @@
       },
       "detail": "You move faster while moving toward your [Starlit] target, and your [Momentum] doesn't fade while you do. Each thrown weapon that hits your [Starlit] target grants [Momentum]. Cost: None. Cooldown: None.",
       "essence": "Comet",
-      "progress": 60
+      "progress": 62
     },
     {
       "tag": "Comet · Spell (fire, light, execute)",
@@ -6268,7 +6286,7 @@
       },
       "detail": "Speak the incantation to ignite every [Comet Burn] on a target within about 30 ft in one flare, consuming them all. Deals radiant fire damage that scales with the instances consumed and restores health, stamina and mana for each. Cost: Low mana [5%]. Cooldown: 15 seconds.",
       "essence": "Comet",
-      "progress": 30
+      "progress": 31
     },
     {
       "tag": "Star · Conjuration (star, gravity, darkness)",
@@ -6301,7 +6319,7 @@
       },
       "detail": "Channel lightning through your body for as long as you sustain it: sharply faster movement, reflexes and attacks, and extra lightning damage on your strikes. Cost: Low mana [5%] to start, then low mana [3%] and very low stamina [2%] every 10 seconds. Cooldown: 30 seconds after it ends.",
       "essence": "Lightning",
-      "progress": 66
+      "progress": 67
     },
     {
       "tag": "Lightning · Special ability (lightning, manipulation)",
@@ -6312,7 +6330,7 @@
       },
       "detail": "Conjure and shape lightning within about 30 ft. Bend arcs around cover, form a lash or a tether that pulls its ends together, or coat a weapon, thrown item, or part of your body. Shaped lightning deals lightning damage and inflicts [Static Charge]. You can move [Static Charge] from one enemy to another in range, or discharge all of it on one enemy for a jolt that briefly stuns, stronger for each instance consumed. Cost: Low mana [4%] to start, then very low mana [1%] every 5 seconds. Cooldown: None.",
       "essence": "Lightning",
-      "progress": 0
+      "progress": 7
     },
     {
       "tag": "Comet · Spell (omen, fire, necrotic)",
@@ -6323,14 +6341,14 @@
       },
       "detail": "Hang a dark comet over one enemy you can see within about 60 ft for up to 20 seconds. It follows the target and inflicts [Comet Burn] every 4 seconds, or every 2 seconds while you are moving. When it ends or you release it, the comet falls on the target, dealing necrotic and fire damage that scales with the instances of [Comet Burn] on it. The instances are not consumed. Cost: Moderate mana [10%]. Cooldown: 30 seconds.",
       "essence": "Comet",
-      "progress": 0
+      "progress": 2
     }
   ],
   "worldTime": {
-    "day": 172,
-    "time": "Afternoon",
-    "detail": "Afternoon, guest-wing lounge of Emir’s cloud palace at Sky Scar Lake",
-    "dayLabel": "172 days in this world"
+    "day": 174,
+    "time": "Morning",
+    "detail": "Morning, upper streets of Jayapura, Pranay",
+    "dayLabel": "174 days in this world"
   },
   "abilityMeta": {
     "slotsLabel": "LIGHTNING 5/5 · STAR 4/5 · WIND 4/5 · COMET 5/5 AWAKENED",
