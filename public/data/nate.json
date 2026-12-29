@@ -4113,7 +4113,7 @@
       }
     ]
   },
-  "rev": "2026-11-23-aether-2250",
+  "rev": "2026-11-23-aether-2302",
   "gear": {
     "doll": [
       [
@@ -4133,21 +4133,6 @@
       ]
     ],
     "pocket": [
-      {
-        "qty": "",
-        "name": "Astral Compass Shard",
-        "note": "Transcendent, legendary. Points upstream toward the Mistrun source aperture. Jason, Rufus, Gary, Humphrey, Sophie, Neil, Clive and Emir know it exists; keep it from everyone else."
-      },
-      {
-        "qty": "x2",
-        "name": "Waterskins",
-        "note": "Full. One full waterskin given to Kessler for the prisoners (first light), past midnight day 147. +1 full waterskin given by the young crewman Nate pulled from the hunter's mouth (around noon day 148)."
-      },
-      {
-        "qty": "1",
-        "name": "Minor healing potion",
-        "note": "Gift from Farrah. Save it for real danger."
-      },
       {
         "qty": 13,
         "name": "Healing potion (everyday, iron rank)",
@@ -4203,12 +4188,6 @@
         "slot": ""
       },
       {
-        "qty": "38",
-        "name": "Water Quintessence",
-        "note": "Iron rank, common. Crafting material; also recharges the Desert-Walker's Cooling Band. 1 Odile's (day 94), 1 Cooling Band (day 105), 4 looted on day 106 (Bull Marsh Snatcher, 2 Whip-Fin Eels, Alpha Mangrove Snatcher), 1 from Mud and Teeth bonus (day 106). +1 from Under the Overhangs reward (mid-morning day 108). +1 from Something in the Reeds reward (mid-afternoon day 109). +1 looted from the thorny-tongue frog (mid-afternoon day 109). +1 Drum in the Tall Grass bonus (day 109). +2 Bigger Fish reward (mid-afternoon day 109). +2 looted from the huge thorny-tongue frog (day 109). +1 each looted from the Star-Marked low-iron and high-iron thorny-tongue frogs, north channel (afternoon day 109). +2 Up the Cut reward (sunset day 109). +1 What the Marsh Kept reward (early afternoon day 114). +1 Sixteen Signatures reward (day 143). +1 Call the Gap optional (late morning day 148). +1 Hold the Well main, +1 Hold the Well hidden (early morning day 149). +1 Bottom of the Cup main (early morning day 149). +1 Clear the Shallows optional (early morning day 149). +1 The Empty Tower optional (late afternoon day 149). +1 Follow the Line main (dusk day 151). +1 Running Water main (night day 151). Left in the Geller chest, river camp supply tent (ledger: Nate Maray, Kessler's team), early afternoon day 152; returned when the team leaves the astral space. +1 looted from iron-rank shab (Sky Scar Lake outer air-dome ruins, morning day 168).",
-        "slot": ""
-      },
-      {
         "qty": "",
         "name": "Blue ball on a line",
         "note": "The blue marsh-hide bouncy ball (about 3 in, triple-treated, bounces about 15 ft) in a knotted diamond-mesh spidersilk cage Gary tied, on a 30 ft spidersilk line with a whipped end and a hand loop. Mags’s cart, dusk day 158. Back in Pocket Space, near-farm barn, morning day 161.",
@@ -4232,11 +4211,6 @@
         "note": "Consumable (potion), iron rank. Supplied by Clive from the Magic Society as a backup for the Sky Scar Lake dive."
       },
       {
-        "qty": 19,
-        "name": "Monster Core (Iron)",
-        "note": "Iron-rank monster cores (shab at Sky Scar Lake, Spotted Tree Cat #2, snake-spider in domed hall, scrap golem in stone workshop, 15x margolls in shadowed stone hall; day 168)."
-      },
-      {
         "qty": 1,
         "name": "Medallion of Escape",
         "note": "Silver rank, uncommon (consumable, teleport). Glossy black stone embossed with a scythe on a cord; granted by Shade for choosing Wisdom in the First Trial (City of Fallen Echoes, morning day 168). Effect: Project your aura into the medallion to be immediately evacuated from the astral space. Only functions within the City of Fallen Echoes."
@@ -4248,58 +4222,8 @@
       },
       {
         "qty": 1,
-        "name": "Venom Gland (Iron)",
-        "note": "Iron-rank alchemy reagent (common). Looted from iron-rank snake-spider in the three-storey domed hall, City of Fallen Echoes (midday day 168)."
-      },
-      {
-        "qty": 1,
-        "name": "Metal Quintessence",
-        "note": "Iron-rank quintessence (common). Looted from iron-rank scrap golem in the two-storey stone workshop, City of Fallen Echoes (midday day 168)."
-      },
-      {
-        "qty": 22,
-        "name": "Dog Quintessence",
-        "note": "Iron-rank quintessence (common). Looted from 15x iron-rank margolls in the shadowed stone hall, City of Fallen Echoes (midday day 168)."
-      },
-      {
-        "qty": 3,
-        "name": "Myriad Quintessence",
-        "note": "Iron-rank quintessence (legendary). Looted from 15x iron-rank margolls in the shadowed stone hall, City of Fallen Echoes (midday day 168)."
-      },
-      {
-        "qty": 3,
-        "name": "Lightning Quintessence",
-        "note": "Iron-rank quintessence (common). Mission reward from Mercy's End (afternoon day 168)."
-      },
-      {
-        "qty": 1,
         "name": "Healing potion (bronze rank)",
         "note": "Bronze rank, common (consumable, potion). Hidden objective reward from Mercy's End (afternoon day 168)."
-      },
-      {
-        "qty": 1,
-        "name": "Monster Core (Bronze)",
-        "note": "Bronze rank, common. Looted from solo-killed bronze-rank Four-Armed Scaled Ape at the inner-city crossroads in the City of Fallen Echoes, morning day 169."
-      },
-      {
-        "qty": 2,
-        "name": "Ape Quintessence",
-        "note": "Bronze rank, common. Looted from solo-killed bronze-rank Four-Armed Scaled Ape, morning day 169."
-      },
-      {
-        "qty": 1,
-        "name": "Lizard Quintessence",
-        "note": "Bronze rank, common. Looted from solo-killed bronze-rank Four-Armed Scaled Ape, morning day 169."
-      },
-      {
-        "qty": 1,
-        "name": "Awakening Stone of the Conduit",
-        "note": "Unranked, rare. Mission reward from Reclaimed by Nature (upgraded for extraordinary method), late morning day 169."
-      },
-      {
-        "qty": 2,
-        "name": "Earth Quintessence (Bronze)",
-        "note": "Bronze rank, common. Mission reward from Reclaimed by Nature, late morning day 169."
       },
       {
         "qty": 1,
@@ -4308,23 +4232,13 @@
       },
       {
         "qty": 1,
-        "name": "Awakening Stone of the Tempest",
-        "note": "Unranked, rare. Claimed from Jason's team pot against Nate's share (found in the 3-storey domed hall, midday day 168); holding unabsorbed until after the trial rewards."
+        "name": "Awakening Stone of Ruin",
+        "note": "Unranked, rare. Heavy charcoal-dark stone with fine dull-amber fissures, with a provenance slip. Bought at the Jayapura Trade Hall auction (Lot 3, paddle 19) for 41 silver, afternoon day 176."
       },
       {
         "qty": 1,
         "name": "Surveyor's Lens",
         "note": "Iron rank, rare (tool, lens). Palm-sized brass-rimmed lens of smoked crystal that folds flat into a hinged case. Effect 1: Looking through the lens pierces mundane darkness, fog, smoke, and iron-rank visual illusions or concealment effects out to 150 feet. Effect 2: Highlights active ritual lines, hidden wards, and residual magic traces on surfaces within 30 feet. Third Trial reward, evening day 171."
-      },
-      {
-        "qty": 1,
-        "name": "Order of the Reaper Book Collection",
-        "note": "Iron rank (collection, skill books and guides). The collected teachings of the Order of the Reaper: stealth, locks and traps, killing, and the Way of the Reaper. Each volume is paired: one consumable iron-rank skill book and one written guide with a blue gem set in its cover. The Way of the Reaper volumes cover its five forms: Hierophant, Sage, Trickster, Hunter, and Hermit. Skill book requirements: Ability to use skill books. Skill book effect: Imparts the iron-rank techniques of that volume. Guide effect: Touching the cover gem projects an instructor who teaches from any page. None absorbed. Taken from the summit library of the Central Tower, evening day 171."
-      },
-      {
-        "qty": 3,
-        "name": "Wind Quintessence",
-        "note": "Iron rank, common. Mission reward from Beneath the Lake, evening day 171."
       },
       {
         "qty": 1,
@@ -4339,9 +4253,33 @@
       },
       {
         "qty": 1,
-        "name": "Enchanted Six-String Guitar",
-        "note": "Iron rank, common (instrument). Dark-wood hollow-body plucked instrument refitted by Mala with a new bone nut, bridge and six steel-wound strings, inlaid with silver runes around the soundhole; tuned to EADGBE. Passively draws ambient magic to hold its set tuning and resist damp and travel wear; feeding it a trickle of mana projects the sound cleanly and weaves coloured light ribbons into the music. Bought from Mala on Jayapura’s lower harbour terraces for 300 iron (3 silver), early afternoon day 174; comes with a padded leather carry-case and a spare set of strings.",
-        "slot": ""
+        "name": "Guitar carry-case (padded leather)",
+        "note": "Padded leather carry-case for the Enchanted Six-String Guitar, with a spare set of strings. From Mala, Jayapura, day 174."
+      },
+      {
+        "qty": "",
+        "name": "Astral Compass Shard",
+        "note": "Transcendent, legendary. Points upstream toward the Mistrun source aperture. Jason, Rufus, Gary, Humphrey, Sophie, Neil, Clive and Emir know it exists; keep it from everyone else."
+      },
+      {
+        "qty": 1,
+        "name": "Awakening Stone of the Tempest",
+        "note": "Unranked, rare. Claimed from Jason's team pot against Nate's share (found in the 3-storey domed hall, midday day 168); holding unabsorbed until after the trial rewards."
+      },
+      {
+        "qty": 1,
+        "name": "Awakening Stone of the Conduit",
+        "note": "Unranked, rare. Mission reward from Reclaimed by Nature (upgraded for extraordinary method), late morning day 169."
+      },
+      {
+        "qty": 1,
+        "name": "Order of the Reaper Book Collection",
+        "note": "Iron rank (collection, skill books and guides). The collected teachings of the Order of the Reaper: stealth, locks and traps, killing, and the Way of the Reaper. Each volume is paired: one consumable iron-rank skill book and one written guide with a blue gem set in its cover. The Way of the Reaper volumes cover its five forms: Hierophant, Sage, Trickster, Hunter, and Hermit. Skill book requirements: Ability to use skill books. Skill book effect: Imparts the iron-rank techniques of that volume. Guide effect: Touching the cover gem projects an instructor who teaches from any page. None absorbed. Taken from the summit library of the Central Tower, evening day 171."
+      },
+      {
+        "qty": 10,
+        "name": "Gem berry ice cream (Maren's bowls)",
+        "note": "Ten white glazed bowls of pale pink gem berry ice cream, each under a clean cloth. Made by Maren's kitchen at Emir's Sky Scar Lake palace, noon day 177, for Jason's housewarming party tonight. Bowls belong to Maren; credit goes to Maren first."
       }
     ],
     "stored": [
@@ -4480,12 +4418,12 @@
         "items": [
           {
             "qty": 1,
-            "name": "Immortal Crest",
-            "note": "Iron rank, rare (consumable, tattoo). An object that allows the soul to mark the body. Effect: When applied by a mystical tattooist, this item will draw out a soul crest. This item can only be used on an iron-rank essence user. Fifth Trial reward, evening day 171.",
+            "name": "Enchanted Six-String Guitar",
+            "note": "Iron rank, common (instrument). Dark-wood hollow-body plucked instrument refitted by Mala with a new bone nut, bridge and six steel-wound strings, inlaid with silver runes around the soundhole; tuned to EADGBE. Passively draws ambient magic to hold its set tuning and resist damp and travel wear; feeding it a trickle of mana projects the sound cleanly and weaves coloured light ribbons into the music. Bought from Mala on Jayapura’s lower harbour terraces for 300 iron (3 silver), early afternoon day 174. Its padded leather carry-case and spare strings stay in Pocket Space.",
             "slot": ""
           }
         ],
-        "place": "Locked drawer in Tilly's back workroom, Jayapura tattoo shop"
+        "place": "In Nate's hands, Marina North pier, Greenstone"
       }
     ],
     "outfits": [
@@ -4500,7 +4438,13 @@
           "Quiet-Step boot wraps (iron rank)",
           "Socks",
           "Midnight-blue river-lizard hide boots",
-          "Waterskin (cold pool water)"
+          "Waterskin (cold pool water)",
+          "Keystone Clasp",
+          "Greywatch Cloak",
+          "Mirehide Wraps",
+          "Wellspring Band",
+          "Invictus",
+          "Replenishing Marble Pouch"
         ],
         "pieces": [
           {
@@ -4546,6 +4490,36 @@
           {
             "name": "Waterskin (cold pool water)",
             "slot": "Belt / sheath",
+            "source": "gear"
+          },
+          {
+            "name": "Keystone Clasp",
+            "slot": "Body",
+            "source": "wardrobe"
+          },
+          {
+            "name": "Greywatch Cloak",
+            "slot": "Body",
+            "source": "wardrobe"
+          },
+          {
+            "name": "Mirehide Wraps",
+            "slot": "Body",
+            "source": "wardrobe"
+          },
+          {
+            "name": "Wellspring Band",
+            "slot": "Body",
+            "source": "wardrobe"
+          },
+          {
+            "name": "Invictus",
+            "slot": "Main hand",
+            "source": "gear"
+          },
+          {
+            "name": "Replenishing Marble Pouch",
+            "slot": "Off hand",
             "source": "gear"
           }
         ]
@@ -4655,16 +4629,48 @@
         "empty": "empty",
         "clothes": [
           {
-            "name": "Slate-blue shirt with silver vine embroidery",
+            "name": "Gilbert's bespoke armour set",
+            "slot": "Outfit"
+          },
+          {
+            "name": "Socks",
+            "slot": "Shoes"
+          },
+          {
+            "name": "Midnight-blue river-lizard hide boots",
+            "slot": "Shoes"
+          },
+          {
+            "name": "Quiet-Step boot wraps (iron rank)",
+            "slot": "Shoes"
+          },
+          {
+            "name": "Keystone Clasp",
             "slot": "Torso"
           },
           {
-            "name": "Royal purple wrap trousers",
-            "slot": "Legs"
+            "name": "Greywatch Cloak",
+            "slot": "Torso"
           },
           {
-            "name": "Sea-blue woven-thong sandals",
-            "slot": "Shoes"
+            "name": "Tracker's Fang Pendant",
+            "slot": "Neck"
+          },
+          {
+            "name": "Undertow Charm",
+            "slot": "Neck"
+          },
+          {
+            "name": "Desert-Walker's Cooling Band",
+            "slot": "Wrist"
+          },
+          {
+            "name": "Mirehide Wraps",
+            "slot": "Hands"
+          },
+          {
+            "name": "Wellspring Band",
+            "slot": "Hands"
           },
           {
             "name": "Penhallow's seeker vial",
@@ -4711,12 +4717,6 @@
         "name": "Bert's evening set",
         "note": "Gilbert's Resilient Attire, day 79 (rush job, 30 iron balance paid). Midnight-black knee-length frock coat with a faint silver-blue pinstripe, evening waistcoat, dove-grey dress shirt, dark sharply creased trousers. No enchantments. Breast pocket: Seven's second cream card, violet ink: 'Leave word with Aurel' (sealed note marked 'Seven' left with Aurel, the Heron's waiter, reaches her by morning).",
         "slot": "Outfit"
-      },
-      {
-        "qty": "",
-        "name": "Slate-blue shirt with silver vine embroidery",
-        "note": "Trade hall arcade clothier, day 62.",
-        "slot": "Torso"
       },
       {
         "qty": "",
@@ -4886,7 +4886,7 @@
       },
       {
         "name": "Sea-blue woven-thong sandals",
-        "note": "Arcade sandal-maker, day 62. Free resoling for life.",
+        "note": "Arcade sandal-maker, day 62. Free resoling for life. Currently left on the bed in his top-floor corner bedroom on Jason's houseboat to claim the room (day 177).",
         "slot": "Shoes"
       },
       {
@@ -4999,6 +4999,11 @@
       {
         "name": "Greywatch Cloak",
         "note": "Iron rank [growth], legendary (clothing, cloak). Long charcoal cloak with a muted silver lining and a plain iron clasp. Bonds to the wearer and advances in rank alongside them. Effect 1: Repairs itself and keeps the wearer comfortable in heat, cold, and rain. Effect 2: Tugs the wearer's shoulder when a hostile creature closes in from behind within 30 feet. Effect 3: Once per day, sweep it open to raise a curved 10-foot barrier in front of the wearer or an ally within 20 feet for 5 seconds, blocking attacks at or below the cloak's rank. Hidden Trial reward, evening day 171. Soul-bonded and equipped evening day 171.",
+        "slot": "Torso"
+      },
+      {
+        "name": "Slate-blue shirt with silver vine embroidery",
+        "note": "Taken off for the Immortal Crest at Tilly's (day 176).",
         "slot": "Torso"
       }
     ],
@@ -5307,9 +5312,9 @@
       }
     ]
   },
-  "next": "Plans: a few days shopping and selling loot in Jayapura (upper guest room at Hester’s), then back to Greenstone.\nAuction: collect earnings from broker Devika morning day 175; check the 2 PM auction catalogue daily.\nChest items: Emir’s staff will return them in Greenstone.\nOrder of the Reaper: keep its survival secret.\nRacial evolutions: keep Jason’s quest as their cause secret.\nFarrah’s wake: hold it with Gary back in Greenstone; Nate brings the food.\nAwakening stones: Conduit and Tempest in Pocket Space (2 open ability slots: Star and Wind).\nOrder of the Reaper books: skill books and guides in Pocket Space, none absorbed.\nImmortal Crest: left with Tilly in Jayapura; come back day 176 for application (20 silver, paid after the auctions).\nHunter’s Road IV: 48/75 iron-rank kills.\nUpstream: see Emir in his study back in Greenstone; wait for his word.\nSera (Seven): promised to buy her the expensive wine after the iron-rank hunt.\nNeil: still wants that drink.",
+  "next": "Plans: carry Maren's 10 bowls of ice cream to Jason's housewarming party on the houseboat tonight; return her bowls.\nAvatar stone: signed Constance's hold note; Emir reserves one, void if Nate finds one on the Upstream trip, else exchanged on return for Tempest, Conduit and the Reaper books (ice cream lesson given to Maren, day 177).\nChest items: Emir’s staff will return them in Greenstone.\nOrder of the Reaper: keep its survival secret.\nRacial evolutions: keep Jason’s quest as their cause secret.\nFarrah’s wake: hold it with Gary back in Greenstone; Nate brings the food.\nAwakening stones: Conduit, Tempest and Ruin in Pocket Space (2 open ability slots: Star and Wind).\nOrder of the Reaper books: skill books and guides in Pocket Space, none absorbed.\nHunter’s Road IV: 48/75 iron-rank kills.\nUpstream: after the team's first stretch of Humphrey's training, go upriver to the Mistrun source oasis with Emir, his people and a gold-ranker; keep the shard in Pocket Space and away from large lakes until then.\nSera (Seven): promised to buy her the expensive wine after the iron-rank hunt.\nNeil's drink: tonight after Jason's party shopping; Nate will tell him why he was a loner on Earth.",
   "about": "Nate Maray's campaign sheet. Edit this file after each scene and set rev to a new string. Equip, loadouts, and pinned tabs stay on the phone. See DATA_SCHEMA.md.",
-  "coins": "0 silver · 0 bronze · 12830 iron · 330 lesser",
+  "coins": "12 silver · 6 bronze · 12830 iron · 330 lesser",
   "racial": [
     {
       "name": "Relentless Momentum",
@@ -5401,15 +5406,15 @@
       "value": "100%"
     },
     {
-      "pct": 96,
+      "pct": 90,
       "note": "Recovering; 0 [Momentum].",
       "tone": "mana",
       "label": "MANA",
-      "value": "96%"
+      "value": "90%"
     },
     {
       "pct": 100,
-      "note": "Full; 0 [Momentum].",
+      "note": "Full after lunch; 0 [Momentum].",
       "tone": "stamina",
       "label": "STAMINA",
       "value": "100%"
@@ -5465,6 +5470,14 @@
       "value": "Damage Boost (iron rank), right pectoral: a deep amber sigil of a starburst inside a ring. Trigger it to make your next attack, physical or magical, deal about 50% more damage. Single use; recharges in about three hours. Purged on reaching bronze rank. Applied by Tilly in Jayapura, morning day 174, for 20 bronze. Status: ready."
     },
     {
+      "label": "Immortal Crest",
+      "value": "Permanent glowing soul crest across his back: a blazing silver-blue comet with wind and lightning braided in its tail, arcing across a deep night sky; a hair-thin mended white seam runs through its white-gold core, and six steady warm-amber stars sit sheltered inside the curve of its arc. Applied by Tilly in Jayapura, mid-morning day 176 (20 silver)."
+    },
+    {
+      "label": "Residence",
+      "value": "Jason's cloud houseboat, Marina North, Greenstone: top-floor corner bedroom (moved in day 177, at Jason's invitation)."
+    },
+    {
       "label": "System",
       "value": "Aether, a talking interface. Narrates fixed rewards, speaks sparingly, cannot see Jason's interface."
     }
@@ -5488,7 +5501,7 @@
     }
   ],
   "identity": {
-    "asOf": "Dawn, day 175 in this world, Jayapura, Pranay",
+    "asOf": "Afternoon, day 177 in this world, Marina North, Greenstone",
     "name": "Nate Maray",
     "rank": "Iron rank",
     "slots": [
@@ -5516,7 +5529,7 @@
     "kicker": "AETHER SYSTEM · OUTWORLDER",
     "essenceLine": "4 of 4 essences"
   },
-  "location": "In his upper guest room at Hester’s clifftop family house in Jayapura, Pranay, practicing Arcwright finger-snaps in his casual clothes at dawn.",
+  "location": "Back on the Marina North pier beside Jason's cloud houseboat via Hester's portal, guitar in hand.",
   "missions": [
     {
       "kind": "PARTY",
@@ -6149,7 +6162,7 @@
       },
       "detail": "Your weapon, fist or thrown weapon ignites with a comet trail. The strike consumes all your [Momentum], dealing extra damage for each, and inflicts [Comet Burn]. Cost: Low mana [6%] and low stamina [5%]. Cooldown: 6 seconds.",
       "essence": "Comet",
-      "progress": 10
+      "progress": 11
     },
     {
       "tag": "Star · Conjuration (star, light, healing)",
@@ -6184,7 +6197,7 @@
       },
       "detail": "Conjure a scarf of storm cloud threaded with lightning. Worn, it deflects projectiles and blunts blows, more for each [Momentum] you hold, lets you fall slowly and glide down safely, and lets you run across water as long as you keep your speed. Shed it and the lightning crawls over your body, sharply raising your speed until it reweaves. Cost: Low mana [5%] to conjure, then very low mana [1%] per minute; Shed costs low mana [2%] per second. Cooldown: None; 10 seconds to reweave after a Shed.",
       "essence": "Wind",
-      "progress": 67
+      "progress": 70
     },
     {
       "tag": "Comet · Aura (omen)",
@@ -6206,7 +6219,7 @@
       },
       "detail": "See fine detail at great distances; line of sight only. Focusing on a creature for a moment inflicts [Exposed]: your next hit on it partially ignores armour and deals increased damage, consuming it. One target at a time. Attacks you make from above deal increased damage, more for each instance of [Starweight] on the target. Cost: None. Cooldown: None.",
       "essence": "Star",
-      "progress": 64
+      "progress": 68
     },
     {
       "tag": "Lightning · Spell (lightning, chain)",
@@ -6297,7 +6310,7 @@
       },
       "detail": "Conjure and shape lightning within about 30 ft. Bend arcs around cover, form a lash or a tether that pulls its ends together, or coat a weapon, thrown item, or part of your body. Shaped lightning deals lightning damage and inflicts [Static Charge]. You can move [Static Charge] from one enemy to another in range, or discharge all of it on one enemy for a jolt that briefly stuns, stronger for each instance consumed. Cost: Low mana [4%] to start, then very low mana [1%] every 5 seconds. Cooldown: None.",
       "essence": "Lightning",
-      "progress": 10
+      "progress": 14
     },
     {
       "tag": "Comet · Spell (omen, fire, necrotic)",
@@ -6312,10 +6325,10 @@
     }
   ],
   "worldTime": {
-    "day": 175,
-    "time": "Dawn",
-    "detail": "Dawn, upper guest room at Hester’s clifftop house, Jayapura, Pranay",
-    "dayLabel": "175 days in this world"
+    "day": 177,
+    "time": "Afternoon",
+    "detail": "Early afternoon, pier beside Jason's cloud houseboat, Marina North, Greenstone",
+    "dayLabel": "177 days in this world"
   },
   "abilityMeta": {
     "slotsLabel": "LIGHTNING 5/5 · STAR 4/5 · WIND 4/5 · COMET 5/5 AWAKENED",
