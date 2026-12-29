@@ -4113,7 +4113,7 @@
       }
     ]
   },
-  "rev": "2026-11-23-aether-2357",
+  "rev": "2026-11-23-aether-2358",
   "gear": {
     "doll": [
       [
@@ -5302,7 +5302,7 @@
       }
     ]
   },
-  "next": "Plans: Humphrey's training starts at dawn today, with Henrietta helping on familiars and summons at the Geller grounds this afternoon.\nAvatar stone: signed Constance's hold note; Emir reserves one, void if Nate finds one on the Upstream trip, else exchanged on return for Tempest, Conduit and the Reaper books (ice cream lesson given to Maren, day 177).\nChest items: Emir’s staff will return them in Greenstone.\nOrder of the Reaper: keep its survival secret.\nRacial evolutions: keep Jason’s quest as their cause secret.\nFarrah’s wake: hold it with Gary back in Greenstone; Nate brings the food.\nAwakening stones: Conduit, Tempest and Ruin in Pocket Space (2 open ability slots: Star and Wind).\nOrder of the Reaper books: skill books and guides in Pocket Space, none absorbed.\nHunter’s Road IV: 48/75 iron-rank kills.\nUpstream: after the team's first stretch of Humphrey's training, go upriver to the Mistrun source oasis with Emir, his people and a gold-ranker; keep the shard in Pocket Space and away from large lakes until then.\nSera (Seven): promised to buy her the expensive wine after the iron-rank hunt.",
+  "next": "Plans: Henrietta's familiar and summon training is starting in the Geller Estate mirage chamber (booked for two hours).\nAvatar stone: signed Constance's hold note; Emir reserves one, void if Nate finds one on the Upstream trip, else exchanged on return for Tempest, Conduit and the Reaper books (ice cream lesson given to Maren, day 177).\nChest items: Emir’s staff will return them in Greenstone.\nOrder of the Reaper: keep its survival secret.\nRacial evolutions: keep Jason’s quest as their cause secret.\nFarrah’s wake: hold it with Gary back in Greenstone; Nate brings the food.\nAwakening stones: Conduit, Tempest and Ruin in Pocket Space (2 open ability slots: Star and Wind).\nOrder of the Reaper books: skill books and guides in Pocket Space, none absorbed.\nHunter’s Road IV: 48/75 iron-rank kills.\nUpstream: after the team's first stretch of Humphrey's training, go upriver to the Mistrun source oasis with Emir, his people and a gold-ranker; keep the shard in Pocket Space and away from large lakes until then.\nSera (Seven): promised to buy her the expensive wine after the iron-rank hunt.",
   "about": "Nate Maray's campaign sheet. Edit this file after each scene and set rev to a new string. Equip, loadouts, and pinned tabs stay on the phone. See DATA_SCHEMA.md.",
   "coins": "12 silver · 6 bronze · 12830 iron · 330 lesser",
   "racial": [
@@ -5491,7 +5491,7 @@
     }
   ],
   "identity": {
-    "asOf": "Dawn, day 178 in this world, Marina North, Greenstone",
+    "asOf": "Early afternoon, day 178 in this world, Geller Estate, Greenstone",
     "name": "Nate Maray",
     "rank": "Iron rank",
     "slots": [
@@ -5519,7 +5519,7 @@
     "kicker": "AETHER SYSTEM · OUTWORLDER",
     "essenceLine": "4 of 4 essences"
   },
-  "location": "At breakfast with the team on the upper deck of Jason's cloud houseboat before the first day of training.",
+  "location": "With the team outside the Geller Estate mirage chamber control room for Henrietta's familiar and summon training.",
   "missions": [
     {
       "kind": "PARTY",
@@ -6209,7 +6209,7 @@
       },
       "detail": "See fine detail at great distances; line of sight only. Focusing on a creature for a moment inflicts [Exposed]: your next hit on it partially ignores armour and deals increased damage, consuming it. One target at a time. Attacks you make from above deal increased damage, more for each instance of [Starweight] on the target. Cost: None. Cooldown: None.",
       "essence": "Star",
-      "progress": 71
+      "progress": 72
     },
     {
       "tag": "Lightning · Spell (lightning, chain)",
@@ -6316,8 +6316,8 @@
   ],
   "worldTime": {
     "day": 178,
-    "time": "Dawn",
-    "detail": "Dawn, upper deck of Jason's cloud houseboat, Marina North, Greenstone",
+    "time": "Early afternoon",
+    "detail": "Early afternoon, Geller Estate mirage chamber, Greenstone",
     "dayLabel": "178 days in this world"
   },
   "abilityMeta": {
