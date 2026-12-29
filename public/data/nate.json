@@ -4113,7 +4113,7 @@
       }
     ]
   },
-  "rev": "2026-11-23-aether-2302",
+  "rev": "2026-11-23-aether-2357",
   "gear": {
     "doll": [
       [
@@ -4253,8 +4253,8 @@
       },
       {
         "qty": 1,
-        "name": "Guitar carry-case (padded leather)",
-        "note": "Padded leather carry-case for the Enchanted Six-String Guitar, with a spare set of strings. From Mala, Jayapura, day 174."
+        "name": "Enchanted Six-String Guitar",
+        "note": "Iron rank, common (instrument). Dark-wood hollow-body plucked instrument refitted by Mala with a new bone nut, bridge and six steel-wound strings, inlaid with silver runes around the soundhole; tuned to EADGBE. Passively draws ambient magic to hold its set tuning and resist damp and travel wear; feeding it a trickle of mana projects the sound cleanly and weaves coloured light ribbons into the music. Bought from Mala on Jayapura’s lower harbour terraces for 300 iron (3 silver), early afternoon day 174; comes with a padded leather carry-case and a spare set of strings."
       },
       {
         "qty": "",
@@ -4277,9 +4277,9 @@
         "note": "Iron rank (collection, skill books and guides). The collected teachings of the Order of the Reaper: stealth, locks and traps, killing, and the Way of the Reaper. Each volume is paired: one consumable iron-rank skill book and one written guide with a blue gem set in its cover. The Way of the Reaper volumes cover its five forms: Hierophant, Sage, Trickster, Hunter, and Hermit. Skill book requirements: Ability to use skill books. Skill book effect: Imparts the iron-rank techniques of that volume. Guide effect: Touching the cover gem projects an instructor who teaches from any page. None absorbed. Taken from the summit library of the Central Tower, evening day 171."
       },
       {
-        "qty": 10,
-        "name": "Gem berry ice cream (Maren's bowls)",
-        "note": "Ten white glazed bowls of pale pink gem berry ice cream, each under a clean cloth. Made by Maren's kitchen at Emir's Sky Scar Lake palace, noon day 177, for Jason's housewarming party tonight. Bowls belong to Maren; credit goes to Maren first."
+        "qty": 1,
+        "name": "Neil's handkerchief",
+        "note": "Borrowed from Neil. White linen, used; Neil wants it returned clean. Lent on the top deck of Jason's houseboat, afternoon day 177."
       }
     ],
     "stored": [
@@ -4413,17 +4413,6 @@
           }
         ],
         "place": "Cloud-stuff chest contents, kept by Emir Bahadir's staff for return in Greenstone"
-      },
-      {
-        "items": [
-          {
-            "qty": 1,
-            "name": "Enchanted Six-String Guitar",
-            "note": "Iron rank, common (instrument). Dark-wood hollow-body plucked instrument refitted by Mala with a new bone nut, bridge and six steel-wound strings, inlaid with silver runes around the soundhole; tuned to EADGBE. Passively draws ambient magic to hold its set tuning and resist damp and travel wear; feeding it a trickle of mana projects the sound cleanly and weaves coloured light ribbons into the music. Bought from Mala on Jayapura’s lower harbour terraces for 300 iron (3 silver), early afternoon day 174. Its padded leather carry-case and spare strings stay in Pocket Space.",
-            "slot": ""
-          }
-        ],
-        "place": "In Nate's hands, Marina North pier, Greenstone"
       }
     ],
     "outfits": [
@@ -4604,7 +4593,8 @@
     "borrowed": [
       "Foreman's lamp",
       "On Unsolicited Accords",
-      "Penhallow's seeker vial"
+      "Penhallow's seeker vial",
+      "Neil's handkerchief"
     ],
     "equipped": [
       {
@@ -4633,26 +4623,6 @@
             "slot": "Outfit"
           },
           {
-            "name": "Socks",
-            "slot": "Shoes"
-          },
-          {
-            "name": "Midnight-blue river-lizard hide boots",
-            "slot": "Shoes"
-          },
-          {
-            "name": "Quiet-Step boot wraps (iron rank)",
-            "slot": "Shoes"
-          },
-          {
-            "name": "Keystone Clasp",
-            "slot": "Torso"
-          },
-          {
-            "name": "Greywatch Cloak",
-            "slot": "Torso"
-          },
-          {
             "name": "Tracker's Fang Pendant",
             "slot": "Neck"
           },
@@ -4663,6 +4633,26 @@
           {
             "name": "Desert-Walker's Cooling Band",
             "slot": "Wrist"
+          },
+          {
+            "name": "Quiet-Step boot wraps (iron rank)",
+            "slot": "Shoes"
+          },
+          {
+            "name": "Socks",
+            "slot": "Shoes"
+          },
+          {
+            "name": "Midnight-blue river-lizard hide boots",
+            "slot": "Shoes"
+          },
+          {
+            "name": "Keystone Clasp",
+            "slot": "Torso"
+          },
+          {
+            "name": "Greywatch Cloak",
+            "slot": "Torso"
           },
           {
             "name": "Mirehide Wraps",
@@ -5312,7 +5302,7 @@
       }
     ]
   },
-  "next": "Plans: carry Maren's 10 bowls of ice cream to Jason's housewarming party on the houseboat tonight; return her bowls.\nAvatar stone: signed Constance's hold note; Emir reserves one, void if Nate finds one on the Upstream trip, else exchanged on return for Tempest, Conduit and the Reaper books (ice cream lesson given to Maren, day 177).\nChest items: Emir’s staff will return them in Greenstone.\nOrder of the Reaper: keep its survival secret.\nRacial evolutions: keep Jason’s quest as their cause secret.\nFarrah’s wake: hold it with Gary back in Greenstone; Nate brings the food.\nAwakening stones: Conduit, Tempest and Ruin in Pocket Space (2 open ability slots: Star and Wind).\nOrder of the Reaper books: skill books and guides in Pocket Space, none absorbed.\nHunter’s Road IV: 48/75 iron-rank kills.\nUpstream: after the team's first stretch of Humphrey's training, go upriver to the Mistrun source oasis with Emir, his people and a gold-ranker; keep the shard in Pocket Space and away from large lakes until then.\nSera (Seven): promised to buy her the expensive wine after the iron-rank hunt.\nNeil's drink: tonight after Jason's party shopping; Nate will tell him why he was a loner on Earth.",
+  "next": "Plans: Humphrey's training starts at dawn today, with Henrietta helping on familiars and summons at the Geller grounds this afternoon.\nAvatar stone: signed Constance's hold note; Emir reserves one, void if Nate finds one on the Upstream trip, else exchanged on return for Tempest, Conduit and the Reaper books (ice cream lesson given to Maren, day 177).\nChest items: Emir’s staff will return them in Greenstone.\nOrder of the Reaper: keep its survival secret.\nRacial evolutions: keep Jason’s quest as their cause secret.\nFarrah’s wake: hold it with Gary back in Greenstone; Nate brings the food.\nAwakening stones: Conduit, Tempest and Ruin in Pocket Space (2 open ability slots: Star and Wind).\nOrder of the Reaper books: skill books and guides in Pocket Space, none absorbed.\nHunter’s Road IV: 48/75 iron-rank kills.\nUpstream: after the team's first stretch of Humphrey's training, go upriver to the Mistrun source oasis with Emir, his people and a gold-ranker; keep the shard in Pocket Space and away from large lakes until then.\nSera (Seven): promised to buy her the expensive wine after the iron-rank hunt.",
   "about": "Nate Maray's campaign sheet. Edit this file after each scene and set rev to a new string. Equip, loadouts, and pinned tabs stay on the phone. See DATA_SCHEMA.md.",
   "coins": "12 silver · 6 bronze · 12830 iron · 330 lesser",
   "racial": [
@@ -5406,15 +5396,15 @@
       "value": "100%"
     },
     {
-      "pct": 90,
-      "note": "Recovering; 0 [Momentum].",
+      "pct": 100,
+      "note": "Full; 0 [Momentum].",
       "tone": "mana",
       "label": "MANA",
-      "value": "90%"
+      "value": "100%"
     },
     {
       "pct": 100,
-      "note": "Full after lunch; 0 [Momentum].",
+      "note": "Full; 0 [Momentum].",
       "tone": "stamina",
       "label": "STAMINA",
       "value": "100%"
@@ -5501,7 +5491,7 @@
     }
   ],
   "identity": {
-    "asOf": "Afternoon, day 177 in this world, Marina North, Greenstone",
+    "asOf": "Dawn, day 178 in this world, Marina North, Greenstone",
     "name": "Nate Maray",
     "rank": "Iron rank",
     "slots": [
@@ -5529,7 +5519,7 @@
     "kicker": "AETHER SYSTEM · OUTWORLDER",
     "essenceLine": "4 of 4 essences"
   },
-  "location": "Back on the Marina North pier beside Jason's cloud houseboat via Hester's portal, guitar in hand.",
+  "location": "At breakfast with the team on the upper deck of Jason's cloud houseboat before the first day of training.",
   "missions": [
     {
       "kind": "PARTY",
@@ -6219,7 +6209,7 @@
       },
       "detail": "See fine detail at great distances; line of sight only. Focusing on a creature for a moment inflicts [Exposed]: your next hit on it partially ignores armour and deals increased damage, consuming it. One target at a time. Attacks you make from above deal increased damage, more for each instance of [Starweight] on the target. Cost: None. Cooldown: None.",
       "essence": "Star",
-      "progress": 68
+      "progress": 71
     },
     {
       "tag": "Lightning · Spell (lightning, chain)",
@@ -6325,10 +6315,10 @@
     }
   ],
   "worldTime": {
-    "day": 177,
-    "time": "Afternoon",
-    "detail": "Early afternoon, pier beside Jason's cloud houseboat, Marina North, Greenstone",
-    "dayLabel": "177 days in this world"
+    "day": 178,
+    "time": "Dawn",
+    "detail": "Dawn, upper deck of Jason's cloud houseboat, Marina North, Greenstone",
+    "dayLabel": "178 days in this world"
   },
   "abilityMeta": {
     "slotsLabel": "LIGHTNING 5/5 · STAR 4/5 · WIND 4/5 · COMET 5/5 AWAKENED",
