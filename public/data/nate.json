@@ -5463,7 +5463,7 @@
       }
     ]
   },
-  "rev": "2026-11-23-aether-2560",
+  "rev": "2026-11-23-aether-2585",
   "gear": {
     "doll": [
       [
@@ -5604,7 +5604,7 @@
       {
         "qty": 1,
         "name": "Enchanted Six-String Guitar",
-        "note": "In hand on the houseboat upper deck; empty carry-case stays in Pocket Space. Iron rank, common (instrument). Dark-wood hollow-body plucked instrument refitted by Mala with a new bone nut, bridge and six steel-wound strings, inlaid with silver runes around the soundhole; tuned to EADGBE. Passively draws ambient magic to hold its set tuning and resist damp and travel wear; feeding it a trickle of mana projects the sound cleanly and weaves coloured light ribbons into the music. Bought from Mala on Jayapura’s lower harbour terraces for 300 iron (3 silver), early afternoon day 174; comes with a padded leather carry-case and a spare set of strings."
+        "note": "Stowed in its carry-case in Pocket Space (late afternoon day 179, after the windowsill set). Iron rank, common (instrument). Dark-wood hollow-body plucked instrument refitted by Mala with a new bone nut, bridge and six steel-wound strings, inlaid with silver runes around the soundhole; tuned to EADGBE. Passively draws ambient magic to hold its set tuning and resist damp and travel wear; feeding it a trickle of mana projects the sound cleanly and weaves coloured light ribbons into the music. Bought from Mala on Jayapura’s lower harbour terraces for 300 iron (3 silver), early afternoon day 174; comes with a padded leather carry-case and a spare set of strings."
       },
       {
         "qty": "",
@@ -5635,26 +5635,6 @@
         "qty": 1,
         "name": "Earth Quintessence",
         "note": "Iron rank, common. Mission reward from Grinding the Stone, late morning day 179."
-      },
-      {
-        "qty": 1,
-        "name": "Ritual Chalks and Coloured Inks (gift for Belinda)",
-        "note": "12 sticks of smudge-proof ritual chalk (hold under a mana load) and 6 bottles of coloured ink. Magic Society supply counter, Standish staff rate: chalks 15 + inks 18 iron. Late morning day 179."
-      },
-      {
-        "qty": 1,
-        "name": "Stylus Set and Practice Slate (gift for Clive)",
-        "note": "Slim case of 3 silver-tipped fine-point ritual styluses, plus a flat grey practice slate that wipes clean with a damp cloth. Magic Society supply counter, Standish staff rate: styluses 24 + slate 8 iron. Late morning day 179."
-      },
-      {
-        "qty": 1,
-        "name": "Crate of Vitesse Red (gift for Neil)",
-        "note": "12 bottles of good, honest Vitesse red packed in straw. Island wine merchant beside the trade hall, 3 bronze. Midday day 179."
-      },
-      {
-        "qty": 1,
-        "name": "Crate of Aged Vitesse Red (gift for Neil)",
-        "note": "12 dusty bottles of an older Vitesse vintage packed in straw. Merchant says let it breathe before drinking. Island wine merchant beside the trade hall, 5 bronze. Midday day 179."
       }
     ],
     "stored": [
@@ -6321,7 +6301,7 @@
       {
         "qty": "",
         "name": "Quiet-Step boot wraps (iron rank)",
-        "note": "Soft grey wraps that bind over boots and dull footfalls on stone, wood and gravel. Behind the Treeline optional reward (proof delivered), early afternoon day 153. Worn over the river-lizard hide boots from early afternoon day 153.",
+        "note": "Soft grey wraps that bind over boots and dull footfalls on stone, wood and gravel. Behind the Treeline optional reward (proof delivered), early afternoon day 153. Bound on over his boots on the Island rooftops, early afternoon day 179; worn.",
         "slot": "Shoes"
       },
       {
@@ -6662,9 +6642,9 @@
       }
     ]
   },
-  "next": "Gift run now: whetstone (Humphrey, GIVEN), stylus set and slate (Clive, BOUGHT), chalks and inks (Belinda, BOUGHT), two Vitesse red crates (Neil, boat only, BOUGHT). Later with them: spice crate ~1 bronze (Jason), boots (Sophie). Team supply run after the midday bell; Sophie rematch tomorrow morning.\nDaily routine: secret morning weighted run around the city with Starweight stacked on his armour.\nAvatar stone: signed Constance's hold note; Emir reserves one, void if Nate finds one on the Upstream trip, else exchanged on return for Tempest, Conduit and the Reaper books (ice cream lesson given to Maren, day 177).\nChest items: Emir’s staff will return them in Greenstone.\nOrder of the Reaper: keep its survival secret.\nRacial evolutions: keep Jason’s quest as their cause secret.\nFarrah’s wake: hold it once Rufus and Gary return from the strike force; Nate brings the food.\nAwakening stones: Conduit, Tempest and Ruin in Pocket Space (1 open ability slot: Star).\nKnowledge: keep fundamental Earth science and the workings of Earth technology to yourself.\nOrder of the Reaper books: skill books and guides in Pocket Space, none absorbed.\nHunter’s Road IV: 48/75 iron-rank kills.\nUpstream: around day 185, go upriver to the Mistrun source oasis with Emir, his people and a gold-ranker; keep the shard in Pocket Space and away from large lakes until then.\nSera (Seven): promised to buy her the expensive wine after the iron-rank hunt.",
+  "next": "All team gifts bought (Sophie's boots ready at the Island cobbler by the evening bell). Team supply run this afternoon; Sophie rematch tomorrow morning.\nDaily routine: secret morning weighted run around the city with Starweight stacked on his armour.\nAvatar stone: signed Constance's hold note; Emir reserves one, void if Nate finds one on the Upstream trip, else exchanged on return for Tempest, Conduit and the Reaper books (ice cream lesson given to Maren, day 177).\nChest items: Emir’s staff will return them in Greenstone.\nOrder of the Reaper: keep its survival secret.\nRacial evolutions: keep Jason’s quest as their cause secret.\nFarrah’s wake: hold it once Rufus and Gary return from the strike force; Nate brings the food.\nAwakening stones: Conduit, Tempest and Ruin in Pocket Space (1 open ability slot: Star).\nKnowledge: keep fundamental Earth science and the workings of Earth technology to yourself.\nOrder of the Reaper books: skill books and guides in Pocket Space, none absorbed.\nHunter’s Road IV: 48/75 iron-rank kills.\nUpstream: around day 185, go upriver to the Mistrun source oasis with Emir, his people and a gold-ranker; keep the shard in Pocket Space and away from large lakes until then.\nSera (Seven): promised to buy her the expensive wine after the iron-rank hunt.",
   "about": "Nate Maray's campaign sheet. Edit this file after each scene and set rev to a new string. Equip, loadouts, and pinned tabs stay on the phone. See DATA_SCHEMA.md.",
-  "coins": "12 silver · 0 bronze · 12494 iron · 328 lesser",
+  "coins": "12 silver · 0 bronze · 12584 iron · 328 lesser",
   "racial": [
     {
       "name": "Relentless Momentum",
@@ -6750,24 +6730,24 @@
   "vitals": [
     {
       "pct": 100,
-      "note": "Unhurt; Neil healed the minor throat inflammation.",
+      "note": "Full; Neil healed the jarred knee and scraped palm.",
       "tone": "health",
       "label": "HEALTH",
       "value": "100%"
     },
     {
-      "pct": 100,
-      "note": "Fully recovered; 0 [Momentum]; everything off.",
+      "pct": 80,
+      "note": "Recovering naturally; everything off; 0 [Momentum].",
       "tone": "mana",
       "label": "MANA",
-      "value": "100%"
+      "value": "80%"
     },
     {
-      "pct": 97,
-      "note": "Light use demonstrating Turning Millstone for Hollis.",
+      "pct": 92,
+      "note": "Rooftop route with Sophie; hard landing.",
       "tone": "stamina",
       "label": "STAMINA",
-      "value": "97%"
+      "value": "92%"
     }
   ],
   "profile": [
@@ -6851,7 +6831,7 @@
     }
   ],
   "identity": {
-    "asOf": "Afternoon, day 179 in this world, houseboat deck, Marina North",
+    "asOf": "Late afternoon, day 179 in this world, houseboat galley",
     "name": "Nate Maray",
     "rank": "Iron rank",
     "slots": [
@@ -6879,7 +6859,7 @@
     "kicker": "AETHER SYSTEM · OUTWORLDER",
     "essenceLine": "4 of 4 essences"
   },
-  "location": "On the houseboat deck at Marina North with the team, handing out gifts, early afternoon day 179.",
+  "location": "In the galley of Jason's houseboat at Marina North, late afternoon day 179 (evening bell about an hour off).",
   "missions": [
     {
       "kind": "PARTY",
@@ -7660,7 +7640,7 @@
       },
       "detail": "Conjure and shape lightning within about 30 ft. Bend arcs around cover, form a lash or a tether that pulls its ends together, or coat a weapon, thrown item, or part of your body. Shaped lightning deals lightning damage and inflicts [Static Charge]. You can move [Static Charge] from one enemy to another in range, or discharge all of it on one enemy for a jolt that briefly stuns, stronger for each instance consumed. Cost: Low mana [4%] to start, then very low mana [1%] every 5 seconds. Cooldown: None.",
       "essence": "Lightning",
-      "progress": 17
+      "progress": 18
     },
     {
       "tag": "Comet · Spell (omen, fire, necrotic)",
@@ -7685,7 +7665,7 @@
   "worldTime": {
     "day": 179,
     "time": "Afternoon",
-    "detail": "Early afternoon, houseboat deck, Marina North",
+    "detail": "Late afternoon, galley of Jason's houseboat, Marina North",
     "dayLabel": "179 days in this world"
   },
   "abilityMeta": {
