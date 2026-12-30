@@ -4,48 +4,20 @@
       "river": "M1000,430 C940,415 880,430 820,470 C760,510 700,545 620,555",
       "route": [
         {
-          "x": 370,
+          "x": 395,
           "y": 150
         },
         {
-          "x": 420,
-          "y": 150
+          "x": 500,
+          "y": 130
         },
         {
-          "x": 520,
-          "y": 150
-        },
-        {
-          "x": 610,
-          "y": 150
-        },
-        {
-          "x": 680,
-          "y": 110
+          "x": 580,
+          "y": 115
         },
         {
           "x": 760,
           "y": 80
-        },
-        {
-          "x": 680,
-          "y": 110
-        },
-        {
-          "x": 610,
-          "y": 150
-        },
-        {
-          "x": 520,
-          "y": 150
-        },
-        {
-          "x": 420,
-          "y": 150
-        },
-        {
-          "x": 380,
-          "y": 150
         }
       ],
       "blocks": [
@@ -484,6 +456,11 @@
           "r": 45,
           "x": 760,
           "y": 80
+        },
+        {
+          "r": 40,
+          "x": 400,
+          "y": 220
         }
       ],
       "bridges": [
@@ -988,7 +965,7 @@
           "dy": -6,
           "name": "The Island",
           "anchor": "end",
-          "current": true
+          "current": false
         },
         {
           "x": 425,
@@ -1186,7 +1163,7 @@
           "dy": -4,
           "name": "Geller Estate",
           "anchor": "start",
-          "current": false
+          "current": true
         }
       ],
       "region": "M453.7,553.7 L429.3,534.2 L409.8,539.1 L392.7,512.2 L378.0,424.4 L382.9,380.5 L324.4,253.7 L326.8,231.7 L356.1,226.9 L375.6,241.5 L468.3,241.5 L519.5,258.6 L519.5,351.3 L495.1,370.8 L485.4,536.6 L453.7,553.7 Z",
@@ -1199,57 +1176,57 @@
       "mountains": "M 490 248 l 12 -20 l 12 20 M 512 252 l 10 -16 l 10 16 M 525 258 l 9 -14 l 9 14"
     },
     "battle": {
-      "note": "Late afternoon. At the houseboat gangplank with the team. No threats.",
-      "title": "Marina North: the pier",
+      "note": "Mirage sessions over (rotation spars; Nate and Clive won the 2v2). Nate is back in his real body on the control-room platform.",
+      "title": "Geller Estate: mirage chamber control room",
       "width": 600,
       "allies": [
         {
           "x": 330,
-          "y": 280,
+          "y": 210,
           "id": "jason",
           "name": "Jason Asano",
           "label": "Jason",
-          "status": "Walking back."
+          "status": "In the control room."
         },
         {
           "x": 270,
-          "y": 280,
+          "y": 210,
           "id": "sophie",
           "name": "Sophie Wexler",
           "label": "Sophie",
-          "status": "Walking back."
+          "status": "In the control room."
         },
         {
           "x": 250,
-          "y": 310,
+          "y": 240,
           "id": "belinda",
           "name": "Belinda",
           "label": "Belinda",
-          "status": "Walking back."
+          "status": "In the control room."
         },
         {
           "x": 300,
-          "y": 310,
+          "y": 170,
           "id": "humphrey",
           "name": "Humphrey Geller",
           "label": "Humphrey",
-          "status": "Walking back."
+          "status": "On a platform."
         },
         {
           "x": 340,
-          "y": 315,
+          "y": 245,
           "id": "clive",
           "name": "Clive Standish",
           "label": "Clive",
-          "status": "Walking back."
+          "status": "In the control room."
         },
         {
           "x": 290,
-          "y": 340,
+          "y": 270,
           "id": "neil",
           "name": "Neil Davone",
           "label": "Neil",
-          "status": "Walking back."
+          "status": "In the control room."
         }
       ],
       "extras": [],
@@ -1257,36 +1234,29 @@
       "labels": [
         {
           "x": 300,
-          "y": 50,
+          "y": 80,
           "size": 10,
-          "text": "Marina building and pavers",
-          "tone": "muted"
-        },
-        {
-          "x": 200,
-          "y": 210,
-          "size": 10,
-          "text": "Pier",
+          "text": "Controls",
           "tone": "muted"
         },
         {
           "x": 300,
-          "y": 385,
-          "size": 11,
-          "text": "Jason's cloud houseboat",
+          "y": 150,
+          "size": 10,
+          "text": "Platforms",
           "tone": "muted"
         },
         {
           "x": 300,
-          "y": 360,
+          "y": 380,
           "size": 10,
-          "text": "Gangplank",
+          "text": "Door",
           "tone": "muted"
         }
       ],
       "player": {
         "x": 300,
-        "y": 330,
+        "y": 240,
         "label": "You"
       },
       "reveal": [
@@ -1667,17 +1637,29 @@
         "seen": "Green-and-yellow pavers, the stone marina building and Jason's cloud houseboat on the Island (from day 177).",
         "place": "Marina North",
         "region": "Greenstone",
-        "current": true
+        "current": false
       },
       {
         "seen": "Walled estate north of Greenstone: garden terrace, main house veranda, mirage chamber and shaded grounds (days 105, 108, 157 and 178).",
         "place": "Geller Estate",
         "region": "Mistrun Delta",
-        "current": false
+        "current": true
       },
       {
         "seen": "Walked back through the city with the team, late afternoon day 178.",
         "place": "Streets between the Geller Estate gate and Marina North",
+        "region": "Greenstone",
+        "current": false
+      },
+      {
+        "seen": "Moored at Marina North. Nate's top-floor corner bedroom has two windows and no private balcony, with the open upper deck just beside it.",
+        "place": "Jason's cloud houseboat",
+        "region": "Greenstone",
+        "current": false
+      },
+      {
+        "seen": "Open promenade along the water, used for Nate's weighted morning run.",
+        "place": "Waterfront promenade",
         "region": "Greenstone",
         "current": false
       }
@@ -4448,10 +4430,1040 @@
         "compass": "N ↑",
         "enemies": [],
         "fogOverlay": 0.2
+      },
+      {
+        "note": "Late afternoon. At the houseboat gangplank with the team. No threats.",
+        "title": "Marina North: the pier",
+        "width": 600,
+        "allies": [
+          {
+            "x": 300,
+            "y": 370,
+            "id": "jason",
+            "name": "Jason Asano",
+            "label": "Jason",
+            "status": "On the houseboat deck."
+          },
+          {
+            "x": 270,
+            "y": 280,
+            "id": "sophie",
+            "name": "Sophie Wexler",
+            "label": "Sophie",
+            "status": "Walking back."
+          },
+          {
+            "x": 250,
+            "y": 310,
+            "id": "belinda",
+            "name": "Belinda",
+            "label": "Belinda",
+            "status": "Walking back."
+          },
+          {
+            "x": 300,
+            "y": 310,
+            "id": "humphrey",
+            "name": "Humphrey Geller",
+            "label": "Humphrey",
+            "status": "Walking back."
+          },
+          {
+            "x": 340,
+            "y": 315,
+            "id": "clive",
+            "name": "Clive Standish",
+            "label": "Clive",
+            "status": "Walking back."
+          },
+          {
+            "x": 290,
+            "y": 340,
+            "id": "neil",
+            "name": "Neil Davone",
+            "label": "Neil",
+            "status": "Walking back."
+          }
+        ],
+        "extras": [],
+        "height": 420,
+        "labels": [
+          {
+            "x": 300,
+            "y": 50,
+            "size": 10,
+            "text": "Marina building and pavers",
+            "tone": "muted"
+          },
+          {
+            "x": 200,
+            "y": 210,
+            "size": 10,
+            "text": "Pier",
+            "tone": "muted"
+          },
+          {
+            "x": 300,
+            "y": 385,
+            "size": 11,
+            "text": "Jason's cloud houseboat",
+            "tone": "muted"
+          },
+          {
+            "x": 300,
+            "y": 360,
+            "size": 10,
+            "text": "Gangplank",
+            "tone": "muted"
+          }
+        ],
+        "player": {
+          "x": 300,
+          "y": 330,
+          "label": "You"
+        },
+        "reveal": [
+          {
+            "x": 300,
+            "y": 210,
+            "rx": 280,
+            "ry": 190,
+            "type": "ellipse"
+          }
+        ],
+        "chamber": {
+          "x": 300,
+          "y": 210,
+          "rx": 280,
+          "ry": 190
+        },
+        "compass": "N ↑",
+        "enemies": [],
+        "fogOverlay": 0.2
+      },
+      {
+        "note": "Late afternoon. Sitting on the open windowsill in Casual clothes, playing his guitar. No threats.",
+        "title": "Jason's cloud houseboat: Nate's bedroom",
+        "width": 600,
+        "allies": [
+          {
+            "x": 480,
+            "y": 240,
+            "id": "humphrey",
+            "name": "Humphrey Geller",
+            "label": "Humphrey",
+            "status": "On the upper deck."
+          },
+          {
+            "x": 510,
+            "y": 270,
+            "id": "sophie",
+            "name": "Sophie Wexler",
+            "label": "Sophie",
+            "status": "On the upper deck."
+          },
+          {
+            "x": 470,
+            "y": 290,
+            "id": "belinda",
+            "name": "Belinda",
+            "label": "Belinda",
+            "status": "On the upper deck."
+          }
+        ],
+        "extras": [],
+        "height": 420,
+        "labels": [
+          {
+            "x": 300,
+            "y": 70,
+            "size": 10,
+            "text": "Window",
+            "tone": "muted"
+          },
+          {
+            "x": 90,
+            "y": 210,
+            "size": 10,
+            "text": "Window",
+            "tone": "muted"
+          },
+          {
+            "x": 500,
+            "y": 210,
+            "size": 10,
+            "text": "Open upper deck",
+            "tone": "muted"
+          },
+          {
+            "x": 300,
+            "y": 380,
+            "size": 10,
+            "text": "Door",
+            "tone": "muted"
+          }
+        ],
+        "player": {
+          "x": 300,
+          "y": 95,
+          "label": "You"
+        },
+        "reveal": [
+          {
+            "x": 300,
+            "y": 210,
+            "rx": 280,
+            "ry": 190,
+            "type": "ellipse"
+          }
+        ],
+        "chamber": {
+          "x": 300,
+          "y": 210,
+          "rx": 280,
+          "ry": 190
+        },
+        "compass": "N ↑",
+        "enemies": [],
+        "fogOverlay": 0.1
+      },
+      {
+        "note": "Evening. The team lingers on the lower deck after dinner. No threats.",
+        "title": "Jason's cloud houseboat: lower deck",
+        "width": 600,
+        "allies": [
+          {
+            "x": 330,
+            "y": 200,
+            "id": "jason",
+            "name": "Jason Asano",
+            "label": "Jason",
+            "status": "At dinner."
+          },
+          {
+            "x": 270,
+            "y": 200,
+            "id": "sophie",
+            "name": "Sophie Wexler",
+            "label": "Sophie",
+            "status": "At dinner."
+          },
+          {
+            "x": 260,
+            "y": 240,
+            "id": "belinda",
+            "name": "Belinda",
+            "label": "Belinda",
+            "status": "At dinner."
+          },
+          {
+            "x": 340,
+            "y": 240,
+            "id": "humphrey",
+            "name": "Humphrey Geller",
+            "label": "Humphrey",
+            "status": "At dinner."
+          },
+          {
+            "x": 290,
+            "y": 270,
+            "id": "clive",
+            "name": "Clive Standish",
+            "label": "Clive",
+            "status": "At dinner."
+          },
+          {
+            "x": 320,
+            "y": 270,
+            "id": "neil",
+            "name": "Neil Davone",
+            "label": "Neil",
+            "status": "At dinner."
+          }
+        ],
+        "extras": [],
+        "height": 420,
+        "labels": [
+          {
+            "x": 300,
+            "y": 60,
+            "size": 10,
+            "text": "Kitchen",
+            "tone": "muted"
+          },
+          {
+            "x": 110,
+            "y": 200,
+            "size": 10,
+            "text": "Stairs to the upper deck",
+            "tone": "muted"
+          },
+          {
+            "x": 300,
+            "y": 390,
+            "size": 10,
+            "text": "Marina North pier",
+            "tone": "muted"
+          }
+        ],
+        "player": {
+          "x": 300,
+          "y": 220,
+          "label": "You"
+        },
+        "reveal": [
+          {
+            "x": 300,
+            "y": 210,
+            "rx": 280,
+            "ry": 190,
+            "type": "ellipse"
+          }
+        ],
+        "chamber": {
+          "x": 300,
+          "y": 210,
+          "rx": 280,
+          "ry": 190
+        },
+        "compass": "N ↑",
+        "enemies": [],
+        "fogOverlay": 0.1
+      },
+      {
+        "note": "Past midnight. Awake early in his top-floor corner bedroom. No threats.",
+        "title": "Jason's cloud houseboat: Nate's bedroom",
+        "width": 600,
+        "allies": [],
+        "extras": [],
+        "height": 420,
+        "labels": [
+          {
+            "x": 300,
+            "y": 70,
+            "size": 10,
+            "text": "Window",
+            "tone": "muted"
+          },
+          {
+            "x": 90,
+            "y": 210,
+            "size": 10,
+            "text": "Window",
+            "tone": "muted"
+          },
+          {
+            "x": 500,
+            "y": 210,
+            "size": 10,
+            "text": "Open upper deck",
+            "tone": "muted"
+          },
+          {
+            "x": 300,
+            "y": 380,
+            "size": 10,
+            "text": "Door",
+            "tone": "muted"
+          }
+        ],
+        "player": {
+          "x": 300,
+          "y": 210,
+          "label": "You"
+        },
+        "reveal": [
+          {
+            "x": 300,
+            "y": 210,
+            "rx": 280,
+            "ry": 190,
+            "type": "ellipse"
+          }
+        ],
+        "chamber": {
+          "x": 300,
+          "y": 210,
+          "rx": 280,
+          "ry": 190
+        },
+        "compass": "N ↑",
+        "enemies": [],
+        "fogOverlay": 0.1
+      },
+      {
+        "note": "Past midnight. Weighted Starweight run along the waterfront promenade. No threats.",
+        "title": "Greenstone: waterfront promenade",
+        "width": 600,
+        "allies": [],
+        "extras": [],
+        "height": 420,
+        "labels": [
+          {
+            "x": 480,
+            "y": 210,
+            "size": 11,
+            "text": "Water",
+            "tone": "muted"
+          },
+          {
+            "x": 220,
+            "y": 150,
+            "size": 10,
+            "text": "Promenade",
+            "tone": "muted"
+          }
+        ],
+        "player": {
+          "x": 300,
+          "y": 210,
+          "label": "You"
+        },
+        "reveal": [
+          {
+            "x": 300,
+            "y": 210,
+            "rx": 260,
+            "ry": 180,
+            "type": "ellipse"
+          }
+        ],
+        "chamber": {
+          "x": 300,
+          "y": 210,
+          "rx": 280,
+          "ry": 190
+        },
+        "compass": "N ↑",
+        "enemies": [],
+        "fogOverlay": 0.3
+      },
+      {
+        "note": "Before dawn. On the dock beside the houseboat after his weighted run. No threats.",
+        "title": "Marina North: the pier",
+        "width": 600,
+        "allies": [],
+        "extras": [],
+        "height": 420,
+        "labels": [
+          {
+            "x": 300,
+            "y": 50,
+            "size": 10,
+            "text": "Marina building and pavers",
+            "tone": "muted"
+          },
+          {
+            "x": 200,
+            "y": 210,
+            "size": 10,
+            "text": "Pier",
+            "tone": "muted"
+          },
+          {
+            "x": 300,
+            "y": 385,
+            "size": 11,
+            "text": "Jason's cloud houseboat",
+            "tone": "muted"
+          },
+          {
+            "x": 300,
+            "y": 360,
+            "size": 10,
+            "text": "Gangplank",
+            "tone": "muted"
+          }
+        ],
+        "player": {
+          "x": 300,
+          "y": 330,
+          "label": "You"
+        },
+        "reveal": [
+          {
+            "x": 300,
+            "y": 210,
+            "rx": 280,
+            "ry": 190,
+            "type": "ellipse"
+          }
+        ],
+        "chamber": {
+          "x": 300,
+          "y": 210,
+          "rx": 280,
+          "ry": 190
+        },
+        "compass": "N ↑",
+        "enemies": [],
+        "fogOverlay": 0.2
+      },
+      {
+        "note": "Before dawn. Eating breakfast on the upper deck. No threats.",
+        "title": "Jason's cloud houseboat: upper deck",
+        "width": 600,
+        "allies": [
+          {
+            "x": 350,
+            "y": 190,
+            "id": "jason",
+            "name": "Jason Asano",
+            "label": "Jason",
+            "status": "At breakfast."
+          }
+        ],
+        "extras": [],
+        "height": 420,
+        "labels": [
+          {
+            "x": 110,
+            "y": 210,
+            "size": 10,
+            "text": "Nate's bedroom",
+            "tone": "muted"
+          },
+          {
+            "x": 360,
+            "y": 150,
+            "size": 10,
+            "text": "Cooking area",
+            "tone": "muted"
+          },
+          {
+            "x": 520,
+            "y": 210,
+            "size": 10,
+            "text": "Harbour",
+            "tone": "muted"
+          }
+        ],
+        "player": {
+          "x": 280,
+          "y": 220,
+          "label": "You"
+        },
+        "reveal": [
+          {
+            "x": 300,
+            "y": 210,
+            "rx": 280,
+            "ry": 190,
+            "type": "ellipse"
+          }
+        ],
+        "chamber": {
+          "x": 300,
+          "y": 210,
+          "rx": 280,
+          "ry": 190
+        },
+        "compass": "N ↑",
+        "enemies": [],
+        "fogOverlay": 0.1
+      },
+      {
+        "note": "Dawn. Walking through Greenstone with the team toward the Geller Estate. No threats.",
+        "title": "Greenstone: the walk to the Geller Estate",
+        "width": 600,
+        "allies": [
+          {
+            "x": 330,
+            "y": 230,
+            "id": "jason",
+            "name": "Jason Asano",
+            "label": "Jason",
+            "status": "Walking to the Geller Estate."
+          },
+          {
+            "x": 270,
+            "y": 230,
+            "id": "sophie",
+            "name": "Sophie Wexler",
+            "label": "Sophie",
+            "status": "Walking to the Geller Estate."
+          },
+          {
+            "x": 250,
+            "y": 260,
+            "id": "belinda",
+            "name": "Belinda",
+            "label": "Belinda",
+            "status": "Walking to the Geller Estate."
+          },
+          {
+            "x": 300,
+            "y": 180,
+            "id": "humphrey",
+            "name": "Humphrey Geller",
+            "label": "Humphrey",
+            "status": "Leading the way."
+          },
+          {
+            "x": 340,
+            "y": 265,
+            "id": "clive",
+            "name": "Clive Standish",
+            "label": "Clive",
+            "status": "Walking to the Geller Estate."
+          },
+          {
+            "x": 290,
+            "y": 290,
+            "id": "neil",
+            "name": "Neil Davone",
+            "label": "Neil",
+            "status": "Walking to the Geller Estate."
+          }
+        ],
+        "extras": [],
+        "height": 420,
+        "labels": [
+          {
+            "x": 300,
+            "y": 50,
+            "size": 10,
+            "text": "Toward the Geller Estate",
+            "tone": "muted"
+          },
+          {
+            "x": 130,
+            "y": 200,
+            "size": 10,
+            "text": "Greenstone streets",
+            "tone": "muted"
+          },
+          {
+            "x": 300,
+            "y": 390,
+            "size": 11,
+            "text": "Back toward Marina North",
+            "tone": "muted"
+          }
+        ],
+        "player": {
+          "x": 300,
+          "y": 220,
+          "label": "You"
+        },
+        "reveal": [
+          {
+            "x": 300,
+            "y": 210,
+            "rx": 280,
+            "ry": 190,
+            "type": "ellipse"
+          }
+        ],
+        "chamber": {
+          "x": 300,
+          "y": 210,
+          "rx": 280,
+          "ry": 190
+        },
+        "compass": "N ↑",
+        "enemies": [],
+        "fogOverlay": 0.2
+      },
+      {
+        "note": "Morning. Arrived at the estate gate with the team. No threats.",
+        "title": "Geller Estate: the gate",
+        "width": 600,
+        "allies": [
+          {
+            "x": 330,
+            "y": 290,
+            "id": "jason",
+            "name": "Jason Asano",
+            "label": "Jason",
+            "status": "At the estate gate."
+          },
+          {
+            "x": 270,
+            "y": 290,
+            "id": "sophie",
+            "name": "Sophie Wexler",
+            "label": "Sophie",
+            "status": "At the estate gate."
+          },
+          {
+            "x": 250,
+            "y": 320,
+            "id": "belinda",
+            "name": "Belinda",
+            "label": "Belinda",
+            "status": "At the estate gate."
+          },
+          {
+            "x": 300,
+            "y": 320,
+            "id": "humphrey",
+            "name": "Humphrey Geller",
+            "label": "Humphrey",
+            "status": "At the estate gate."
+          },
+          {
+            "x": 340,
+            "y": 325,
+            "id": "clive",
+            "name": "Clive Standish",
+            "label": "Clive",
+            "status": "At the estate gate."
+          },
+          {
+            "x": 290,
+            "y": 350,
+            "id": "neil",
+            "name": "Neil Davone",
+            "label": "Neil",
+            "status": "At the estate gate."
+          }
+        ],
+        "extras": [],
+        "height": 420,
+        "labels": [
+          {
+            "x": 300,
+            "y": 60,
+            "size": 11,
+            "text": "Mirage chamber dome",
+            "tone": "muted"
+          },
+          {
+            "x": 300,
+            "y": 110,
+            "size": 10,
+            "text": "Control-room annex",
+            "tone": "muted"
+          },
+          {
+            "x": 140,
+            "y": 220,
+            "size": 10,
+            "text": "Estate grounds",
+            "tone": "muted"
+          },
+          {
+            "x": 300,
+            "y": 390,
+            "size": 10,
+            "text": "Toward Greenstone and Marina North",
+            "tone": "muted"
+          },
+          {
+            "x": 300,
+            "y": 330,
+            "size": 10,
+            "text": "Estate gate",
+            "tone": "muted"
+          }
+        ],
+        "player": {
+          "x": 300,
+          "y": 300,
+          "label": "You"
+        },
+        "reveal": [
+          {
+            "x": 300,
+            "y": 210,
+            "rx": 280,
+            "ry": 190,
+            "type": "ellipse"
+          }
+        ],
+        "chamber": {
+          "x": 300,
+          "y": 210,
+          "rx": 280,
+          "ry": 190
+        },
+        "compass": "N ↑",
+        "enemies": [],
+        "fogOverlay": 0.2
+      },
+      {
+        "note": "Morning. Open field simulation set up but not started. No threats.",
+        "title": "Geller Estate: mirage chamber control room",
+        "width": 600,
+        "allies": [
+          {
+            "x": 330,
+            "y": 210,
+            "id": "jason",
+            "name": "Jason Asano",
+            "label": "Jason",
+            "status": "In the control room."
+          },
+          {
+            "x": 270,
+            "y": 210,
+            "id": "sophie",
+            "name": "Sophie Wexler",
+            "label": "Sophie",
+            "status": "In the control room."
+          },
+          {
+            "x": 250,
+            "y": 240,
+            "id": "belinda",
+            "name": "Belinda",
+            "label": "Belinda",
+            "status": "In the control room."
+          },
+          {
+            "x": 300,
+            "y": 170,
+            "id": "humphrey",
+            "name": "Humphrey Geller",
+            "label": "Humphrey",
+            "status": "On a platform."
+          },
+          {
+            "x": 340,
+            "y": 245,
+            "id": "clive",
+            "name": "Clive Standish",
+            "label": "Clive",
+            "status": "In the control room."
+          },
+          {
+            "x": 290,
+            "y": 270,
+            "id": "neil",
+            "name": "Neil Davone",
+            "label": "Neil",
+            "status": "In the control room."
+          }
+        ],
+        "extras": [],
+        "height": 420,
+        "labels": [
+          {
+            "x": 300,
+            "y": 80,
+            "size": 10,
+            "text": "Controls",
+            "tone": "muted"
+          },
+          {
+            "x": 300,
+            "y": 150,
+            "size": 10,
+            "text": "Platforms",
+            "tone": "muted"
+          },
+          {
+            "x": 300,
+            "y": 380,
+            "size": 10,
+            "text": "Door",
+            "tone": "muted"
+          }
+        ],
+        "player": {
+          "x": 300,
+          "y": 240,
+          "label": "You"
+        },
+        "reveal": [
+          {
+            "x": 300,
+            "y": 210,
+            "rx": 280,
+            "ry": 190,
+            "type": "ellipse"
+          }
+        ],
+        "chamber": {
+          "x": 300,
+          "y": 210,
+          "rx": 280,
+          "ry": 190
+        },
+        "compass": "N ↑",
+        "enemies": [],
+        "fogOverlay": 0.2
+      },
+      {
+        "note": "Mirage spar vs Sophie over: Nate won 3-1. Everything off; offering Sophie a hand up.",
+        "title": "Mirage chamber: open field",
+        "width": 600,
+        "allies": [
+          {
+            "x": 280,
+            "y": 385,
+            "id": "jason",
+            "name": "Jason Asano",
+            "label": "Jason",
+            "status": "Ready to follow up."
+          },
+          {
+            "x": 180,
+            "y": 250,
+            "id": "sophie",
+            "name": "Sophie Wexler",
+            "label": "Sophie",
+            "status": "On the left flank."
+          },
+          {
+            "x": 410,
+            "y": 370,
+            "id": "belinda",
+            "name": "Belinda",
+            "label": "Belinda",
+            "status": "Ready to follow up."
+          },
+          {
+            "x": 240,
+            "y": 380,
+            "id": "humphrey",
+            "name": "Humphrey Geller",
+            "label": "Humphrey",
+            "status": "Ready to follow up."
+          },
+          {
+            "x": 370,
+            "y": 380,
+            "id": "clive",
+            "name": "Clive Standish",
+            "label": "Clive",
+            "status": "Ready to follow up."
+          },
+          {
+            "x": 330,
+            "y": 385,
+            "id": "neil",
+            "name": "Neil Davone",
+            "label": "Neil",
+            "status": "Ready to follow up."
+          }
+        ],
+        "extras": [],
+        "height": 420,
+        "labels": [
+          {
+            "x": 120,
+            "y": 210,
+            "size": 10,
+            "text": "Open field",
+            "tone": "muted"
+          }
+        ],
+        "player": {
+          "x": 290,
+          "y": 320,
+          "label": "You"
+        },
+        "reveal": [
+          {
+            "x": 300,
+            "y": 210,
+            "rx": 280,
+            "ry": 190,
+            "type": "ellipse"
+          }
+        ],
+        "chamber": {
+          "x": 300,
+          "y": 210,
+          "rx": 280,
+          "ry": 190
+        },
+        "compass": "N ↑",
+        "enemies": [
+          {
+            "r": 12,
+            "x": 400,
+            "y": 300,
+            "id": "sophie",
+            "name": "Sophie Wexler",
+            "rank": "Iron",
+            "size": "Medium",
+            "tone": "neutral",
+            "type": "Sparring partner; disruptive-force strikes.",
+            "status": "Flat on her back; match over."
+          }
+        ],
+        "fogOverlay": 0.2
+      },
+      {
+        "note": "Mirage 2v2 over: Nate and Clive won. Everything off.",
+        "title": "Geller mirage: 2v2 spar",
+        "width": 600,
+        "allies": [
+          {
+            "x": 350,
+            "y": 320,
+            "id": "clive",
+            "name": "Clive Standish",
+            "label": "Clive",
+            "status": "Swept off his feet by Jason, but the match is won."
+          }
+        ],
+        "extras": [],
+        "height": 420,
+        "labels": [
+          {
+            "x": 120,
+            "y": 210,
+            "size": 10,
+            "text": "Open field",
+            "tone": "muted"
+          }
+        ],
+        "player": {
+          "x": 290,
+          "y": 320,
+          "label": "You"
+        },
+        "reveal": [
+          {
+            "x": 300,
+            "y": 210,
+            "rx": 280,
+            "ry": 190,
+            "type": "ellipse"
+          }
+        ],
+        "chamber": {
+          "x": 300,
+          "y": 210,
+          "rx": 280,
+          "ry": 190
+        },
+        "compass": "N ↑",
+        "enemies": [
+          {
+            "r": 12,
+            "x": 330,
+            "y": 200,
+            "id": "humphrey",
+            "name": "Humphrey Geller",
+            "rank": "Iron",
+            "size": "Medium",
+            "tone": "dead",
+            "type": "Greatsword front-liner.",
+            "status": "Called out after three Constellation motes."
+          },
+          {
+            "r": 12,
+            "x": 345,
+            "y": 330,
+            "id": "jason",
+            "name": "Jason Asano",
+            "rank": "Iron",
+            "size": "Medium",
+            "tone": "dead",
+            "type": "Shadow-stepping afflictor.",
+            "status": "Out: Arcwright discharge plus collapsed Abyssal Star; face down in the grass."
+          }
+        ],
+        "fogOverlay": 0.2
       }
     ]
   },
-  "rev": "2026-11-23-aether-2449",
+  "rev": "2026-11-23-aether-2560",
   "gear": {
     "doll": [
       [
@@ -4532,7 +5544,7 @@
         "slot": ""
       },
       {
-        "qty": 138,
+        "qty": 137,
         "name": "Crystal wash",
         "note": "Bought from Jory Tillman's clinic in Old City (day 164, 225 iron for 150 bottles; crates left with Jory). Alchemical cleaning solution that strips dirt, sweat, and grime from skin and gear.",
         "slot": ""
@@ -4592,7 +5604,7 @@
       {
         "qty": 1,
         "name": "Enchanted Six-String Guitar",
-        "note": "Iron rank, common (instrument). Dark-wood hollow-body plucked instrument refitted by Mala with a new bone nut, bridge and six steel-wound strings, inlaid with silver runes around the soundhole; tuned to EADGBE. Passively draws ambient magic to hold its set tuning and resist damp and travel wear; feeding it a trickle of mana projects the sound cleanly and weaves coloured light ribbons into the music. Bought from Mala on Jayapura’s lower harbour terraces for 300 iron (3 silver), early afternoon day 174; comes with a padded leather carry-case and a spare set of strings."
+        "note": "In hand on the houseboat upper deck; empty carry-case stays in Pocket Space. Iron rank, common (instrument). Dark-wood hollow-body plucked instrument refitted by Mala with a new bone nut, bridge and six steel-wound strings, inlaid with silver runes around the soundhole; tuned to EADGBE. Passively draws ambient magic to hold its set tuning and resist damp and travel wear; feeding it a trickle of mana projects the sound cleanly and weaves coloured light ribbons into the music. Bought from Mala on Jayapura’s lower harbour terraces for 300 iron (3 silver), early afternoon day 174; comes with a padded leather carry-case and a spare set of strings."
       },
       {
         "qty": "",
@@ -4618,6 +5630,31 @@
         "qty": 1,
         "name": "Neil's handkerchief",
         "note": "Borrowed from Neil. White linen, used; Neil wants it returned clean. Lent on the top deck of Jason's houseboat, afternoon day 177."
+      },
+      {
+        "qty": 1,
+        "name": "Earth Quintessence",
+        "note": "Iron rank, common. Mission reward from Grinding the Stone, late morning day 179."
+      },
+      {
+        "qty": 1,
+        "name": "Ritual Chalks and Coloured Inks (gift for Belinda)",
+        "note": "12 sticks of smudge-proof ritual chalk (hold under a mana load) and 6 bottles of coloured ink. Magic Society supply counter, Standish staff rate: chalks 15 + inks 18 iron. Late morning day 179."
+      },
+      {
+        "qty": 1,
+        "name": "Stylus Set and Practice Slate (gift for Clive)",
+        "note": "Slim case of 3 silver-tipped fine-point ritual styluses, plus a flat grey practice slate that wipes clean with a damp cloth. Magic Society supply counter, Standish staff rate: styluses 24 + slate 8 iron. Late morning day 179."
+      },
+      {
+        "qty": 1,
+        "name": "Crate of Vitesse Red (gift for Neil)",
+        "note": "12 bottles of good, honest Vitesse red packed in straw. Island wine merchant beside the trade hall, 3 bronze. Midday day 179."
+      },
+      {
+        "qty": 1,
+        "name": "Crate of Aged Vitesse Red (gift for Neil)",
+        "note": "12 dusty bottles of an older Vitesse vintage packed in straw. Merchant says let it breathe before drinking. Island wine merchant beside the trade hall, 5 bronze. Midday day 179."
       }
     ],
     "stored": [
@@ -4761,7 +5798,6 @@
           "Gilbert's bespoke armour set",
           "Tracker's Fang Pendant",
           "Undertow Charm",
-          "Desert-Walker's Cooling Band",
           "Quiet-Step boot wraps (iron rank)",
           "Socks",
           "Midnight-blue river-lizard hide boots",
@@ -4791,11 +5827,6 @@
           },
           {
             "name": "Undertow Charm",
-            "slot": "Body",
-            "source": "wardrobe"
-          },
-          {
-            "name": "Desert-Walker's Cooling Band",
             "slot": "Body",
             "source": "wardrobe"
           },
@@ -4969,10 +6000,6 @@
             "slot": "Neck"
           },
           {
-            "name": "Desert-Walker's Cooling Band",
-            "slot": "Wrist"
-          },
-          {
             "name": "Quiet-Step boot wraps (iron rank)",
             "slot": "Shoes"
           },
@@ -5016,7 +6043,7 @@
       {
         "qty": "",
         "name": "Invictus",
-        "note": "Bonded iron-rank rare war hammer forged with Gary: Charged (extra lightning on hit) and Return (free; comes back after a hit or at about 100 ft). In hand.",
+        "note": "Bonded iron-rank rare war hammer forged with Gary: Charged (extra lightning on hit) and Return (free; comes back after a hit or at about 100 ft). Stowed after the Hollis demo.",
         "slot": "Main hand",
         "empty": "empty"
       },
@@ -5214,7 +6241,7 @@
       },
       {
         "name": "Sea-blue woven-thong sandals",
-        "note": "Arcade sandal-maker, day 62. Free resoling for life. Currently left on the bed in his top-floor corner bedroom on Jason's houseboat to claim the room (day 177).",
+        "note": "Arcade sandal-maker, day 62. Free resoling for life.",
         "slot": "Shoes"
       },
       {
@@ -5231,11 +6258,6 @@
         "name": "Midnight-blue river-lizard hide boots",
         "note": "Iron rank, from Filbert's Fine Leather Emporium (trade hall arcade, day 104, 95 iron spirit coins with Jason's two-pair discount). Dyed midnight-blue hide with muted silver trim and buckles; waterproof, mud-shedding, self-cleaning, feather-light, silent grip on slick wood and wet moss. Worn from midday day 145.",
         "slot": "Shoes"
-      },
-      {
-        "name": "Desert-Walker's Cooling Band",
-        "note": "Iron rank, uncommon (Adventure Society Trade Hall, afternoon day 105, 400 iron with 1 spare Water Quintessence gem). Slim half-inch braided silver-white wire cuff worn flush under the leather bracer; three frost-glass beads (3/3 icy-blue charge, ~1 week hard desert sun or ~10 days Greenstone weather). Keeps whole body cool and refreshed; flares automatically to blunt minor fire or heat hits at faster charge drain. Recharges fully from 1 Water Quintessence gem.",
-        "slot": "Wrist"
       },
       {
         "qty": "",
@@ -5331,7 +6353,7 @@
       },
       {
         "name": "Slate-blue shirt with silver vine embroidery",
-        "note": "Taken off for the Immortal Crest at Tilly's (day 176).",
+        "note": "Part of the Casual look.",
         "slot": "Torso"
       }
     ],
@@ -5640,9 +6662,9 @@
       }
     ]
   },
-  "next": "Plans: heading back to the houseboat at Marina North with the team after Henrietta's training; Jason offered to cook dinner.\nAvatar stone: signed Constance's hold note; Emir reserves one, void if Nate finds one on the Upstream trip, else exchanged on return for Tempest, Conduit and the Reaper books (ice cream lesson given to Maren, day 177).\nChest items: Emir’s staff will return them in Greenstone.\nOrder of the Reaper: keep its survival secret.\nRacial evolutions: keep Jason’s quest as their cause secret.\nFarrah’s wake: hold it once Rufus and Gary return from the strike force; Nate brings the food.\nAwakening stones: Conduit, Tempest and Ruin in Pocket Space (2 open ability slots: Star and Wind).\nOrder of the Reaper books: skill books and guides in Pocket Space, none absorbed.\nHunter’s Road IV: 48/75 iron-rank kills.\nUpstream: after the team's first stretch of Humphrey's training, go upriver to the Mistrun source oasis with Emir, his people and a gold-ranker; keep the shard in Pocket Space and away from large lakes until then.\nSera (Seven): promised to buy her the expensive wine after the iron-rank hunt.",
+  "next": "Gift run now: whetstone (Humphrey, GIVEN), stylus set and slate (Clive, BOUGHT), chalks and inks (Belinda, BOUGHT), two Vitesse red crates (Neil, boat only, BOUGHT). Later with them: spice crate ~1 bronze (Jason), boots (Sophie). Team supply run after the midday bell; Sophie rematch tomorrow morning.\nDaily routine: secret morning weighted run around the city with Starweight stacked on his armour.\nAvatar stone: signed Constance's hold note; Emir reserves one, void if Nate finds one on the Upstream trip, else exchanged on return for Tempest, Conduit and the Reaper books (ice cream lesson given to Maren, day 177).\nChest items: Emir’s staff will return them in Greenstone.\nOrder of the Reaper: keep its survival secret.\nRacial evolutions: keep Jason’s quest as their cause secret.\nFarrah’s wake: hold it once Rufus and Gary return from the strike force; Nate brings the food.\nAwakening stones: Conduit, Tempest and Ruin in Pocket Space (1 open ability slot: Star).\nKnowledge: keep fundamental Earth science and the workings of Earth technology to yourself.\nOrder of the Reaper books: skill books and guides in Pocket Space, none absorbed.\nHunter’s Road IV: 48/75 iron-rank kills.\nUpstream: around day 185, go upriver to the Mistrun source oasis with Emir, his people and a gold-ranker; keep the shard in Pocket Space and away from large lakes until then.\nSera (Seven): promised to buy her the expensive wine after the iron-rank hunt.",
   "about": "Nate Maray's campaign sheet. Edit this file after each scene and set rev to a new string. Equip, loadouts, and pinned tabs stay on the phone. See DATA_SCHEMA.md.",
-  "coins": "12 silver · 6 bronze · 12830 iron · 330 lesser",
+  "coins": "12 silver · 0 bronze · 12494 iron · 328 lesser",
   "racial": [
     {
       "name": "Relentless Momentum",
@@ -5728,24 +6750,24 @@
   "vitals": [
     {
       "pct": 100,
-      "note": "Unhurt.",
+      "note": "Unhurt; Neil healed the minor throat inflammation.",
       "tone": "health",
       "label": "HEALTH",
       "value": "100%"
     },
     {
       "pct": 100,
-      "note": "0 [Momentum].",
+      "note": "Fully recovered; 0 [Momentum]; everything off.",
       "tone": "mana",
       "label": "MANA",
       "value": "100%"
     },
     {
-      "pct": 100,
-      "note": "0 [Momentum].",
+      "pct": 97,
+      "note": "Light use demonstrating Turning Millstone for Hollis.",
       "tone": "stamina",
       "label": "STAMINA",
-      "value": "100%"
+      "value": "97%"
     }
   ],
   "profile": [
@@ -5771,7 +6793,7 @@
     },
     {
       "label": "Gear",
-      "value": "Gilbert's bespoke armour set (midnight-blue wrap vest with brown leather straps, steel-grey undershirt, charcoal trousers, brown leather bracers), socks, midnight-blue river-lizard hide boots, Mirehide Wraps, Desert-Walker's Cooling Band; Invictus"
+      "value": "Gilbert's bespoke armour set (midnight-blue wrap vest with brown leather straps, steel-grey undershirt, charcoal trousers, brown leather bracers), socks, midnight-blue river-lizard hide boots, Mirehide Wraps; Invictus"
     },
     {
       "label": "Allies",
@@ -5821,7 +6843,7 @@
     },
     {
       "name": "Wind",
-      "state": "Absorbed (bonded to Recovery, Iron 0). Natural regen: ~1%/min mana and stamina at rest (empty to full ~100 min), ~0.5%/min while active; health slower. Rises with the lowest Wind ability."
+      "state": "Absorbed (bonded to Recovery, Iron 0). Natural regen: ~1%/min mana and stamina at rest (empty to full ~100 min), ~0.5%/min while active; health slower. All 5 abilities awakened; Recovery advances with the lowest-rank Wind ability."
     },
     {
       "name": "Comet",
@@ -5829,7 +6851,7 @@
     }
   ],
   "identity": {
-    "asOf": "Late afternoon, day 178 in this world, Marina North, Greenstone",
+    "asOf": "Afternoon, day 179 in this world, houseboat deck, Marina North",
     "name": "Nate Maray",
     "rank": "Iron rank",
     "slots": [
@@ -5857,7 +6879,7 @@
     "kicker": "AETHER SYSTEM · OUTWORLDER",
     "essenceLine": "4 of 4 essences"
   },
-  "location": "At the houseboat gangplank on the Marina North pier with the team.",
+  "location": "On the houseboat deck at Marina North with the team, handing out gifts, early afternoon day 179.",
   "missions": [
     {
       "kind": "PARTY",
@@ -6144,7 +7166,7 @@
     {
       "kind": "SYSTEM",
       "name": "Grinding the Stone",
-      "detail": "Landed late morning day 87. Objectives: drill all three Turning Millstone forms (Millstone Turn, Grinding Wheel, Empty Hand) with Rufus; return to Hollis's forge and show her the style. Bonus: land a full Grinding Wheel chain with Invictus in a spar with Rufus. Rewards: 80 iron, 1 Earth Quintessence; bonus 1 Wind Quintessence. Progress (early evening day 87): Millstone Turn consolidated in meditation, holds at medium speed, still needs work at full speed; Grinding Wheel and Empty Hand not started. Morning day 88: Grinding Wheel full shape learned with the practice hammer (low, high, low circles, rising strike, two-hand catch, back into circles); drilled a few hundred reps, then tracked Rufus as he circled (feet leading) for nearly two hours; after Moonwell and a water break, about an hour and a half with Rufus stepping in and reaching: strikes find him, turns carry Nate around his reach, form held until it slipped at noon. Wheel nearly there. Afternoon session: held aura restraint under Farrah's aura pressure, then learned to save the hammer when Rufus deflects, jams, or shoves it back (turn with it so the circle swallows the mistake). Late afternoon day 88: Empty Hand found unarmed after Gary tripped him mid-run (rolled out of it, then cartwheel, round-off, back flip); repeated slowly from a leg swing into spin and cartwheel, and Rufus named it Empty Hand. First success, not mastered; remaining: show Hollis at her forge, plus the Invictus spar bonus. Night day 88: Grinding Wheel and Empty Hand consolidated in meditation. Dawn to early morning day 89: Grinding Wheel with Invictus at the Society field. Clean solo runs (the heavier head pulls the circle a hand's width wider). Ten runs with Rufus deflecting (palm, forearm, stepping into the line): two self-hits (hip with Invictus's charge, shoulder clip), eight held by going with the late swing. Rufus: keep telling yourself whatever you told yourself. Not yet a spar, so the bonus stays open. Days 89-92: more Invictus Wheel reps alongside mark-chain drills; still no spar, bonus open.",
+      "detail": "Landed late morning day 87. Objectives: drill all three Turning Millstone forms (Millstone Turn, Grinding Wheel, Empty Hand) with Rufus; return to Hollis's forge and show her the style. Bonus: land a full Grinding Wheel chain with Invictus in a spar with Rufus. Rewards: 80 iron, 1 Earth Quintessence; bonus 1 Wind Quintessence. Progress (early evening day 87): Millstone Turn consolidated in meditation, holds at medium speed, still needs work at full speed; Grinding Wheel and Empty Hand not started. Morning day 88: Grinding Wheel full shape learned with the practice hammer (low, high, low circles, rising strike, two-hand catch, back into circles); drilled a few hundred reps, then tracked Rufus as he circled (feet leading) for nearly two hours; after Moonwell and a water break, about an hour and a half with Rufus stepping in and reaching: strikes find him, turns carry Nate around his reach, form held until it slipped at noon. Wheel nearly there. Afternoon session: held aura restraint under Farrah's aura pressure, then learned to save the hammer when Rufus deflects, jams, or shoves it back (turn with it so the circle swallows the mistake). Late afternoon day 88: Empty Hand found unarmed after Gary tripped him mid-run (rolled out of it, then cartwheel, round-off, back flip); repeated slowly from a leg swing into spin and cartwheel, and Rufus named it Empty Hand. First success, not mastered; remaining: show Hollis at her forge, plus the Invictus spar bonus. Night day 88: Grinding Wheel and Empty Hand consolidated in meditation. Dawn to early morning day 89: Grinding Wheel with Invictus at the Society field. Clean solo runs (the heavier head pulls the circle a hand's width wider). Ten runs with Rufus deflecting (palm, forearm, stepping into the line): two self-hits (hip with Invictus's charge, shoulder clip), eight held by going with the late swing. Rufus: keep telling yourself whatever you told yourself. Not yet a spar, so the bonus stays open. Days 89-92: more Invictus Wheel reps alongside mark-chain drills; still no spar, bonus open. Late morning day 179: showed Hollis the full style in her forge yard (Millstone Turn and Grinding Wheel with Invictus, Empty Hand unarmed). MAIN OBJECTIVES COMPLETE: 80 iron + 30 iron unlisted and 1 Earth Quintessence auto-deposited. Bonus (full Grinding Wheel chain with Invictus in a spar with Rufus) still OPEN; Rufus is away.",
       "status": "ACTIVE"
     },
     {
@@ -6457,7 +7479,7 @@
       },
       "detail": "Dissolve into lightning and reappear at a point in line of sight up to about 60 ft away. Enemies in the path take lightning damage and gain [Static Charge]. Each use grants an instance of [Momentum]. Cannot carry passengers. Cost: Low mana [4%]. Cooldown: None.",
       "essence": "Lightning",
-      "progress": 45
+      "progress": 48
     },
     {
       "tag": "Star · Special ability (star, mark, tracking)",
@@ -6468,7 +7490,7 @@
       },
       "detail": "Mark a creature or object you can see with [Starlit]. You always sense its direction and distance through obstacles, out to about 3,300 ft. One mark at a time. Weapons you throw at it curve toward it, and each thrown hit inflicts [Starweight]. Cost: Very low mana [2%]. Cooldown: None.",
       "essence": "Star",
-      "progress": 76
+      "progress": 81
     },
     {
       "tag": "Wind · Special attack (wind, area)",
@@ -6490,7 +7512,7 @@
       },
       "detail": "Your weapon, fist or thrown weapon ignites with a comet trail. The strike consumes all your [Momentum], dealing extra damage for each, and inflicts [Comet Burn]. Cost: Low mana [6%] and low stamina [5%]. Cooldown: 6 seconds.",
       "essence": "Comet",
-      "progress": 11
+      "progress": 14
     },
     {
       "tag": "Star · Conjuration (star, light, healing)",
@@ -6501,7 +7523,7 @@
       },
       "detail": "Conjure three motes of starlight that orbit you and give off light. Fling a mote at a target within about 60 ft for star damage and [Starweight], or ground all three to form a 10-ft pool of starlit water for 1 minute in which allies slowly recover health and stamina. Cost: Moderate mana [10%]; spent motes re-form after 20 seconds for very low mana [1%]. Cooldown: None; the pool once every 3 minutes.",
       "essence": "Star",
-      "progress": 40
+      "progress": 41
     },
     {
       "tag": "Wind · Conjuration (wind, sky, area)",
@@ -6525,7 +7547,7 @@
       },
       "detail": "Conjure a scarf of storm cloud threaded with lightning. Worn, it deflects projectiles and blunts blows, more for each [Momentum] you hold, lets you fall slowly and glide down safely, and lets you run across water as long as you keep your speed. Shed it and the lightning crawls over your body, sharply raising your speed until it reweaves. Cost: Low mana [5%] to conjure, then very low mana [1%] per minute; Shed costs low mana [2%] per second. Cooldown: None; 10 seconds to reweave after a Shed.",
       "essence": "Wind",
-      "progress": 70
+      "progress": 72
     },
     {
       "tag": "Comet · Aura (omen)",
@@ -6547,7 +7569,7 @@
       },
       "detail": "See fine detail at great distances; line of sight only. Focusing on a creature for a moment inflicts [Exposed]: your next hit on it partially ignores armour and deals increased damage, consuming it. One target at a time. Attacks you make from above deal increased damage, more for each instance of [Starweight] on the target. Cost: None. Cooldown: None.",
       "essence": "Star",
-      "progress": 72
+      "progress": 78
     },
     {
       "tag": "Lightning · Spell (lightning, chain)",
@@ -6569,7 +7591,7 @@
       },
       "detail": "Consuming [Momentum] restores 2% mana and 2% stamina per instance. While you're moving, your natural mana and stamina recovery is as fast as at rest. Cost: None. Cooldown: None.",
       "essence": "Wind",
-      "progress": 63
+      "progress": 64
     },
     {
       "tag": "Comet · Special ability (movement, hunt)",
@@ -6580,7 +7602,7 @@
       },
       "detail": "You move faster while moving toward your [Starlit] target, and your [Momentum] doesn't fade while you do. Each thrown weapon that hits your [Starlit] target grants [Momentum]. Cost: None. Cooldown: None.",
       "essence": "Comet",
-      "progress": 62
+      "progress": 67
     },
     {
       "tag": "Comet · Spell (fire, light, execute)",
@@ -6594,7 +7616,7 @@
       },
       "detail": "Speak the incantation to ignite every [Comet Burn] on a target within about 30 ft in one flare, consuming them all. Deals radiant fire damage that scales with the instances consumed and restores health, stamina and mana for each. Cost: Low mana [5%]. Cooldown: 15 seconds.",
       "essence": "Comet",
-      "progress": 31
+      "progress": 33
     },
     {
       "tag": "Star · Conjuration (star, gravity, darkness)",
@@ -6608,7 +7630,7 @@
       },
       "detail": "Conjure a tiny, dense dark star at a point you can see within about 60 ft. Enemies within about 15 ft are dragged toward it, slowed, crushed, and gain [Starweight] every 2 seconds. Collapse it to strike everything in the pull, with extra damage per [Starweight], consuming them. Cost: Moderate mana [10%], then about 1% mana every 2 seconds. Cooldown: 20 seconds after it ends.",
       "essence": "Star",
-      "progress": 31
+      "progress": 33
     },
     {
       "tag": "Lightning · Spell (lightning, area, duration)",
@@ -6616,7 +7638,7 @@
       "rank": "Iron 0",
       "detail": "Call down a rain of charged droplets over a 20-ft radius around you for 10 seconds. Enemies in it take minor lightning damage and gain [Static Charge] every 3 seconds. Cost: Low mana [6%]. Cooldown: 15 seconds.",
       "essence": "Lightning",
-      "progress": 19
+      "progress": 20
     },
     {
       "tag": "Lightning · Special ability (speed, lightning, stance)",
@@ -6627,7 +7649,7 @@
       },
       "detail": "Channel lightning through your body for as long as you sustain it: sharply faster movement, reflexes and attacks, and extra lightning damage on your strikes. Cost: Low mana [5%] to start, then low mana [3%] and very low stamina [2%] every 10 seconds. Cooldown: 30 seconds after it ends.",
       "essence": "Lightning",
-      "progress": 67
+      "progress": 69
     },
     {
       "tag": "Lightning · Special ability (lightning, manipulation)",
@@ -6638,7 +7660,7 @@
       },
       "detail": "Conjure and shape lightning within about 30 ft. Bend arcs around cover, form a lash or a tether that pulls its ends together, or coat a weapon, thrown item, or part of your body. Shaped lightning deals lightning damage and inflicts [Static Charge]. You can move [Static Charge] from one enemy to another in range, or discharge all of it on one enemy for a jolt that briefly stuns, stronger for each instance consumed. Cost: Low mana [4%] to start, then very low mana [1%] every 5 seconds. Cooldown: None.",
       "essence": "Lightning",
-      "progress": 14
+      "progress": 17
     },
     {
       "tag": "Comet · Spell (omen, fire, necrotic)",
@@ -6649,17 +7671,25 @@
       },
       "detail": "Hang a dark comet over one enemy you can see within about 60 ft for up to 20 seconds. It follows the target and inflicts [Comet Burn] every 4 seconds, or every 2 seconds while you are moving. When it ends or you release it, the comet falls on the target, dealing necrotic and fire damage that scales with the instances of [Comet Burn] on it. The instances are not consumed. Cost: Moderate mana [10%]. Cooldown: 30 seconds.",
       "essence": "Comet",
-      "progress": 2
+      "progress": 4
+    },
+    {
+      "tag": "Wind · Conjuration (wind, dimension, disruptive-force)",
+      "name": "Spirit Gale",
+      "rank": "Iron 0",
+      "detail": "Wrap yourself in a pale, cold wind. While it lasts, you and anything you wield or throw can physically strike incorporeal and semi-corporeal beings, and your attacks and wind abilities deal additional disruptive-force damage, stronger for each [Momentum] you hold. Incorporeal enemies you hit are briefly made solid to everyone for about 2 seconds. Cost: Low mana [5%] to start, then very low mana [1%] every 5 seconds. Cooldown: None.",
+      "essence": "Wind",
+      "progress": 0
     }
   ],
   "worldTime": {
-    "day": 178,
-    "time": "Late afternoon",
-    "detail": "Late afternoon, Marina North, Greenstone",
-    "dayLabel": "178 days in this world"
+    "day": 179,
+    "time": "Afternoon",
+    "detail": "Early afternoon, houseboat deck, Marina North",
+    "dayLabel": "179 days in this world"
   },
   "abilityMeta": {
-    "slotsLabel": "LIGHTNING 5/5 · STAR 4/5 · WIND 4/5 · COMET 5/5 AWAKENED",
+    "slotsLabel": "LIGHTNING 5/5 · STAR 4/5 · WIND 5/5 · COMET 5/5 AWAKENED",
     "racialLabel": "RACIAL (OUTWORLDER)"
   },
   "achievements": [
