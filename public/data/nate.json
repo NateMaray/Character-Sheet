@@ -5463,7 +5463,7 @@
       }
     ]
   },
-  "rev": "2026-11-23-aether-2591",
+  "rev": "2026-11-23-aether-2593",
   "gear": {
     "doll": [
       [
@@ -6028,7 +6028,7 @@
         "empty": "empty"
       },
       {
-        "qty": 100,
+        "qty": 80,
         "name": "Replenishing Marble Pouch",
         "note": "Iron rank. Custom Magic Society commission (Master Vellen; 480 iron via Neil). Dark leather, brass belt clasp, silver-thread drawstring vent. Holds 100 dense slate-grey conjured marbles, 3/4 inch across; rapid consecutive draws without heating; refills empty to full in under a minute. Drawn marbles dissolve to mist after about 10 minutes.",
         "slot": "Off hand",
@@ -6729,25 +6729,25 @@
   },
   "vitals": [
     {
-      "pct": 100,
-      "note": "Full.",
+      "pct": 92,
+      "note": "Shallow Wind Blade cut on the upper arm. (Mirage, simulated. Real body on the platform: health 100%, mana 90%, stamina 65%.)",
       "tone": "health",
       "label": "HEALTH",
-      "value": "100%"
+      "value": "92%"
+    },
+    {
+      "pct": 50,
+      "note": "Star Mark and Reaper's Comet on Sophie; Overcharge, Stormveil and Arcwright up; Squall on cooldown; 3 [Momentum]. (Mirage, simulated. Real body on the platform: health 100%, mana 90%, stamina 65%.)",
+      "tone": "mana",
+      "label": "MANA",
+      "value": "50%"
     },
     {
       "pct": 90,
-      "note": "Constellation pool used in his room after the run (10%); Star Mark and Starweight dropped; Momentum faded to 0.",
-      "tone": "mana",
-      "label": "MANA",
-      "value": "90%"
-    },
-    {
-      "pct": 65,
-      "note": "Two-hour weighted run under 5 [Starweight] (down to ~55%), partly restored by a minute in the Constellation pool.",
+      "note": "Overcharge upkeep and fighting. (Mirage, simulated. Real body on the platform: health 100%, mana 90%, stamina 65%.)",
       "tone": "stamina",
       "label": "STAMINA",
-      "value": "65%"
+      "value": "90%"
     }
   ],
   "profile": [
@@ -6831,7 +6831,7 @@
     }
   ],
   "identity": {
-    "asOf": "Dawn, day 180 in this world, houseboat bedroom",
+    "asOf": "Dawn, day 180 in this world, Geller Estate mirage chamber",
     "name": "Nate Maray",
     "rank": "Iron rank",
     "slots": [
@@ -6859,7 +6859,7 @@
     "kicker": "AETHER SYSTEM · OUTWORLDER",
     "essenceLine": "4 of 4 essences"
   },
-  "location": "Back in his top-floor corner bedroom on Jason's houseboat after the secret two-hour run, cleaned with crystal wash, dawn day 180.",
+  "location": "Mid-rematch with Sophie in the Geller Estate mirage dome (real body on a control-room platform), dawn day 180.",
   "missions": [
     {
       "kind": "PARTY",
@@ -7665,7 +7665,7 @@
   "worldTime": {
     "day": 180,
     "time": "Dawn",
-    "detail": "Dawn, Nate's top-floor corner bedroom, Jason's houseboat, Marina North",
+    "detail": "Dawn, Geller Estate mirage chamber",
     "dayLabel": "180 days in this world"
   },
   "abilityMeta": {
