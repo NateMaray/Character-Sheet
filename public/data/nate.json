@@ -5463,7 +5463,7 @@
       }
     ]
   },
-  "rev": "2026-11-23-aether-2628",
+  "rev": "2026-11-23-aether-2641",
   "gear": {
     "doll": [
       [
@@ -5544,7 +5544,7 @@
         "slot": ""
       },
       {
-        "qty": 136,
+        "qty": 134,
         "name": "Crystal wash",
         "note": "Bought from Jory Tillman's clinic in Old City (day 164, 225 iron for 150 bottles; crates left with Jory). Alchemical cleaning solution that strips dirt, sweat, and grime from skin and gear.",
         "slot": ""
@@ -5604,7 +5604,7 @@
       {
         "qty": 1,
         "name": "Enchanted Six-String Guitar",
-        "note": "Out of Pocket Space and in hand, played quietly on the houseboat deck, late night day 180. Iron rank, common (instrument). Dark-wood hollow-body plucked instrument refitted by Mala with a new bone nut, bridge and six steel-wound strings, inlaid with silver runes around the soundhole; tuned to EADGBE. Passively draws ambient magic to hold its set tuning and resist damp and travel wear; feeding it a trickle of mana projects the sound cleanly and weaves coloured light ribbons into the music. Bought from Mala on Jayapura’s lower harbour terraces for 300 iron (3 silver), early afternoon day 174; comes with a padded leather carry-case and a spare set of strings."
+        "note": "Stowed in its carry-case in Pocket Space (late night day 180, after a quiet set on the houseboat deck). Iron rank, common (instrument). Dark-wood hollow-body plucked instrument refitted by Mala with a new bone nut, bridge and six steel-wound strings, inlaid with silver runes around the soundhole; tuned to EADGBE. Passively draws ambient magic to hold its set tuning and resist damp and travel wear; feeding it a trickle of mana projects the sound cleanly and weaves coloured light ribbons into the music. Bought from Mala on Jayapura’s lower harbour terraces for 300 iron (3 silver), early afternoon day 174; comes with a padded leather carry-case and a spare set of strings."
       },
       {
         "qty": "",
@@ -6647,9 +6647,9 @@
       }
     ]
   },
-  "next": "Won the dawn mirage rematch with Sophie (killing blow).\nDaily routine (locked): wake 2 hours before the team, eat an iron coin, secret weighted run with Starweight on his armour, singing the whole way; then home to his room for crystal wash and Constellation.\nAvatar stone: signed Constance's hold note; Emir reserves one, void if Nate finds one on the Upstream trip, else exchanged on return for Tempest, Conduit and the Reaper books (ice cream lesson given to Maren, day 177).\nChest items: Emir’s staff will return them in Greenstone.\nOrder of the Reaper: keep its survival secret.\nRacial evolutions: keep Jason’s quest as their cause secret.\nFarrah’s wake: hold it once Rufus and Gary return from the strike force; Nate brings the food.\nAwakening stones: Conduit, Tempest and Ruin in Pocket Space (1 open ability slot: Star).\nKnowledge: keep fundamental Earth science and the workings of Earth technology to yourself.\nOrder of the Reaper books: skill books and guides in Pocket Space, none absorbed.\nHunter’s Road IV: 48/75 iron-rank kills.\nUpstream: around day 185, go upriver to the Mistrun source oasis with Emir, his people and a gold-ranker; keep the shard in Pocket Space and away from large lakes until then.\nSera (Seven): Gilded Heron corner alcove, sixth bell, day 182; two bottles of the Vitesse reserve held. Paid Aurel 5 silver (1 for the wine); 4 silver credit stays on his Gilded Heron account.\nDay 181: Sophie v Humphrey match, then Henrietta's road-contract meeting at the Society (desert villages).",
+  "next": "Won the dawn mirage rematch with Sophie (killing blow).\nDaily routine (locked): wake 2 hours before the team, eat an iron coin, secret weighted run with Starweight on his armour, singing the whole way; then home to his room for crystal wash and Constellation.\nAvatar stone: signed Constance's hold note; Emir reserves one, void if Nate finds one on the Upstream trip, else exchanged on return for Tempest, Conduit and the Reaper books (ice cream lesson given to Maren, day 177).\nChest items: Emir’s staff will return them in Greenstone.\nOrder of the Reaper: keep its survival secret.\nRacial evolutions: keep Jason’s quest as their cause secret.\nFarrah’s wake: hold it once Rufus and Gary return from the strike force; Nate brings the food.\nAwakening stones: Conduit, Tempest and Ruin in Pocket Space (1 open ability slot: Star).\nKnowledge: keep fundamental Earth science and the workings of Earth technology to yourself.\nOrder of the Reaper books: skill books and guides in Pocket Space, none absorbed.\nHunter’s Road IV: 48/75 iron-rank kills.\nUpstream: around day 185, go upriver to the Mistrun source oasis with Emir, his people and a gold-ranker; keep the shard in Pocket Space and away from large lakes until then.\nSera (Seven): Gilded Heron corner alcove, sixth bell, day 182; two bottles of the Vitesse reserve held. Paid Aurel 5 silver (1 for the wine); 4 silver credit stays on his Gilded Heron account.\nThe Long Road: desert road contract with the team, Henrietta supervising; leave first light day 183 by heavy skimmer from the Society outpost on the delta's edge.",
   "about": "Nate Maray's campaign sheet. Edit this file after each scene and set rev to a new string. Equip, loadouts, and pinned tabs stay on the phone. See DATA_SCHEMA.md.",
-  "coins": "7 silver · 0 bronze · 12583 iron · 328 lesser",
+  "coins": "7 silver · 0 bronze · 12581 iron · 328 lesser",
   "racial": [
     {
       "name": "Relentless Momentum",
@@ -6735,21 +6735,21 @@
   "vitals": [
     {
       "pct": 100,
-      "note": "Unhurt. The mirage wounds (water-jet bruising) were simulated.",
+      "note": "Unhurt.",
       "tone": "health",
       "label": "HEALTH",
       "value": "100%"
     },
     {
       "pct": 100,
-      "note": "Full again after the walk across the harbour side.",
+      "note": "Full; the morning's Star Mark and Constellation costs recovered over the day.",
       "tone": "mana",
       "label": "MANA",
       "value": "100%"
     },
     {
       "pct": 100,
-      "note": "Fully recovered after an afternoon resting aboard the houseboat.",
+      "note": "Full; recovered over the day from the predawn weighted run.",
       "tone": "stamina",
       "label": "STAMINA",
       "value": "100%"
@@ -6836,7 +6836,7 @@
     }
   ],
   "identity": {
-    "asOf": "Late night, day 180 in this world, the team houseboat, Marina North",
+    "asOf": "Fifth bell, late afternoon, day 182 in this world, the team houseboat, Marina North",
     "name": "Nate Maray",
     "rank": "Iron rank",
     "slots": [
@@ -6864,8 +6864,14 @@
     "kicker": "AETHER SYSTEM · OUTWORLDER",
     "essenceLine": "4 of 4 essences"
   },
-  "location": "Alone on the dark deck of the team houseboat at Marina North with his guitar, the others asleep below, late night day 180.",
+  "location": "On the deck of the team houseboat at Marina North at fifth bell, late afternoon day 182, an hour before dinner with Sera at the Gilded Heron.",
   "missions": [
+    {
+      "kind": "SYSTEM",
+      "name": "The Long Road",
+      "detail": "Landed mid-morning day 181 in Henrietta's office at the Magic Society when Nate took on the desert road contract with the team, under bronze-rank supervisor Henrietta Geller. Main: complete the road contract along the villages of the delta's northern edge and out into the desert 0/1. Optional: bring down a bronze-rank monster with the team 0/1; no villager on the route dies to a monster while the team is in their village 0/1. Failure: Nate abandons the contract or the team. Hidden: ??? Rewards: 600 iron spirit coins, 2 mana potions (bronze rank) (main); 150 iron, 1 Light Quintessence (bronze-rank kill optional); 2 healing potions (bronze rank) (villagers optional); hidden reward unknown. Plus unlisted spirit coins. One-star kills on the road also count toward Hunter's Road IV.",
+      "status": "ACTIVE"
+    },
     {
       "kind": "PARTY",
       "name": "Legacy of the Reaper",
@@ -7475,7 +7481,7 @@
       },
       "detail": "Mark a creature or object you can see with [Starlit]. You always sense its direction and distance through obstacles, out to about 3,300 ft. One mark at a time. Weapons you throw at it curve toward it, and each thrown hit inflicts [Starweight]. Cost: Very low mana [2%]. Cooldown: None.",
       "essence": "Star",
-      "progress": 86
+      "progress": 90
     },
     {
       "tag": "Wind · Special attack (wind, area)",
@@ -7508,7 +7514,7 @@
       },
       "detail": "Conjure three motes of starlight that orbit you and give off light. Fling a mote at a target within about 60 ft for star damage and [Starweight], or ground all three to form a 10-ft pool of starlit water for 1 minute in which allies slowly recover health and stamina. Cost: Moderate mana [10%]; spent motes re-form after 20 seconds for very low mana [1%]. Cooldown: None; the pool once every 3 minutes.",
       "essence": "Star",
-      "progress": 42
+      "progress": 44
     },
     {
       "tag": "Wind · Conjuration (wind, sky, area)",
@@ -7554,7 +7560,7 @@
       },
       "detail": "See fine detail at great distances; line of sight only. Focusing on a creature for a moment inflicts [Exposed]: your next hit on it partially ignores armour and deals increased damage, consuming it. One target at a time. Attacks you make from above deal increased damage, more for each instance of [Starweight] on the target. Cost: None. Cooldown: None.",
       "essence": "Star",
-      "progress": 85
+      "progress": 89
     },
     {
       "tag": "Lightning · Spell (lightning, chain)",
@@ -7576,7 +7582,7 @@
       },
       "detail": "Consuming [Momentum] restores 2% mana and 2% stamina per instance. While you're moving, your natural mana and stamina recovery is as fast as at rest. Cost: None. Cooldown: None.",
       "essence": "Wind",
-      "progress": 66
+      "progress": 67
     },
     {
       "tag": "Comet · Special ability (movement, hunt)",
@@ -7587,7 +7593,7 @@
       },
       "detail": "You move faster while moving toward your [Starlit] target, and your [Momentum] doesn't fade while you do. Each thrown weapon that hits your [Starlit] target grants [Momentum]. Cost: None. Cooldown: None.",
       "essence": "Comet",
-      "progress": 71
+      "progress": 75
     },
     {
       "tag": "Comet · Spell (fire, light, execute)",
@@ -7668,10 +7674,10 @@
     }
   ],
   "worldTime": {
-    "day": 180,
-    "time": "Late night",
-    "detail": "Late night, the team houseboat, Marina North",
-    "dayLabel": "180 days in this world"
+    "day": 182,
+    "time": "Fifth bell, late afternoon",
+    "detail": "Fifth bell, late afternoon, the team houseboat, Marina North",
+    "dayLabel": "182 days in this world"
   },
   "abilityMeta": {
     "slotsLabel": "LIGHTNING 5/5 · STAR 4/5 · WIND 5/5 · COMET 5/5 AWAKENED",
