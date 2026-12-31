@@ -5463,7 +5463,7 @@
       }
     ]
   },
-  "rev": "2026-11-23-aether-2593",
+  "rev": "2026-11-23-aether-2628",
   "gear": {
     "doll": [
       [
@@ -5604,7 +5604,7 @@
       {
         "qty": 1,
         "name": "Enchanted Six-String Guitar",
-        "note": "Stowed in its carry-case in Pocket Space (late afternoon day 179, after the windowsill set). Iron rank, common (instrument). Dark-wood hollow-body plucked instrument refitted by Mala with a new bone nut, bridge and six steel-wound strings, inlaid with silver runes around the soundhole; tuned to EADGBE. Passively draws ambient magic to hold its set tuning and resist damp and travel wear; feeding it a trickle of mana projects the sound cleanly and weaves coloured light ribbons into the music. Bought from Mala on Jayapura’s lower harbour terraces for 300 iron (3 silver), early afternoon day 174; comes with a padded leather carry-case and a spare set of strings."
+        "note": "Out of Pocket Space and in hand, played quietly on the houseboat deck, late night day 180. Iron rank, common (instrument). Dark-wood hollow-body plucked instrument refitted by Mala with a new bone nut, bridge and six steel-wound strings, inlaid with silver runes around the soundhole; tuned to EADGBE. Passively draws ambient magic to hold its set tuning and resist damp and travel wear; feeding it a trickle of mana projects the sound cleanly and weaves coloured light ribbons into the music. Bought from Mala on Jayapura’s lower harbour terraces for 300 iron (3 silver), early afternoon day 174; comes with a padded leather carry-case and a spare set of strings."
       },
       {
         "qty": "",
@@ -5635,6 +5635,11 @@
         "qty": 1,
         "name": "Earth Quintessence",
         "note": "Iron rank, common. Mission reward from Grinding the Stone, late morning day 179."
+      },
+      {
+        "qty": 1,
+        "name": "Note from Sera Calden",
+        "note": "Folded note in small, quick handwriting, smudged where it was folded too fast. Confirms sixth bell, day 182; asks Nate to bring the instrument. Delivered by Pell to the houseboat after dinner, evening day 180."
       }
     ],
     "stored": [
@@ -6028,7 +6033,7 @@
         "empty": "empty"
       },
       {
-        "qty": 80,
+        "qty": 78,
         "name": "Replenishing Marble Pouch",
         "note": "Iron rank. Custom Magic Society commission (Master Vellen; 480 iron via Neil). Dark leather, brass belt clasp, silver-thread drawstring vent. Holds 100 dense slate-grey conjured marbles, 3/4 inch across; rapid consecutive draws without heating; refills empty to full in under a minute. Drawn marbles dissolve to mist after about 10 minutes.",
         "slot": "Off hand",
@@ -6642,9 +6647,9 @@
       }
     ]
   },
-  "next": "Sophie rematch at dawn in the Geller mirage chamber (she said eat breakfast light).\nDaily routine (locked): wake 2 hours before the team, eat an iron coin, secret weighted run with Starweight on his armour, singing the whole way; then home to his room for crystal wash and Constellation.\nAvatar stone: signed Constance's hold note; Emir reserves one, void if Nate finds one on the Upstream trip, else exchanged on return for Tempest, Conduit and the Reaper books (ice cream lesson given to Maren, day 177).\nChest items: Emir’s staff will return them in Greenstone.\nOrder of the Reaper: keep its survival secret.\nRacial evolutions: keep Jason’s quest as their cause secret.\nFarrah’s wake: hold it once Rufus and Gary return from the strike force; Nate brings the food.\nAwakening stones: Conduit, Tempest and Ruin in Pocket Space (1 open ability slot: Star).\nKnowledge: keep fundamental Earth science and the workings of Earth technology to yourself.\nOrder of the Reaper books: skill books and guides in Pocket Space, none absorbed.\nHunter’s Road IV: 48/75 iron-rank kills.\nUpstream: around day 185, go upriver to the Mistrun source oasis with Emir, his people and a gold-ranker; keep the shard in Pocket Space and away from large lakes until then.\nSera (Seven): promised to buy her the expensive wine after the iron-rank hunt.",
+  "next": "Won the dawn mirage rematch with Sophie (killing blow).\nDaily routine (locked): wake 2 hours before the team, eat an iron coin, secret weighted run with Starweight on his armour, singing the whole way; then home to his room for crystal wash and Constellation.\nAvatar stone: signed Constance's hold note; Emir reserves one, void if Nate finds one on the Upstream trip, else exchanged on return for Tempest, Conduit and the Reaper books (ice cream lesson given to Maren, day 177).\nChest items: Emir’s staff will return them in Greenstone.\nOrder of the Reaper: keep its survival secret.\nRacial evolutions: keep Jason’s quest as their cause secret.\nFarrah’s wake: hold it once Rufus and Gary return from the strike force; Nate brings the food.\nAwakening stones: Conduit, Tempest and Ruin in Pocket Space (1 open ability slot: Star).\nKnowledge: keep fundamental Earth science and the workings of Earth technology to yourself.\nOrder of the Reaper books: skill books and guides in Pocket Space, none absorbed.\nHunter’s Road IV: 48/75 iron-rank kills.\nUpstream: around day 185, go upriver to the Mistrun source oasis with Emir, his people and a gold-ranker; keep the shard in Pocket Space and away from large lakes until then.\nSera (Seven): Gilded Heron corner alcove, sixth bell, day 182; two bottles of the Vitesse reserve held. Paid Aurel 5 silver (1 for the wine); 4 silver credit stays on his Gilded Heron account.\nDay 181: Sophie v Humphrey match, then Henrietta's road-contract meeting at the Society (desert villages).",
   "about": "Nate Maray's campaign sheet. Edit this file after each scene and set rev to a new string. Equip, loadouts, and pinned tabs stay on the phone. See DATA_SCHEMA.md.",
-  "coins": "12 silver · 0 bronze · 12583 iron · 328 lesser",
+  "coins": "7 silver · 0 bronze · 12583 iron · 328 lesser",
   "racial": [
     {
       "name": "Relentless Momentum",
@@ -6729,25 +6734,25 @@
   },
   "vitals": [
     {
-      "pct": 92,
-      "note": "Shallow Wind Blade cut on the upper arm. (Mirage, simulated. Real body on the platform: health 100%, mana 90%, stamina 65%.)",
+      "pct": 100,
+      "note": "Unhurt. The mirage wounds (water-jet bruising) were simulated.",
       "tone": "health",
       "label": "HEALTH",
-      "value": "92%"
+      "value": "100%"
     },
     {
-      "pct": 50,
-      "note": "Star Mark and Reaper's Comet on Sophie; Overcharge, Stormveil and Arcwright up; Squall on cooldown; 3 [Momentum]. (Mirage, simulated. Real body on the platform: health 100%, mana 90%, stamina 65%.)",
+      "pct": 100,
+      "note": "Full again after the walk across the harbour side.",
       "tone": "mana",
       "label": "MANA",
-      "value": "50%"
+      "value": "100%"
     },
     {
-      "pct": 90,
-      "note": "Overcharge upkeep and fighting. (Mirage, simulated. Real body on the platform: health 100%, mana 90%, stamina 65%.)",
+      "pct": 100,
+      "note": "Fully recovered after an afternoon resting aboard the houseboat.",
       "tone": "stamina",
       "label": "STAMINA",
-      "value": "90%"
+      "value": "100%"
     }
   ],
   "profile": [
@@ -6831,7 +6836,7 @@
     }
   ],
   "identity": {
-    "asOf": "Dawn, day 180 in this world, Geller Estate mirage chamber",
+    "asOf": "Late night, day 180 in this world, the team houseboat, Marina North",
     "name": "Nate Maray",
     "rank": "Iron rank",
     "slots": [
@@ -6859,7 +6864,7 @@
     "kicker": "AETHER SYSTEM · OUTWORLDER",
     "essenceLine": "4 of 4 essences"
   },
-  "location": "Mid-rematch with Sophie in the Geller Estate mirage dome (real body on a control-room platform), dawn day 180.",
+  "location": "Alone on the dark deck of the team houseboat at Marina North with his guitar, the others asleep below, late night day 180.",
   "missions": [
     {
       "kind": "PARTY",
@@ -7459,7 +7464,7 @@
       },
       "detail": "Dissolve into lightning and reappear at a point in line of sight up to about 60 ft away. Enemies in the path take lightning damage and gain [Static Charge]. Each use grants an instance of [Momentum]. Cannot carry passengers. Cost: Low mana [4%]. Cooldown: None.",
       "essence": "Lightning",
-      "progress": 49
+      "progress": 54
     },
     {
       "tag": "Star · Special ability (star, mark, tracking)",
@@ -7470,7 +7475,7 @@
       },
       "detail": "Mark a creature or object you can see with [Starlit]. You always sense its direction and distance through obstacles, out to about 3,300 ft. One mark at a time. Weapons you throw at it curve toward it, and each thrown hit inflicts [Starweight]. Cost: Very low mana [2%]. Cooldown: None.",
       "essence": "Star",
-      "progress": 83
+      "progress": 86
     },
     {
       "tag": "Wind · Special attack (wind, area)",
@@ -7481,7 +7486,7 @@
       },
       "detail": "A hard blast of wind in a cone out to about 15 ft shoves everything back and off balance, knocking down lighter targets and deflecting projectiles. Fire it behind you to launch yourself up or forward and gain [Momentum]. Cost: Low mana [5%]. Cooldown: 6 seconds.",
       "essence": "Wind",
-      "progress": 31
+      "progress": 32
     },
     {
       "tag": "Comet · Special attack (melee, thrown, fire, light)",
@@ -7492,7 +7497,7 @@
       },
       "detail": "Your weapon, fist or thrown weapon ignites with a comet trail. The strike consumes all your [Momentum], dealing extra damage for each, and inflicts [Comet Burn]. Cost: Low mana [6%] and low stamina [5%]. Cooldown: 6 seconds.",
       "essence": "Comet",
-      "progress": 15
+      "progress": 19
     },
     {
       "tag": "Star · Conjuration (star, light, healing)",
@@ -7527,7 +7532,7 @@
       },
       "detail": "Conjure a scarf of storm cloud threaded with lightning. Worn, it deflects projectiles and blunts blows, more for each [Momentum] you hold, lets you fall slowly and glide down safely, and lets you run across water as long as you keep your speed. Shed it and the lightning crawls over your body, sharply raising your speed until it reweaves. Cost: Low mana [5%] to conjure, then very low mana [1%] per minute; Shed costs low mana [2%] per second. Cooldown: None; 10 seconds to reweave after a Shed.",
       "essence": "Wind",
-      "progress": 73
+      "progress": 75
     },
     {
       "tag": "Comet · Aura (omen)",
@@ -7549,7 +7554,7 @@
       },
       "detail": "See fine detail at great distances; line of sight only. Focusing on a creature for a moment inflicts [Exposed]: your next hit on it partially ignores armour and deals increased damage, consuming it. One target at a time. Attacks you make from above deal increased damage, more for each instance of [Starweight] on the target. Cost: None. Cooldown: None.",
       "essence": "Star",
-      "progress": 82
+      "progress": 85
     },
     {
       "tag": "Lightning · Spell (lightning, chain)",
@@ -7571,7 +7576,7 @@
       },
       "detail": "Consuming [Momentum] restores 2% mana and 2% stamina per instance. While you're moving, your natural mana and stamina recovery is as fast as at rest. Cost: None. Cooldown: None.",
       "essence": "Wind",
-      "progress": 64
+      "progress": 66
     },
     {
       "tag": "Comet · Special ability (movement, hunt)",
@@ -7582,7 +7587,7 @@
       },
       "detail": "You move faster while moving toward your [Starlit] target, and your [Momentum] doesn't fade while you do. Each thrown weapon that hits your [Starlit] target grants [Momentum]. Cost: None. Cooldown: None.",
       "essence": "Comet",
-      "progress": 69
+      "progress": 71
     },
     {
       "tag": "Comet · Spell (fire, light, execute)",
@@ -7596,7 +7601,7 @@
       },
       "detail": "Speak the incantation to ignite every [Comet Burn] on a target within about 30 ft in one flare, consuming them all. Deals radiant fire damage that scales with the instances consumed and restores health, stamina and mana for each. Cost: Low mana [5%]. Cooldown: 15 seconds.",
       "essence": "Comet",
-      "progress": 33
+      "progress": 35
     },
     {
       "tag": "Star · Conjuration (star, gravity, darkness)",
@@ -7610,7 +7615,7 @@
       },
       "detail": "Conjure a tiny, dense dark star at a point you can see within about 60 ft. Enemies within about 15 ft are dragged toward it, slowed, crushed, and gain [Starweight] every 2 seconds. Collapse it to strike everything in the pull, with extra damage per [Starweight], consuming them. Cost: Moderate mana [10%], then about 1% mana every 2 seconds. Cooldown: 20 seconds after it ends.",
       "essence": "Star",
-      "progress": 33
+      "progress": 35
     },
     {
       "tag": "Lightning · Spell (lightning, area, duration)",
@@ -7629,7 +7634,7 @@
       },
       "detail": "Channel lightning through your body for as long as you sustain it: sharply faster movement, reflexes and attacks, and extra lightning damage on your strikes. Cost: Low mana [5%] to start, then low mana [3%] and very low stamina [2%] every 10 seconds. Cooldown: 30 seconds after it ends.",
       "essence": "Lightning",
-      "progress": 69
+      "progress": 72
     },
     {
       "tag": "Lightning · Special ability (lightning, manipulation)",
@@ -7640,7 +7645,7 @@
       },
       "detail": "Conjure and shape lightning within about 30 ft. Bend arcs around cover, form a lash or a tether that pulls its ends together, or coat a weapon, thrown item, or part of your body. Shaped lightning deals lightning damage and inflicts [Static Charge]. You can move [Static Charge] from one enemy to another in range, or discharge all of it on one enemy for a jolt that briefly stuns, stronger for each instance consumed. Cost: Low mana [4%] to start, then very low mana [1%] every 5 seconds. Cooldown: None.",
       "essence": "Lightning",
-      "progress": 21
+      "progress": 26
     },
     {
       "tag": "Comet · Spell (omen, fire, necrotic)",
@@ -7651,7 +7656,7 @@
       },
       "detail": "Hang a dark comet over one enemy you can see within about 60 ft for up to 20 seconds. It follows the target and inflicts [Comet Burn] every 4 seconds, or every 2 seconds while you are moving. When it ends or you release it, the comet falls on the target, dealing necrotic and fire damage that scales with the instances of [Comet Burn] on it. The instances are not consumed. Cost: Moderate mana [10%]. Cooldown: 30 seconds.",
       "essence": "Comet",
-      "progress": 4
+      "progress": 6
     },
     {
       "tag": "Wind · Conjuration (wind, dimension, disruptive-force)",
@@ -7659,13 +7664,13 @@
       "rank": "Iron 0",
       "detail": "Wrap yourself in a pale, cold wind. While it lasts, you and anything you wield or throw can physically strike incorporeal and semi-corporeal beings, and your attacks and wind abilities deal additional disruptive-force damage, stronger for each [Momentum] you hold. Incorporeal enemies you hit are briefly made solid to everyone for about 2 seconds. Cost: Low mana [5%] to start, then very low mana [1%] every 5 seconds. Cooldown: None.",
       "essence": "Wind",
-      "progress": 0
+      "progress": 3
     }
   ],
   "worldTime": {
     "day": 180,
-    "time": "Dawn",
-    "detail": "Dawn, Geller Estate mirage chamber",
+    "time": "Late night",
+    "detail": "Late night, the team houseboat, Marina North",
     "dayLabel": "180 days in this world"
   },
   "abilityMeta": {
