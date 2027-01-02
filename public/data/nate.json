@@ -5463,7 +5463,7 @@
       }
     ]
   },
-  "rev": "2026-11-23-aether-2699",
+  "rev": "2026-11-23-aether-2748",
   "gear": {
     "doll": [
       [
@@ -5544,7 +5544,7 @@
         "slot": ""
       },
       {
-        "qty": 114,
+        "qty": 99,
         "name": "Crystal wash",
         "note": "Bought from Jory Tillman's clinic in Old City (day 164, 225 iron for 150 bottles; crates left with Jory). Alchemical cleaning solution that strips dirt, sweat, and grime from skin and gear.",
         "slot": ""
@@ -5576,7 +5576,7 @@
         "note": "Bronze rank, common (consumable, potion). Hidden objective reward from Mercy's End (afternoon day 168)."
       },
       {
-        "qty": 1,
+        "qty": 3,
         "name": "Stamina potion (bronze rank)",
         "note": "Bronze rank, common. Hidden objective reward from Reclaimed by Nature (Uprooted), late morning day 169."
       },
@@ -5591,7 +5591,7 @@
         "note": "Iron rank, rare (tool, lens). Palm-sized brass-rimmed lens of smoked crystal that folds flat into a hinged case. Effect 1: Looking through the lens pierces mundane darkness, fog, smoke, and iron-rank visual illusions or concealment effects out to 150 feet. Effect 2: Highlights active ritual lines, hidden wards, and residual magic traces on surfaces within 30 feet. Third Trial reward, evening day 171."
       },
       {
-        "qty": 1,
+        "qty": 3,
         "name": "Mana potion (bronze rank)",
         "note": "Bronze rank, common (consumable, potion). Hidden objective reward from Beneath the Lake (Trial-Proven), evening day 171."
       },
@@ -5609,7 +5609,7 @@
       {
         "qty": "",
         "name": "Astral Compass Shard",
-        "note": "Transcendent, legendary. Points upstream toward the Mistrun source aperture. Jason, Rufus, Gary, Humphrey, Sophie, Neil, Clive, Emir and Belinda (shown day 185, after the expedition set out) know it exists; keep it from everyone else."
+        "note": "NOT in Pocket Space: in Nate's hand at the plinth in the buried hall (far snowfield, day 217). Markers and the floor's chevron line flared as he passed. Needle points straight down into the plinth's hollow. Resonance: strong pull."
       },
       {
         "qty": 1,
@@ -5640,6 +5640,36 @@
         "qty": 1,
         "name": "Note from Sera Calden",
         "note": "Folded note in small, quick handwriting, smudged where it was folded too fast. Confirms sixth bell, day 182; asks Nate to bring the instrument. Delivered by Pell to the houseboat after dinner, evening day 180."
+      },
+      {
+        "qty": 1,
+        "name": "Awakening Stone of Vigilance",
+        "note": "Common. Upstream mission reward (dusk day 216). Use on an essence to awaken a new ability, or hold for later."
+      },
+      {
+        "qty": 2,
+        "name": "Light Quintessence",
+        "note": "Upstream mission reward (dusk day 216). Raises an essence ability's progress when absorbed."
+      },
+      {
+        "qty": 1,
+        "name": "Cleansing potion (bronze rank)",
+        "note": "The Deep Door optional reward."
+      },
+      {
+        "qty": 1,
+        "name": "Lightning Quintessence",
+        "note": "The Deep Door reward."
+      },
+      {
+        "qty": 1,
+        "name": "Brasslight Lantern",
+        "note": "Iron rank. The Pale Summit reward. Burns without fuel; the light can be narrowed to a beam. OUT of Pocket Space, lit in his hand at the far ring (far snowfield, day 217)."
+      },
+      {
+        "qty": 1,
+        "name": "Wind Quintessence",
+        "note": "The Pale Summit optional reward."
       }
     ],
     "stored": [
@@ -5948,7 +5978,8 @@
       "Foreman's lamp",
       "On Unsolicited Accords",
       "Penhallow's seeker vial",
-      "Neil's handkerchief"
+      "Neil's handkerchief",
+      "Water-breathing charm (Emir's, on loan)"
     ],
     "equipped": [
       {
@@ -6015,6 +6046,10 @@
           {
             "name": "Penhallow's seeker vial",
             "slot": "Neck"
+          },
+          {
+            "name": "Water-breathing charm (Emir's, on loan)",
+            "slot": "Neck"
           }
         ]
       },
@@ -6028,7 +6063,7 @@
       {
         "qty": "",
         "name": "Invictus",
-        "note": "Bonded iron-rank rare war hammer forged with Gary: Charged (extra lightning on hit) and Return (free; comes back after a hit or at about 100 ft). Stowed after the Hollis demo.",
+        "note": "Bonded iron-rank rare war hammer forged with Gary: Charged (extra lightning on hit) and Return (free; comes back after a hit or at about 100 ft). Drawn, in his right hand (jungle stream, day 217).",
         "slot": "Main hand",
         "empty": "empty"
       },
@@ -6340,6 +6375,11 @@
         "name": "Slate-blue shirt with silver vine embroidery",
         "note": "Part of the Casual look.",
         "slot": "Torso"
+      },
+      {
+        "name": "Water-breathing charm (Emir's, on loan)",
+        "note": "Plain silver-grey thumb-sized charm on a cord. Iron-usable; hours of air underwater; pressure-warded to 1,000 ft. Emir's property, issued for The Deep Door dive, first light day 217.",
+        "slot": "Neck"
       }
     ],
     "emptyLabels": {
@@ -6649,7 +6689,7 @@
   },
   "next": "Won the dawn mirage rematch with Sophie (killing blow).\nDaily routine (locked): wake 2 hours before the team, eat an iron coin, secret weighted run with Starweight on his armour, singing the whole way; then home to his room for crystal wash and Constellation.\nAvatar stone: signed Constance's hold note; Emir reserves one, void if Nate finds one on the Upstream trip, else exchanged on return for Tempest, Conduit and the Reaper books (ice cream lesson given to Maren, day 177).\nChest items: Emir’s staff will return them in Greenstone.\nOrder of the Reaper: keep its survival secret.\nRacial evolutions: keep Jason’s quest as their cause secret.\nFarrah’s wake: hold it once Rufus and Gary return from the strike force; Nate brings the food.\nAwakening stones: Conduit, Tempest and Ruin in Pocket Space (1 open ability slot: Star).\nKnowledge: keep fundamental Earth science and the workings of Earth technology to yourself.\nOrder of the Reaper books: skill books and guides in Pocket Space, none absorbed.\nHunter’s Road IV: 48/75 iron-rank kills.\nUpstream: around day 185, go upriver to the Mistrun source oasis with Emir, his people and a gold-ranker; keep the shard in Pocket Space and away from large lakes until then.\nSera (Seven): now friends, no lines or numbers; dinners continue (she pays half); after Upstream and the road contract, Nate sends a day through Aurel for her houseboat visit, and his first dinner back is with her; 3 silver 5 bronze credit on his Gilded Heron account (his half of the day 182 dinner, 5 bronze, drawn against it).\nThe Long Road: desert road contract with the team, Henrietta supervising; departs after the team returns from Emir's Upstream expedition.",
   "about": "Nate Maray's campaign sheet. Edit this file after each scene and set rev to a new string. Equip, loadouts, and pinned tabs stay on the phone. See DATA_SCHEMA.md.",
-  "coins": "7 silver · 0 bronze · 12611 iron · 328 lesser",
+  "coins": "7 silver · 0 bronze · 14245 iron · 328 lesser",
   "racial": [
     {
       "name": "Relentless Momentum",
@@ -6741,18 +6781,18 @@
       "value": "100%"
     },
     {
-      "pct": 90,
-      "note": "Day 202 morning routine: Star Mark, Starweight and Constellation spent.",
+      "pct": 92,
+      "note": "Recovered on the summit; holding steady on the far snowfield, evening day 217.",
       "tone": "mana",
       "label": "MANA",
-      "value": "90%"
+      "value": "92%"
     },
     {
-      "pct": 82,
-      "note": "Day 202 routine: 5 Starweight, last lap without a stagger; ~18% cost with the Constellation pool (still needs the pool to stay above 80%).",
+      "pct": 72,
+      "note": "Drained by about 6 miles of wading through knee-deep snow in thin air (hall, ring, hall again), far snowfield, evening day 217.",
       "tone": "stamina",
       "label": "STAMINA",
-      "value": "82%"
+      "value": "72%"
     }
   ],
   "profile": [
@@ -6836,7 +6876,7 @@
     }
   ],
   "identity": {
-    "asOf": "First light, aboard Emir's cloud ship leaving the gorge into open desert on the upper Mistrun, day 202",
+    "asOf": "Evening, at the plinth in the buried star-chart hall on the far snowfield, day 217",
     "name": "Nate Maray",
     "rank": "Iron rank",
     "slots": [
@@ -6864,8 +6904,26 @@
     "kicker": "AETHER SYSTEM · OUTWORLDER",
     "essenceLine": "4 of 4 essences"
   },
-  "location": "Aboard Emir's cloud ship as it clears the last rock shelf into open desert along the upper Mistrun, first light, day 202.",
+  "location": "At the plinth in the buried hall, shard in hand with its needle pointing into the hollow, the floor's chevron line lit, all seven companions around him, evening day 217.",
   "missions": [
+    {
+      "kind": "Exploration",
+      "name": "Markers in the Snow",
+      "detail": "Landed evening day 217 on the far snowfield. Objectives: follow the pale stone markers to the low dark rise and learn what lies there; learn what the far ring's empty hollow is for (without touching it); bring everyone back through the door. Reward: 700 iron spirit coins, 2 healing potions (bronze rank), 1 Earth Quintessence, 1 Keen Whetstone (iron rank). Rewards wait in the log until claimed. Progress: [x] reached the dark rise, a buried hall with a star-chart floor of several hundred key settings (two lit) and a plinth; [x] the reliefs show a key opens a ring, is carried through and set in the next ring, and set in the plinth lights every point; [ ] bring everyone back through the door.",
+      "status": "ACTIVE"
+    },
+    {
+      "kind": "SYSTEM",
+      "name": "The Pale Summit",
+      "detail": "Completed afternoon day 217 on the third island's summit. Main: reach the worked stone at the summit of the third island 1/1 (50-ft pale stone platform with a solid 20-ft carved ring); find what the shard is pointing to 1/1 (set into the ring's centre, the shard opened it as an aperture onto a dark, silent space of pinpoint lights joined by branching lines, one near light brighter than the rest). Optional: nobody in the team is seriously hurt 1/1. Rewards paid: 650 iron spirit coins, 2 mana potions (bronze rank), Brasslight Lantern (iron rank), 1 Wind Quintessence.",
+      "status": "COMPLETE"
+    },
+    {
+      "kind": "SYSTEM",
+      "name": "The Deep Door",
+      "detail": "Completed midday day 217 when all eight surfaced on the far side of the aperture in a tropical island astral space, nobody lost. Main: reach the aperture at 840 ft on the guide line 1/1; return to the surface 1/1. Optional: stay on the line for the whole dive 1/1. Rewards paid: 500 iron spirit coins, 1 Lightning Quintessence, 2 stamina potions (bronze rank), 1 cleansing potion (bronze rank).",
+      "status": "COMPLETE"
+    },
     {
       "kind": "SYSTEM",
       "name": "The Long Road",
@@ -6929,8 +6987,8 @@
     {
       "kind": "SYSTEM",
       "name": "Upstream",
-      "detail": "Under way: Emir's cloud ship cast off from the palace dock at first light day 185, eastbound up the Mistrun. Landed afternoon day 159 when Nate agreed to Emir's deal in his upper terrace study. Main: follow the shard upstream with Emir 0/1; learn what it points to 0/1. Optional: no one beyond those who already know (Jason, Rufus, Gary, Humphrey, Sophie, Neil, Clive, Emir) learns of the shard before the expedition sets out 1/1 (complete at cast-off, first light day 185; 50 iron and 2 healing potions deposited). Failure: Nate follows the shard upstream before Emir says go. Hidden: ??? Rewards: 500 iron spirit coins, 1 awakening stone (common), 2 Light Quintessence (main); 50 iron, 2 healing potions (everyday, iron rank) (optional); hidden reward unknown. Plus unlisted spirit coins.",
-      "status": "ACTIVE"
+      "detail": "COMPLETE dusk day 216; main rewards deposited (500 iron, Awakening Stone of Vigilance, 2 Light Quintessence). Arrived: Emir's cloud ship reached the source oasis basin of the Mistrun at dusk day 215 (cast off first light day 185). Landed afternoon day 159 when Nate agreed to Emir's deal in his upper terrace study. Main: follow the shard upstream with Emir 1/1 (complete at the source oasis, dusk day 215); learn what it points to 1/1 (soundings day 216: the shard points to a warm aperture at the bottom of the source lake, 840 ft down at the centre of a bowl-shaped bed). Optional: no one beyond those who already know (Jason, Rufus, Gary, Humphrey, Sophie, Neil, Clive, Emir) learns of the shard before the expedition sets out 1/1 (complete at cast-off, first light day 185; 50 iron and 2 healing potions deposited). Failure: Nate follows the shard upstream before Emir says go. Hidden: ??? Rewards: 500 iron spirit coins, 1 awakening stone (common), 2 Light Quintessence (main); 50 iron, 2 healing potions (everyday, iron rank) (optional); hidden reward unknown. Plus unlisted spirit coins.",
+      "status": "COMPLETE"
     },
     {
       "kind": "SYSTEM",
@@ -7481,7 +7539,7 @@
       },
       "detail": "Mark a creature or object you can see with [Starlit]. You always sense its direction and distance through obstacles, out to about 3,300 ft. One mark at a time. Weapons you throw at it curve toward it, and each thrown hit inflicts [Starweight]. Cost: Very low mana [2%]. Cooldown: None.",
       "essence": "Star",
-      "progress": 30
+      "progress": 60
     },
     {
       "tag": "Wind · Special attack (wind, area)",
@@ -7514,7 +7572,7 @@
       },
       "detail": "Conjure three motes of starlight that orbit you and give off light. Fling a mote at a target within about 60 ft for star damage and [Starweight], or ground all three to form a 10-ft pool of starlit water for 1 minute in which allies slowly recover health and stamina. Cost: Moderate mana [10%]; spent motes re-form after 20 seconds for very low mana [1%]. Cooldown: None; the pool once every 3 minutes.",
       "essence": "Star",
-      "progress": 64
+      "progress": 79
     },
     {
       "tag": "Wind · Conjuration (wind, sky, area)",
@@ -7560,7 +7618,7 @@
       },
       "detail": "See fine detail at great distances; line of sight only. Focusing on a creature for a moment inflicts [Exposed]: your next hit on it partially ignores armour and deals increased damage, consuming it. One target at a time. Attacks you make from above deal increased damage, more for each instance of [Starweight] on the target. Cost: None. Cooldown: None.",
       "essence": "Star",
-      "progress": 12
+      "progress": 27
     },
     {
       "tag": "Lightning · Spell (lightning, chain)",
@@ -7593,7 +7651,7 @@
       },
       "detail": "You move faster while moving toward your [Starlit] target, and your [Momentum] doesn't fade while you do. Each thrown weapon that hits your [Starlit] target grants [Momentum]. Cost: None. Cooldown: None.",
       "essence": "Comet",
-      "progress": 15
+      "progress": 45
     },
     {
       "tag": "Comet · Spell (fire, light, execute)",
@@ -7651,7 +7709,7 @@
       },
       "detail": "Conjure and shape lightning within about 30 ft. Bend arcs around cover, form a lash or a tether that pulls its ends together, or coat a weapon, thrown item, or part of your body. Shaped lightning deals lightning damage and inflicts [Static Charge]. You can move [Static Charge] from one enemy to another in range, or discharge all of it on one enemy for a jolt that briefly stuns, stronger for each instance consumed. Cost: Low mana [4%] to start, then very low mana [1%] every 5 seconds. Cooldown: None.",
       "essence": "Lightning",
-      "progress": 36
+      "progress": 37
     },
     {
       "tag": "Comet · Spell (omen, fire, necrotic)",
@@ -7674,10 +7732,10 @@
     }
   ],
   "worldTime": {
-    "day": 202,
-    "time": "First light",
-    "detail": "First light, aboard Emir's cloud ship leaving the gorge into open desert on the upper Mistrun",
-    "dayLabel": "202 days in this world"
+    "day": 217,
+    "time": "Evening (summit side); unknown on the far side",
+    "detail": "Evening, at the plinth in the buried star-chart hall on the far snowfield",
+    "dayLabel": "217 days in this world"
   },
   "abilityMeta": {
     "slotsLabel": "LIGHTNING 5/5 · STAR 4/5 · WIND 5/5 · COMET 5/5 AWAKENED",
